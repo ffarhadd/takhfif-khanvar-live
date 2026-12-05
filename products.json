@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:20:41.812213+00:00",
+  "updatedAt": "2026-12-05T22:20:45.741299+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7017,6 +7017,134 @@
       "discount": 16,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/تخمه/173511-تخمه-کدو-گوشتی-300-گرمی-هیرشا.html"
+    },
+    {
+      "name": "خرما خاصویی 250 گرمی مزمز",
+      "oldPrice": 200000,
+      "newPrice": 178000,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/969-خرما-خاصویی-250-گرمی-مزمز.html"
+    },
+    {
+      "name": "خرما زاهدی قصب 400 گرمی مروارید سیاه",
+      "oldPrice": 205000,
+      "newPrice": 174250,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/172703-خرما-زاهدی-قصب-400-گرمی-مروارید-سیاه.html"
+    },
+    {
+      "name": "ترافل خرمایی 120 گرمی برنا",
+      "oldPrice": 242000,
+      "newPrice": 212960,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/54296-ترافل-خرمایی-120-گرمی-برنا.html"
+    },
+    {
+      "name": "رطب مضافتی 275 گرمی برنا",
+      "oldPrice": 255000,
+      "newPrice": 178500,
+      "discount": 30,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/933-رطب-مضافتی-275-گرمی-برنا.html"
+    },
+    {
+      "name": "خرمای قطعه قطعه شده 250 گرمی برنا",
+      "oldPrice": 264000,
+      "newPrice": 232320,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/937-خرمای-قطعه-قطعه-شده-250-گرمی-برنا.html"
+    },
+    {
+      "name": "خرما زاهدی 500 گرمی پانی",
+      "oldPrice": 278432,
+      "newPrice": 236667,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/33272-خرما-زاهدی-500-گرمی-پانی.html"
+    },
+    {
+      "name": "رطب مضافتی 500 گرمی دیماس",
+      "oldPrice": 344500,
+      "newPrice": 258375,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/174308-رطب-مضافتی-500-گرمی-دیماس.html"
+    },
+    {
+      "name": "خرما کبکاب 550 گرمی ایوان",
+      "oldPrice": 349000,
+      "newPrice": 296650,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/171833-خرما-کبکاب-550-گرمی-ایوان.html"
+    },
+    {
+      "name": "خرما زاهدی 700 گرمی مرواید سیاه",
+      "oldPrice": 350000,
+      "newPrice": 297500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/174321-خرما-زاهدی-700-گرمی-مرواید-سیاه.html"
+    },
+    {
+      "name": "خرمای قطعه قطعه شده 500 گرمی برنا",
+      "oldPrice": 382000,
+      "newPrice": 336160,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/936-خرمای-قطعه-قطعه-شده-500-گرمی-برنا.html"
+    },
+    {
+      "name": "خرما مضافتی 550 گرمی مروایدسیاه",
+      "oldPrice": 383000,
+      "newPrice": 287250,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/966-خرما-مضافتی--550-گرمی-مروایدسیاه.html"
+    },
+    {
+      "name": "خرما مضافتی 550 گرمی پانی",
+      "oldPrice": 384742,
+      "newPrice": 307794,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/171832-خرما-مضافتی-550-گرمی-پانی.html"
+    },
+    {
+      "name": "رطب عسلی 750 گرمی دیماس",
+      "oldPrice": 387000,
+      "newPrice": 290250,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/177914-رطب-عسلی-750-گرمی-دیماس.html"
+    },
+    {
+      "name": "خرمای مضافتی 600 گرمی دیماس",
+      "oldPrice": 412500,
+      "newPrice": 309375,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/927-خرمای-مضافتی-600-گرمی-دیماس.html"
+    },
+    {
+      "name": "خرمای هامون 500 گرمی برنا",
+      "oldPrice": 415000,
+      "newPrice": 365200,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/940-خرمای-هامون-500-گرمی-برنا.html"
+    },
+    {
+      "name": "خرمای مضافتی 600 گرمی مروارید‌سیاه",
+      "oldPrice": 417000,
+      "newPrice": 312750,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/963-خرمای-مضافتی-600-گرمی-مروارید‌سیاه.html"
     }
   ],
   "stores": {
@@ -9679,7 +9807,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 109,
+      "pages": 110,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -14056,15 +14184,143 @@
           "discount": 16,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/تخمه/173511-تخمه-کدو-گوشتی-300-گرمی-هیرشا.html"
+        },
+        {
+          "name": "خرما خاصویی 250 گرمی مزمز",
+          "oldPrice": 200000,
+          "newPrice": 178000,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/969-خرما-خاصویی-250-گرمی-مزمز.html"
+        },
+        {
+          "name": "خرما زاهدی قصب 400 گرمی مروارید سیاه",
+          "oldPrice": 205000,
+          "newPrice": 174250,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/172703-خرما-زاهدی-قصب-400-گرمی-مروارید-سیاه.html"
+        },
+        {
+          "name": "ترافل خرمایی 120 گرمی برنا",
+          "oldPrice": 242000,
+          "newPrice": 212960,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/54296-ترافل-خرمایی-120-گرمی-برنا.html"
+        },
+        {
+          "name": "رطب مضافتی 275 گرمی برنا",
+          "oldPrice": 255000,
+          "newPrice": 178500,
+          "discount": 30,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/933-رطب-مضافتی-275-گرمی-برنا.html"
+        },
+        {
+          "name": "خرمای قطعه قطعه شده 250 گرمی برنا",
+          "oldPrice": 264000,
+          "newPrice": 232320,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/937-خرمای-قطعه-قطعه-شده-250-گرمی-برنا.html"
+        },
+        {
+          "name": "خرما زاهدی 500 گرمی پانی",
+          "oldPrice": 278432,
+          "newPrice": 236667,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/33272-خرما-زاهدی-500-گرمی-پانی.html"
+        },
+        {
+          "name": "رطب مضافتی 500 گرمی دیماس",
+          "oldPrice": 344500,
+          "newPrice": 258375,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/174308-رطب-مضافتی-500-گرمی-دیماس.html"
+        },
+        {
+          "name": "خرما کبکاب 550 گرمی ایوان",
+          "oldPrice": 349000,
+          "newPrice": 296650,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/171833-خرما-کبکاب-550-گرمی-ایوان.html"
+        },
+        {
+          "name": "خرما زاهدی 700 گرمی مرواید سیاه",
+          "oldPrice": 350000,
+          "newPrice": 297500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/174321-خرما-زاهدی-700-گرمی-مرواید-سیاه.html"
+        },
+        {
+          "name": "خرمای قطعه قطعه شده 500 گرمی برنا",
+          "oldPrice": 382000,
+          "newPrice": 336160,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/936-خرمای-قطعه-قطعه-شده-500-گرمی-برنا.html"
+        },
+        {
+          "name": "خرما مضافتی 550 گرمی مروایدسیاه",
+          "oldPrice": 383000,
+          "newPrice": 287250,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/966-خرما-مضافتی--550-گرمی-مروایدسیاه.html"
+        },
+        {
+          "name": "خرما مضافتی 550 گرمی پانی",
+          "oldPrice": 384742,
+          "newPrice": 307794,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/171832-خرما-مضافتی-550-گرمی-پانی.html"
+        },
+        {
+          "name": "رطب عسلی 750 گرمی دیماس",
+          "oldPrice": 387000,
+          "newPrice": 290250,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/177914-رطب-عسلی-750-گرمی-دیماس.html"
+        },
+        {
+          "name": "خرمای مضافتی 600 گرمی دیماس",
+          "oldPrice": 412500,
+          "newPrice": 309375,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/927-خرمای-مضافتی-600-گرمی-دیماس.html"
+        },
+        {
+          "name": "خرمای هامون 500 گرمی برنا",
+          "oldPrice": 415000,
+          "newPrice": 365200,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/940-خرمای-هامون-500-گرمی-برنا.html"
+        },
+        {
+          "name": "خرمای مضافتی 600 گرمی مروارید‌سیاه",
+          "oldPrice": 417000,
+          "newPrice": 312750,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/963-خرمای-مضافتی-600-گرمی-مروارید‌سیاه.html"
         }
       ],
-      "count": 547,
+      "count": 563,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:20:41.812123+00:00",
+      "updatedAt": "2026-12-05T22:20:45.741199+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -14080,9 +14336,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 547,
-      "pages": 109,
-      "updatedAt": "2026-12-05T22:20:41.812123+00:00",
+      "count": 563,
+      "pages": 110,
+      "updatedAt": "2026-12-05T22:20:45.741199+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
