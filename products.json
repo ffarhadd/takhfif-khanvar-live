@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:41.009084+00:00",
+  "updatedAt": "2026-12-05T22:21:44.581132+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7729,6 +7729,38 @@
       "discount": 14,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/42718-نان-سوخاری-حاوی-شیره-انگور-400-گرمی-نان-تلاش.html"
+    },
+    {
+      "name": "رشته آش 440 گرمی سبزدانه",
+      "oldPrice": 149900,
+      "newPrice": 119920,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/1401-رشته-آش-440-گرمی-سبزدانه.html"
+    },
+    {
+      "name": "رشته آش 450 گرمی آموتیا",
+      "oldPrice": 185000,
+      "newPrice": 166500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/176361-رشته-آش-450-گرمی-آموتیا.html"
+    },
+    {
+      "name": "رشته آش 400 گرمی ترخینه",
+      "oldPrice": 199950,
+      "newPrice": 176956,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/53992-رشته-آش-400-گرمی-ترخینه.html"
+    },
+    {
+      "name": "رشته پلویی 400 گرمی ترخینه",
+      "oldPrice": 199950,
+      "newPrice": 176956,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/53993-رشته-پلویی-400-گرمی-ترخینه.html"
     }
   ],
   "stores": {
@@ -10391,7 +10423,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 124,
+      "pages": 125,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -15480,15 +15512,47 @@
           "discount": 14,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/42718-نان-سوخاری-حاوی-شیره-انگور-400-گرمی-نان-تلاش.html"
+        },
+        {
+          "name": "رشته آش 440 گرمی سبزدانه",
+          "oldPrice": 149900,
+          "newPrice": 119920,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/1401-رشته-آش-440-گرمی-سبزدانه.html"
+        },
+        {
+          "name": "رشته آش 450 گرمی آموتیا",
+          "oldPrice": 185000,
+          "newPrice": 166500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/176361-رشته-آش-450-گرمی-آموتیا.html"
+        },
+        {
+          "name": "رشته آش 400 گرمی ترخینه",
+          "oldPrice": 199950,
+          "newPrice": 176956,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/53992-رشته-آش-400-گرمی-ترخینه.html"
+        },
+        {
+          "name": "رشته پلویی 400 گرمی ترخینه",
+          "oldPrice": 199950,
+          "newPrice": 176956,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/رشته/53993-رشته-پلویی-400-گرمی-ترخینه.html"
         }
       ],
-      "count": 636,
+      "count": 640,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:41.008990+00:00",
+      "updatedAt": "2026-12-05T22:21:44.581047+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -15504,9 +15568,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 636,
-      "pages": 124,
-      "updatedAt": "2026-12-05T22:21:41.008990+00:00",
+      "count": 640,
+      "pages": 125,
+      "updatedAt": "2026-12-05T22:21:44.581047+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
