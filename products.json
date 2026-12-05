@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:14:32.607381+00:00",
+  "updatedAt": "2026-12-05T22:14:38.160542+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3849,6 +3849,86 @@
       "discount": 50,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/175890-مسواک-متوسط-اکسترا-کلینینگ-بنسر.html"
+    },
+    {
+      "name": "خمیر دندان بچه توت فرنگی 90 گرمی سیلورگیت",
+      "oldPrice": 200510,
+      "newPrice": 174444,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179009-خمیر-دندان-بچه-توت-فرنگی-90-گرمی-سیلورگیت.html"
+    },
+    {
+      "name": "خمیر دندان طراوت بخش نعنایی 125 گرمی کلوس آپ",
+      "oldPrice": 203400,
+      "newPrice": 183060,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/167487-خمیر-دندان-طراوت-بخش-نعنایی-125-گرمی-کلوس-آپ.html"
+    },
+    {
+      "name": "خمیر دندان خردسال با طعم توت فرنگی 75 گرمی بایونمل",
+      "oldPrice": 211300,
+      "newPrice": 183831,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179099-خمیر-دندان-خردسال-با-طعم-توت-فرنگی-75-گرمی-بایونمل.html"
+    },
+    {
+      "name": "خمیردندان مخصوص جلوگیری از پوسیدگی 100 میلی لیتری کرند",
+      "oldPrice": 213460,
+      "newPrice": 181441,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/172290-خمیردندان-مخصوص-جلوگیری-از-پوسیدگی-100-میلی-لیتری-کرند.html"
+    },
+    {
+      "name": "خمیر دندان سفید کننده خنک کننده 125 گرمی کلوس آپ",
+      "oldPrice": 221500,
+      "newPrice": 199350,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/167485-خمیر-دندان-سفید-کننده-خنک-کننده-125-گرمی-کلوس-آپ.html"
+    },
+    {
+      "name": "خمیر دندان سفید کننده 125 گرمی کلوس آپ",
+      "oldPrice": 221500,
+      "newPrice": 199350,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/167486-خمیر-دندان-سفید-کننده--125-گرمی-کلوس-آپ.html"
+    },
+    {
+      "name": "خمیر دندان با اثر طولانی مدت 130 گرمی مریدنت",
+      "oldPrice": 221630,
+      "newPrice": 195034,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/8283-خمیر-دندان-با-اثر-طولانی-مدت-130-گرمی-مریدنت.html"
+    },
+    {
+      "name": "خمیر دندان ژله ای کودک با طعم بستنی 70 گرمی فریس",
+      "oldPrice": 225000,
+      "newPrice": 168750,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/166845-خمیر-دندان-ژله-ای-کودک-با-طعم-بستنی-70-گرمی-فریس.html"
+    },
+    {
+      "name": "خمیر دندان ژله ای کودک با طعم آدامس 70 گرمی فریس",
+      "oldPrice": 225000,
+      "newPrice": 168750,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/166847-خمیر-دندان-ژله-ای-کودک-با-طعم-آدامس-70-گرمی-فریس.html"
+    },
+    {
+      "name": "خمیر دندان سفید کننده با طعم نعنا 130 گرمی مریدنت",
+      "oldPrice": 227580,
+      "newPrice": 200270,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179444-خمیر-دندان-سفید-کننده-با-طعم-نعنا-130-گرمی-مریدنت.html"
     }
   ],
   "stores": {
@@ -6511,7 +6591,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 24,
+      "pages": 25,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -7720,14 +7800,94 @@
           "discount": 50,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/175890-مسواک-متوسط-اکسترا-کلینینگ-بنسر.html"
+        },
+        {
+          "name": "خمیر دندان بچه توت فرنگی 90 گرمی سیلورگیت",
+          "oldPrice": 200510,
+          "newPrice": 174444,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179009-خمیر-دندان-بچه-توت-فرنگی-90-گرمی-سیلورگیت.html"
+        },
+        {
+          "name": "خمیر دندان طراوت بخش نعنایی 125 گرمی کلوس آپ",
+          "oldPrice": 203400,
+          "newPrice": 183060,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/167487-خمیر-دندان-طراوت-بخش-نعنایی-125-گرمی-کلوس-آپ.html"
+        },
+        {
+          "name": "خمیر دندان خردسال با طعم توت فرنگی 75 گرمی بایونمل",
+          "oldPrice": 211300,
+          "newPrice": 183831,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179099-خمیر-دندان-خردسال-با-طعم-توت-فرنگی-75-گرمی-بایونمل.html"
+        },
+        {
+          "name": "خمیردندان مخصوص جلوگیری از پوسیدگی 100 میلی لیتری کرند",
+          "oldPrice": 213460,
+          "newPrice": 181441,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/172290-خمیردندان-مخصوص-جلوگیری-از-پوسیدگی-100-میلی-لیتری-کرند.html"
+        },
+        {
+          "name": "خمیر دندان سفید کننده خنک کننده 125 گرمی کلوس آپ",
+          "oldPrice": 221500,
+          "newPrice": 199350,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/167485-خمیر-دندان-سفید-کننده-خنک-کننده-125-گرمی-کلوس-آپ.html"
+        },
+        {
+          "name": "خمیر دندان سفید کننده 125 گرمی کلوس آپ",
+          "oldPrice": 221500,
+          "newPrice": 199350,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/167486-خمیر-دندان-سفید-کننده--125-گرمی-کلوس-آپ.html"
+        },
+        {
+          "name": "خمیر دندان با اثر طولانی مدت 130 گرمی مریدنت",
+          "oldPrice": 221630,
+          "newPrice": 195034,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/8283-خمیر-دندان-با-اثر-طولانی-مدت-130-گرمی-مریدنت.html"
+        },
+        {
+          "name": "خمیر دندان ژله ای کودک با طعم بستنی 70 گرمی فریس",
+          "oldPrice": 225000,
+          "newPrice": 168750,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/166845-خمیر-دندان-ژله-ای-کودک-با-طعم-بستنی-70-گرمی-فریس.html"
+        },
+        {
+          "name": "خمیر دندان ژله ای کودک با طعم آدامس 70 گرمی فریس",
+          "oldPrice": 225000,
+          "newPrice": 168750,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/166847-خمیر-دندان-ژله-ای-کودک-با-طعم-آدامس-70-گرمی-فریس.html"
+        },
+        {
+          "name": "خمیر دندان سفید کننده با طعم نعنا 130 گرمی مریدنت",
+          "oldPrice": 227580,
+          "newPrice": 200270,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179444-خمیر-دندان-سفید-کننده-با-طعم-نعنا-130-گرمی-مریدنت.html"
         }
       ],
-      "count": 151,
+      "count": 161,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:14:32.607325+00:00",
+      "updatedAt": "2026-12-05T22:14:38.160484+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -7743,9 +7903,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 151,
-      "pages": 24,
-      "updatedAt": "2026-12-05T22:14:32.607325+00:00",
+      "count": 161,
+      "pages": 25,
+      "updatedAt": "2026-12-05T22:14:38.160484+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
