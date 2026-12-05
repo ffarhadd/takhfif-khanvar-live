@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:11:27.355111+00:00",
+  "updatedAt": "2026-12-05T22:11:31.486027+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1809,6 +1809,102 @@
       "discount": 10,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%84%D9%BE%D9%87-%D9%85%D8%B1%D8%BA%D9%88%D8%A8-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "ماست همزده پر چرب 1800 گرمی سون کاله",
+      "oldPrice": 468000,
+      "newPrice": 424349,
+      "discount": 9,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%B3%D9%88%D9%86-%D9%87%D9%85%D8%B2%D8%AF%D9%87-%D9%BE%D8%B1-%DA%86%D8%B1%D8%A8-1800-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "تخم مرغ 30 عددی نوبار",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
+    },
+    {
+      "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
+    },
+    {
+      "name": "تخم مرغ 30 عددی کیارنگ",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
+    },
+    {
+      "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
+    },
+    {
+      "name": "تخم مرغ 30 عددی یامور",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
+    },
+    {
+      "name": "تخم مرغ 30 عددی شقایق سرخه سار",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
+    },
+    {
+      "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
+    },
+    {
+      "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
+    },
+    {
+      "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
+    },
+    {
+      "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
+    },
+    {
+      "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
+      "oldPrice": 665000,
+      "newPrice": 609000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
     }
   ],
   "stores": {
@@ -1817,7 +1913,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 21,
+      "pages": 22,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3626,12 +3722,108 @@
           "discount": 10,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%84%D9%BE%D9%87-%D9%85%D8%B1%D8%BA%D9%88%D8%A8-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "ماست همزده پر چرب 1800 گرمی سون کاله",
+          "oldPrice": 468000,
+          "newPrice": 424349,
+          "discount": 9,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%B3%D9%88%D9%86-%D9%87%D9%85%D8%B2%D8%AF%D9%87-%D9%BE%D8%B1-%DA%86%D8%B1%D8%A8-1800-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "تخم مرغ 30 عددی نوبار",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
+        },
+        {
+          "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
+        },
+        {
+          "name": "تخم مرغ 30 عددی کیارنگ",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
+        },
+        {
+          "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
+        },
+        {
+          "name": "تخم مرغ 30 عددی یامور",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
+        },
+        {
+          "name": "تخم مرغ 30 عددی شقایق سرخه سار",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
+        },
+        {
+          "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
+        },
+        {
+          "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
+        },
+        {
+          "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
+        },
+        {
+          "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
+        },
+        {
+          "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
+          "oldPrice": 665000,
+          "newPrice": 609000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
         }
       ],
-      "count": 226,
+      "count": 238,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:11:27.355071+00:00",
+      "updatedAt": "2026-12-05T22:11:31.485983+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -3639,9 +3831,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 226,
-      "pages": 21,
-      "updatedAt": "2026-12-05T22:11:27.355071+00:00",
+      "count": 238,
+      "pages": 22,
+      "updatedAt": "2026-12-05T22:11:31.485983+00:00",
       "error": ""
     },
     "shahrvand": {
