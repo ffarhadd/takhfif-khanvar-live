@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:10:28.613945+00:00",
+  "updatedAt": "2026-12-05T22:10:32.739337+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -777,6 +777,94 @@
       "discount": 20,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D9%84%DB%8C%D9%85%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
+    },
+    {
+      "name": "ماالشعیر استوایی 1 لیتری هی دی",
+      "oldPrice": 143900,
+      "newPrice": 115120,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
+    },
+    {
+      "name": "نوشابه لیمویی 1.5 لیتری فانتا",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+    },
+    {
+      "name": "نوشابه پرتقالی 1.5 لیتری کانادا درای",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A7%DB%8C"
+    },
+    {
+      "name": "نوشابه کولا 1.5 لیتری کانادا درای",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A7%DB%8C"
+    },
+    {
+      "name": "آبمیوه انبه 200 سی سی سان استار",
+      "oldPrice": 65000,
+      "newPrice": 52000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A7%D9%86%D8%A8%D9%87-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه آلبالو 1 لیتری سان استار",
+      "oldPrice": 340000,
+      "newPrice": 272000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "نکتار انبه 1 لیتری فروت لند",
+      "oldPrice": 340000,
+      "newPrice": 278800,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B11-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A7%D9%86%D8%A8%D9%87-%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AF"
+    },
+    {
+      "name": "آبمیوه انبه 750 سی سی کاریز",
+      "oldPrice": 255000,
+      "newPrice": 213894,
+      "discount": 16,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-750-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D8%B1%DB%8C%D8%B2"
+    },
+    {
+      "name": "آبمیوه مخلوط آناناس و سیب 750 سی سی کاریز",
+      "oldPrice": 255000,
+      "newPrice": 213894,
+      "discount": 16,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%85%D8%AE%D9%84%D9%88%D8%B7-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-%D9%88-%D8%B3%DB%8C%D8%A8-750-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D8%B1%DB%8C%D8%B2"
+    },
+    {
+      "name": "آب آشامیدنی 500 سی سی دسانی",
+      "oldPrice": 25000,
+      "newPrice": 21125,
+      "discount": 16,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
+      "name": "آب آشامیدنی 1.5 لیتری دسانی",
+      "oldPrice": 45000,
+      "newPrice": 38187,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
     }
   ],
   "stores": {
@@ -785,7 +873,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 8,
+      "pages": 9,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1562,12 +1650,100 @@
           "discount": 20,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D9%84%DB%8C%D9%85%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
+        },
+        {
+          "name": "ماالشعیر استوایی 1 لیتری هی دی",
+          "oldPrice": 143900,
+          "newPrice": 115120,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
+        },
+        {
+          "name": "نوشابه لیمویی 1.5 لیتری فانتا",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+        },
+        {
+          "name": "نوشابه پرتقالی 1.5 لیتری کانادا درای",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A7%DB%8C"
+        },
+        {
+          "name": "نوشابه کولا 1.5 لیتری کانادا درای",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A7%DB%8C"
+        },
+        {
+          "name": "آبمیوه انبه 200 سی سی سان استار",
+          "oldPrice": 65000,
+          "newPrice": 52000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A7%D9%86%D8%A8%D9%87-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه آلبالو 1 لیتری سان استار",
+          "oldPrice": 340000,
+          "newPrice": 272000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "نکتار انبه 1 لیتری فروت لند",
+          "oldPrice": 340000,
+          "newPrice": 278800,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B11-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A7%D9%86%D8%A8%D9%87-%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AF"
+        },
+        {
+          "name": "آبمیوه انبه 750 سی سی کاریز",
+          "oldPrice": 255000,
+          "newPrice": 213894,
+          "discount": 16,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-750-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D8%B1%DB%8C%D8%B2"
+        },
+        {
+          "name": "آبمیوه مخلوط آناناس و سیب 750 سی سی کاریز",
+          "oldPrice": 255000,
+          "newPrice": 213894,
+          "discount": 16,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%85%D8%AE%D9%84%D9%88%D8%B7-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-%D9%88-%D8%B3%DB%8C%D8%A8-750-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D8%B1%DB%8C%D8%B2"
+        },
+        {
+          "name": "آب آشامیدنی 500 سی سی دسانی",
+          "oldPrice": 25000,
+          "newPrice": 21125,
+          "discount": 16,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
+          "name": "آب آشامیدنی 1.5 لیتری دسانی",
+          "oldPrice": 45000,
+          "newPrice": 38187,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
         }
       ],
-      "count": 97,
+      "count": 108,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:10:28.613919+00:00",
+      "updatedAt": "2026-12-05T22:10:32.739308+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -1575,9 +1751,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 97,
-      "pages": 8,
-      "updatedAt": "2026-12-05T22:10:28.613919+00:00",
+      "count": 108,
+      "pages": 9,
+      "updatedAt": "2026-12-05T22:10:32.739308+00:00",
       "error": ""
     },
     "shahrvand": {
