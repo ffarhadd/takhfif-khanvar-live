@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:09:20.142318+00:00",
+  "updatedAt": "2026-12-05T22:09:24.269347+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -681,6 +681,102 @@
       "discount": 15,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
+    },
+    {
+      "name": "نوشابه لیموناد شیشه 280 سی سی زمزم",
+      "oldPrice": 71500,
+      "newPrice": 53625,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/280%D8%B2%D9%85%D8%B2%D9%85ml-%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%D8%B4%DB%8C%D8%B4%D9%87"
+    },
+    {
+      "name": "نوشابه لیموناد 1 لیتری زمزم",
+      "oldPrice": 104000,
+      "newPrice": 78000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B2%D9%85%D8%B2%D9%85"
+    },
+    {
+      "name": "شربت آلبالو 1800گرمی موریس سان استار",
+      "oldPrice": 820000,
+      "newPrice": 615000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "شربت آناناس 1800گرمی موریس سان استار",
+      "oldPrice": 920000,
+      "newPrice": 690000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "نکتار آناناس 200 سی سی ساندیس",
+      "oldPrice": 40000,
+      "newPrice": 31900,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+    },
+    {
+      "name": "نوشابه پرتقالی 1.5 لیتری فانتا",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+    },
+    {
+      "name": "نوشابه 1.5 لیتری اسپرایت",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A7%D8%B3%D9%BE%D8%B1%D8%A7%DB%8C%D8%AA"
+    },
+    {
+      "name": "نوشابه پرتقالی 300 سی سی فانتا",
+      "oldPrice": 63250,
+      "newPrice": 50600,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-300%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+    },
+    {
+      "name": "نوشابه لیمویی 300 سی سی پت اسپرایت",
+      "oldPrice": 63250,
+      "newPrice": 50600,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-300-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%AA-%D8%A7%D8%B3%D9%BE%D8%B1%D8%A7%DB%8C%D8%AA"
+    },
+    {
+      "name": "نوشابه پرتقالی 330 سی سی فانتا",
+      "oldPrice": 107000,
+      "newPrice": 85600,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-330%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+    },
+    {
+      "name": "نوشابه 330 سی سی قوطی اسپرایت",
+      "oldPrice": 107000,
+      "newPrice": 85600,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%B1%D8%A7%DB%8C%D8%AA-330-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%82%D9%88%D8%B7%DB%8C"
+    },
+    {
+      "name": "ماالشعیر لیمو 1 لیتری هی دی",
+      "oldPrice": 143900,
+      "newPrice": 115120,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D9%84%DB%8C%D9%85%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
     }
   ],
   "stores": {
@@ -689,7 +785,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 7,
+      "pages": 8,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1370,12 +1466,108 @@
           "discount": 15,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
+        },
+        {
+          "name": "نوشابه لیموناد شیشه 280 سی سی زمزم",
+          "oldPrice": 71500,
+          "newPrice": 53625,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/280%D8%B2%D9%85%D8%B2%D9%85ml-%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%D8%B4%DB%8C%D8%B4%D9%87"
+        },
+        {
+          "name": "نوشابه لیموناد 1 لیتری زمزم",
+          "oldPrice": 104000,
+          "newPrice": 78000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B2%D9%85%D8%B2%D9%85"
+        },
+        {
+          "name": "شربت آلبالو 1800گرمی موریس سان استار",
+          "oldPrice": 820000,
+          "newPrice": 615000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "شربت آناناس 1800گرمی موریس سان استار",
+          "oldPrice": 920000,
+          "newPrice": 690000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "نکتار آناناس 200 سی سی ساندیس",
+          "oldPrice": 40000,
+          "newPrice": 31900,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+        },
+        {
+          "name": "نوشابه پرتقالی 1.5 لیتری فانتا",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+        },
+        {
+          "name": "نوشابه 1.5 لیتری اسپرایت",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A7%D8%B3%D9%BE%D8%B1%D8%A7%DB%8C%D8%AA"
+        },
+        {
+          "name": "نوشابه پرتقالی 300 سی سی فانتا",
+          "oldPrice": 63250,
+          "newPrice": 50600,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-300%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+        },
+        {
+          "name": "نوشابه لیمویی 300 سی سی پت اسپرایت",
+          "oldPrice": 63250,
+          "newPrice": 50600,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-300-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%AA-%D8%A7%D8%B3%D9%BE%D8%B1%D8%A7%DB%8C%D8%AA"
+        },
+        {
+          "name": "نوشابه پرتقالی 330 سی سی فانتا",
+          "oldPrice": 107000,
+          "newPrice": 85600,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-330%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+        },
+        {
+          "name": "نوشابه 330 سی سی قوطی اسپرایت",
+          "oldPrice": 107000,
+          "newPrice": 85600,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%B1%D8%A7%DB%8C%D8%AA-330-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%82%D9%88%D8%B7%DB%8C"
+        },
+        {
+          "name": "ماالشعیر لیمو 1 لیتری هی دی",
+          "oldPrice": 143900,
+          "newPrice": 115120,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D9%84%DB%8C%D9%85%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
         }
       ],
-      "count": 85,
+      "count": 97,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:09:20.142284+00:00",
+      "updatedAt": "2026-12-05T22:09:24.269321+00:00",
       "startedAt": "2026-12-05T22:08:50.839052+00:00"
     }
   },
@@ -1383,9 +1575,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 85,
-      "pages": 7,
-      "updatedAt": "2026-12-05T22:09:20.142284+00:00",
+      "count": 97,
+      "pages": 8,
+      "updatedAt": "2026-12-05T22:09:24.269321+00:00",
       "error": ""
     },
     "shahrvand": {
