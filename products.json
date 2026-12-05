@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:16:04.611748+00:00",
+  "updatedAt": "2026-12-05T22:16:08.077995+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4401,6 +4401,14 @@
       "discount": 15,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179208-کاندوم-5-کاره-گرم-ساده-12-عددی-کدکس.html"
+    },
+    {
+      "name": "مداد رنگی 6 رنگ آریا",
+      "oldPrice": 297000,
+      "newPrice": 255420,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-طراحی-و-نقاشی/رنگ-آمیزی/مداد-رنگی/179674-مداد-رنگی-6-رنگ-آریا.html"
     }
   ],
   "stores": {
@@ -7063,7 +7071,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 46,
+      "pages": 47,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -8824,14 +8832,22 @@
           "discount": 15,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179208-کاندوم-5-کاره-گرم-ساده-12-عددی-کدکس.html"
+        },
+        {
+          "name": "مداد رنگی 6 رنگ آریا",
+          "oldPrice": 297000,
+          "newPrice": 255420,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-طراحی-و-نقاشی/رنگ-آمیزی/مداد-رنگی/179674-مداد-رنگی-6-رنگ-آریا.html"
         }
       ],
-      "count": 220,
+      "count": 221,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:16:04.611667+00:00",
+      "updatedAt": "2026-12-05T22:16:08.077928+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -8847,9 +8863,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 220,
-      "pages": 46,
-      "updatedAt": "2026-12-05T22:16:04.611667+00:00",
+      "count": 221,
+      "pages": 47,
+      "updatedAt": "2026-12-05T22:16:08.077928+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
