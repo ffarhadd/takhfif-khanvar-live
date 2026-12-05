@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:16:36.478299+00:00",
+  "updatedAt": "2026-12-05T22:16:41.352650+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4425,6 +4425,134 @@
       "discount": 20,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-و-لوازم-اداری/مجموعه-لوازم-اداری/قیچی-اداری/175084-قیچی-حیوانات-بارک.html"
+    },
+    {
+      "name": "پودر نابود کننده حشرات خزنده 100 گرمی تارومار",
+      "oldPrice": 95000,
+      "newPrice": 85500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174620-پودر-نابود-کننده-حشرات-خزنده-100-گرمی-تارومار.html"
+    },
+    {
+      "name": "پودر حشره کش 130 گرمی اتک",
+      "oldPrice": 95000,
+      "newPrice": 83600,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174744-پودر-حشره-کش-130-گرمی-اتک.html"
+    },
+    {
+      "name": "اسفنج براق کننده نیو شو",
+      "oldPrice": 138168,
+      "newPrice": 118825,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/178376-اسفنج-براق-کننده-نیو-شو.html"
+    },
+    {
+      "name": "واکس ابری بی رنگ براق کننده پاندا",
+      "oldPrice": 148500,
+      "newPrice": 118800,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36099-واکس-ابری-بی-رنگ-براق-کننده-پاندا.html"
+    },
+    {
+      "name": "کیسه فریزر چسبی 100 عددی بادوک",
+      "oldPrice": 149900,
+      "newPrice": 119920,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/66507-کیسه-فریزر-چسبی-100-عددی-بادوک.html"
+    },
+    {
+      "name": "کیسه فریزر تقویمی 100 عددی ریحانه",
+      "oldPrice": 159000,
+      "newPrice": 143100,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/175846-کیسه-فریزر-تقویمی-100-عددی-ریحانه.html"
+    },
+    {
+      "name": "واکس ابری مشکی ساتل",
+      "oldPrice": 159500,
+      "newPrice": 127600,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36094-واکس-ابری-مشکی-ساتل.html"
+    },
+    {
+      "name": "واکس فوری اسفنجی بی رنگ ساتل",
+      "oldPrice": 159500,
+      "newPrice": 127600,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170021-واکس-فوری-اسفنجی-بی-رنگ-ساتل.html"
+    },
+    {
+      "name": "کیسه فریزر 100 عددی باپوک",
+      "oldPrice": 159500,
+      "newPrice": 111650,
+      "discount": 30,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/174340-کیسه-فریزر-100-عددی-باپوک.html"
+    },
+    {
+      "name": "کیسه فریزر 100 عددی وستا",
+      "oldPrice": 183900,
+      "newPrice": 150798,
+      "discount": 18,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/175847-کیسه-فریزر-100-عددی-وستا.html"
+    },
+    {
+      "name": "کیسه زباله سایز متوسط 20 عددی لندی",
+      "oldPrice": 190000,
+      "newPrice": 142500,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-زباله/174478-کیسه-زباله-سایز-متوسط-20-عددی-لندی.html"
+    },
+    {
+      "name": "کیسه زباله بزرگ 15 عددی لندی",
+      "oldPrice": 190000,
+      "newPrice": 157700,
+      "discount": 17,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-زباله/175484-کیسه-زباله-بزرگ-15-عددی-لندی.html"
+    },
+    {
+      "name": "کیسه زباله متوسط 20 عددی لندی",
+      "oldPrice": 190000,
+      "newPrice": 157700,
+      "discount": 17,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-زباله/175485-کیسه-زباله-متوسط--20-عددی-لندی.html"
+    },
+    {
+      "name": "واکس ابری مشکی بلدرچین",
+      "oldPrice": 198859,
+      "newPrice": 178973,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37511-واکس-ابری-مشکی--بلدرچین.html"
+    },
+    {
+      "name": "واکس ابری مگا بی رنگ بلدرچین",
+      "oldPrice": 198859,
+      "newPrice": 178973,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170307-واکس-ابری-مگا-بی-رنگ-بلدرچین.html"
+    },
+    {
+      "name": "واکس ابری مگا قهوه ای بلدرچین",
+      "oldPrice": 198859,
+      "newPrice": 178973,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170578-واکس-ابری-مگا-قهوه-ای-بلدرچین.html"
     }
   ],
   "stores": {
@@ -7087,7 +7215,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 54,
+      "pages": 55,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -8872,14 +9000,142 @@
           "discount": 20,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-و-لوازم-اداری/مجموعه-لوازم-اداری/قیچی-اداری/175084-قیچی-حیوانات-بارک.html"
+        },
+        {
+          "name": "پودر نابود کننده حشرات خزنده 100 گرمی تارومار",
+          "oldPrice": 95000,
+          "newPrice": 85500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174620-پودر-نابود-کننده-حشرات-خزنده-100-گرمی-تارومار.html"
+        },
+        {
+          "name": "پودر حشره کش 130 گرمی اتک",
+          "oldPrice": 95000,
+          "newPrice": 83600,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174744-پودر-حشره-کش-130-گرمی-اتک.html"
+        },
+        {
+          "name": "اسفنج براق کننده نیو شو",
+          "oldPrice": 138168,
+          "newPrice": 118825,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/178376-اسفنج-براق-کننده-نیو-شو.html"
+        },
+        {
+          "name": "واکس ابری بی رنگ براق کننده پاندا",
+          "oldPrice": 148500,
+          "newPrice": 118800,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36099-واکس-ابری-بی-رنگ-براق-کننده-پاندا.html"
+        },
+        {
+          "name": "کیسه فریزر چسبی 100 عددی بادوک",
+          "oldPrice": 149900,
+          "newPrice": 119920,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/66507-کیسه-فریزر-چسبی-100-عددی-بادوک.html"
+        },
+        {
+          "name": "کیسه فریزر تقویمی 100 عددی ریحانه",
+          "oldPrice": 159000,
+          "newPrice": 143100,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/175846-کیسه-فریزر-تقویمی-100-عددی-ریحانه.html"
+        },
+        {
+          "name": "واکس ابری مشکی ساتل",
+          "oldPrice": 159500,
+          "newPrice": 127600,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36094-واکس-ابری-مشکی-ساتل.html"
+        },
+        {
+          "name": "واکس فوری اسفنجی بی رنگ ساتل",
+          "oldPrice": 159500,
+          "newPrice": 127600,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170021-واکس-فوری-اسفنجی-بی-رنگ-ساتل.html"
+        },
+        {
+          "name": "کیسه فریزر 100 عددی باپوک",
+          "oldPrice": 159500,
+          "newPrice": 111650,
+          "discount": 30,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/174340-کیسه-فریزر-100-عددی-باپوک.html"
+        },
+        {
+          "name": "کیسه فریزر 100 عددی وستا",
+          "oldPrice": 183900,
+          "newPrice": 150798,
+          "discount": 18,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-فریزر/175847-کیسه-فریزر-100-عددی-وستا.html"
+        },
+        {
+          "name": "کیسه زباله سایز متوسط 20 عددی لندی",
+          "oldPrice": 190000,
+          "newPrice": 142500,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-زباله/174478-کیسه-زباله-سایز-متوسط-20-عددی-لندی.html"
+        },
+        {
+          "name": "کیسه زباله بزرگ 15 عددی لندی",
+          "oldPrice": 190000,
+          "newPrice": 157700,
+          "discount": 17,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-زباله/175484-کیسه-زباله-بزرگ-15-عددی-لندی.html"
+        },
+        {
+          "name": "کیسه زباله متوسط 20 عددی لندی",
+          "oldPrice": 190000,
+          "newPrice": 157700,
+          "discount": 17,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/نایلون-و-فویل/کیسه-زباله/175485-کیسه-زباله-متوسط--20-عددی-لندی.html"
+        },
+        {
+          "name": "واکس ابری مشکی بلدرچین",
+          "oldPrice": 198859,
+          "newPrice": 178973,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37511-واکس-ابری-مشکی--بلدرچین.html"
+        },
+        {
+          "name": "واکس ابری مگا بی رنگ بلدرچین",
+          "oldPrice": 198859,
+          "newPrice": 178973,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170307-واکس-ابری-مگا-بی-رنگ-بلدرچین.html"
+        },
+        {
+          "name": "واکس ابری مگا قهوه ای بلدرچین",
+          "oldPrice": 198859,
+          "newPrice": 178973,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170578-واکس-ابری-مگا-قهوه-ای-بلدرچین.html"
         }
       ],
-      "count": 223,
+      "count": 239,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:16:36.478236+00:00",
+      "updatedAt": "2026-12-05T22:16:41.352595+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -8895,9 +9151,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 223,
-      "pages": 54,
-      "updatedAt": "2026-12-05T22:16:36.478236+00:00",
+      "count": 239,
+      "pages": 55,
+      "updatedAt": "2026-12-05T22:16:41.352595+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
