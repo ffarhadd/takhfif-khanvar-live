@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:09.904649+00:00",
+  "updatedAt": "2026-12-05T22:21:13.889037+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7345,6 +7345,118 @@
       "discount": 6,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-جامد/170189-روغن-خوراکی-بدون-چربی-ترانس-حاوی-امگا-5-کیلویی-لادن.html"
+    },
+    {
+      "name": "سس مخلوط روغن زیتون بکر و سرکه خرما 270 میلی لیتری سبزینه تک",
+      "oldPrice": 512100,
+      "newPrice": 450648,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/170513-سس-مخلوط-روغن-زیتون-بکر-و-سرکه-خرما-270-میلی-لیتری-سبزینه-تک.html"
+    },
+    {
+      "name": "روغن زیتون خالص 250 میلی لیتری لادن طلایی",
+      "oldPrice": 550000,
+      "newPrice": 429000,
+      "discount": 22,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/166458-روغن-زیتون-خالص-250-میلی-لیتری-لادن-طلایی.html"
+    },
+    {
+      "name": "روغن زیتون 250 میلی لیتری فومنات",
+      "oldPrice": 765000,
+      "newPrice": 650250,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/177951-روغن-زیتون-250-میلی-لیتری-فومنات.html"
+    },
+    {
+      "name": "روغن زیتون تصفیه شده 225 گرمی ورینا",
+      "oldPrice": 777500,
+      "newPrice": 660875,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/1200-روغن-زیتون-تصفیه-شده-225-گرمی-ورینا.html"
+    },
+    {
+      "name": "روغن زیتون فرابکر 270 میلی لیتری سبزینه تک",
+      "oldPrice": 806000,
+      "newPrice": 709280,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/169282-روغن-زیتون-فرابکر-270-میلی-لیتری-سبزینه-تک.html"
+    },
+    {
+      "name": "روغن زیتون بی بو 270 میلی لیتری سبزینه تک",
+      "oldPrice": 806000,
+      "newPrice": 709280,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/169948-روغن-زیتون-بی-بو-270-میلی-لیتری-سبزینه-تک.html"
+    },
+    {
+      "name": "روغن زیتون بکر 500 میلی لیتری لادن طلایی",
+      "oldPrice": 1100000,
+      "newPrice": 858000,
+      "discount": 22,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/166457-روغن-زیتون-بکر-500-میلی-لیتری-لادن-طلایی.html"
+    },
+    {
+      "name": "روغن زیتون خالص 500 میلی لیتری لادن طلایی",
+      "oldPrice": 1100000,
+      "newPrice": 858000,
+      "discount": 22,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/166459-روغن-زیتون-خالص-500-میلی-لیتری-لادن-طلایی.html"
+    },
+    {
+      "name": "روغن زیتون تصفیه شده 500 میلی لیتری دراویل",
+      "oldPrice": 1370000,
+      "newPrice": 1164500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/175552-روغن-زیتون-تصفیه-شده-500-میلی-لیتری-دراویل.html"
+    },
+    {
+      "name": "روغن زیتون فرابکر 500 میلی لیتری در اویل",
+      "oldPrice": 1370000,
+      "newPrice": 1164500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/175792-روغن-زیتون-فرابکر-500-میلی-لیتری-در-اویل.html"
+    },
+    {
+      "name": "روغن زیتون فرابکر 500 میلی لیتری سی سام",
+      "oldPrice": 1390000,
+      "newPrice": 1223200,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/167577-روغن-زیتون-فرابکر-500-میلی-لیتری-سی-سام.html"
+    },
+    {
+      "name": "روغن زیتون تصفیه شده 500 میلی لیتری سی سام",
+      "oldPrice": 1390000,
+      "newPrice": 1223200,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/167579-روغن-زیتون-تصفیه-شده-500-میلی-لیتری-سی-سام.html"
+    },
+    {
+      "name": "روغن زیتون تصفیه شده 450 گرمی ورینا",
+      "oldPrice": 1477500,
+      "newPrice": 1255875,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/1199-روغن-زیتون-تصفیه-شده-450-گرمی-ورینا.html"
+    },
+    {
+      "name": "روغن زیتون برای انواع سالاد، پخت و پزو سرخ کردن 500 میلی لیتری میلانو",
+      "oldPrice": 1560000,
+      "newPrice": 1326000,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/177048-روغن-زیتون-برای-انواع-سالاد،-پخت-و-پزو-سرخ-کردن--500-میلی-لیتری-میلانو.html"
     }
   ],
   "stores": {
@@ -10007,7 +10119,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 116,
+      "pages": 117,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -14712,15 +14824,127 @@
           "discount": 6,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-جامد/170189-روغن-خوراکی-بدون-چربی-ترانس-حاوی-امگا-5-کیلویی-لادن.html"
+        },
+        {
+          "name": "سس مخلوط روغن زیتون بکر و سرکه خرما 270 میلی لیتری سبزینه تک",
+          "oldPrice": 512100,
+          "newPrice": 450648,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/170513-سس-مخلوط-روغن-زیتون-بکر-و-سرکه-خرما-270-میلی-لیتری-سبزینه-تک.html"
+        },
+        {
+          "name": "روغن زیتون خالص 250 میلی لیتری لادن طلایی",
+          "oldPrice": 550000,
+          "newPrice": 429000,
+          "discount": 22,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/166458-روغن-زیتون-خالص-250-میلی-لیتری-لادن-طلایی.html"
+        },
+        {
+          "name": "روغن زیتون 250 میلی لیتری فومنات",
+          "oldPrice": 765000,
+          "newPrice": 650250,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/177951-روغن-زیتون-250-میلی-لیتری-فومنات.html"
+        },
+        {
+          "name": "روغن زیتون تصفیه شده 225 گرمی ورینا",
+          "oldPrice": 777500,
+          "newPrice": 660875,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/1200-روغن-زیتون-تصفیه-شده-225-گرمی-ورینا.html"
+        },
+        {
+          "name": "روغن زیتون فرابکر 270 میلی لیتری سبزینه تک",
+          "oldPrice": 806000,
+          "newPrice": 709280,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/169282-روغن-زیتون-فرابکر-270-میلی-لیتری-سبزینه-تک.html"
+        },
+        {
+          "name": "روغن زیتون بی بو 270 میلی لیتری سبزینه تک",
+          "oldPrice": 806000,
+          "newPrice": 709280,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/169948-روغن-زیتون-بی-بو-270-میلی-لیتری-سبزینه-تک.html"
+        },
+        {
+          "name": "روغن زیتون بکر 500 میلی لیتری لادن طلایی",
+          "oldPrice": 1100000,
+          "newPrice": 858000,
+          "discount": 22,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/166457-روغن-زیتون-بکر-500-میلی-لیتری-لادن-طلایی.html"
+        },
+        {
+          "name": "روغن زیتون خالص 500 میلی لیتری لادن طلایی",
+          "oldPrice": 1100000,
+          "newPrice": 858000,
+          "discount": 22,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/166459-روغن-زیتون-خالص-500-میلی-لیتری-لادن-طلایی.html"
+        },
+        {
+          "name": "روغن زیتون تصفیه شده 500 میلی لیتری دراویل",
+          "oldPrice": 1370000,
+          "newPrice": 1164500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/175552-روغن-زیتون-تصفیه-شده-500-میلی-لیتری-دراویل.html"
+        },
+        {
+          "name": "روغن زیتون فرابکر 500 میلی لیتری در اویل",
+          "oldPrice": 1370000,
+          "newPrice": 1164500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/175792-روغن-زیتون-فرابکر-500-میلی-لیتری-در-اویل.html"
+        },
+        {
+          "name": "روغن زیتون فرابکر 500 میلی لیتری سی سام",
+          "oldPrice": 1390000,
+          "newPrice": 1223200,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/167577-روغن-زیتون-فرابکر-500-میلی-لیتری-سی-سام.html"
+        },
+        {
+          "name": "روغن زیتون تصفیه شده 500 میلی لیتری سی سام",
+          "oldPrice": 1390000,
+          "newPrice": 1223200,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/167579-روغن-زیتون-تصفیه-شده-500-میلی-لیتری-سی-سام.html"
+        },
+        {
+          "name": "روغن زیتون تصفیه شده 450 گرمی ورینا",
+          "oldPrice": 1477500,
+          "newPrice": 1255875,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/1199-روغن-زیتون-تصفیه-شده-450-گرمی-ورینا.html"
+        },
+        {
+          "name": "روغن زیتون برای انواع سالاد، پخت و پزو سرخ کردن 500 میلی لیتری میلانو",
+          "oldPrice": 1560000,
+          "newPrice": 1326000,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/177048-روغن-زیتون-برای-انواع-سالاد،-پخت-و-پزو-سرخ-کردن--500-میلی-لیتری-میلانو.html"
         }
       ],
-      "count": 588,
+      "count": 602,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:09.904574+00:00",
+      "updatedAt": "2026-12-05T22:21:13.888955+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -14736,9 +14960,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 588,
-      "pages": 116,
-      "updatedAt": "2026-12-05T22:21:09.904574+00:00",
+      "count": 602,
+      "pages": 117,
+      "updatedAt": "2026-12-05T22:21:13.888955+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
