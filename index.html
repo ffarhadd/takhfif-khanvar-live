@@ -987,7 +987,7 @@ function startFetch(){
   fetch(COLLECTION_WORKER_URL, {
     method: "POST",
     headers: {"Content-Type":"application/json"},
-    body: JSON.stringify({action:"run", turnstileToken:turnstileToken})
+    body: JSON.stringify({action:"run", stores:chosen, turnstileToken:turnstileToken})
   }).then(function(response){
     return response.json().then(function(data){
       if(!response.ok || !data.ok) throw new Error(data.error || "ارسال درخواست ناموفق بود");
