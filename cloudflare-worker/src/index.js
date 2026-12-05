@@ -38,8 +38,13 @@ export default {
     try { body = await request.json(); } catch (_) {
       return json({ ok: false, error: "invalid_json" }, 400, headers);
     }
-    if (!body || body.action !== "run" || !body.turnstileToken) {
-      return json({ ok: false, error: "captcha_required" }, 400, headers);
+    if (!body || body.action !== "run" || !body.turnstileToken || !Array.isArray(body.stores)) {
+      return json({ ok: false, error: "captcha_or_stores_required" }, 400, headers);
+    }
+    const allowedStores = ["ofogh", "shahrvand", "okala", "etka"];
+    const stores = [...new Set(body.stores)];
+    if (!stores.length || stores.some((store) => !allowedStores.includes(store))) {
+      return json({ ok: false, error: "invalid_stores" }, 400, headers);
     }
 
     const verifyForm = new URLSearchParams();
@@ -66,7 +71,7 @@ export default {
           "Content-Type": "application/json",
           "User-Agent": "takhfif-khanvar-worker"
         },
-        body: JSON.stringify({ ref: "main" })
+        body: JSON.stringify({ ref: "main", inputs: { stores: stores.join(",") } })
       }
     );
 
