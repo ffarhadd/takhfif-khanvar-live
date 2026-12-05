@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:18:57.826804+00:00",
+  "updatedAt": "2026-12-05T22:19:01.595776+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -6545,6 +6545,54 @@
       "discount": 12,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/ضد-عفونی-کننده/174473-چسب-حاوی-پد-بندآورنده-خونریزی-کیتوتک.html"
+    },
+    {
+      "name": "لیف ماساژ زبر برای جلوگیری از افتادگی پوست پلی استر شایلین",
+      "oldPrice": 291892,
+      "newPrice": 248108,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177921-لیف-ماساژ-زبر-برای-جلوگیری-از-افتادگی-پوست-پلی-استر-شایلین.html"
+    },
+    {
+      "name": "لیف حمام توری طرح گل کاتوس",
+      "oldPrice": 342600,
+      "newPrice": 291210,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177396-لیف-حمام-توری-طرح-گل-کاتوس.html"
+    },
+    {
+      "name": "لیف ماساژ زبر برای جلوگیری از افتادگی پوست شایلین",
+      "oldPrice": 352285,
+      "newPrice": 299442,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177920-لیف-ماساژ-زبر-برای-جلوگیری-از-افتادگی-پوست-شایلین.html"
+    },
+    {
+      "name": "لیف گیاهی لایه بردار پوست شایلین",
+      "oldPrice": 366376,
+      "newPrice": 311420,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177919-لیف-گیاهی-لایه-بردار-پوست-شایلین.html"
+    },
+    {
+      "name": "لیف لایه بردار الیاف طبیعی بیضی پشت کشدار نرگس گل",
+      "oldPrice": 486000,
+      "newPrice": 413100,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177394-لیف-لایه-بردار-الیاف-طبیعی-بیضی-پشت-کشدار-نرگس-گل.html"
+    },
+    {
+      "name": "لیف لایه بردار الیاف طبیعی پشت کمری نرگس گل",
+      "oldPrice": 793800,
+      "newPrice": 674730,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177392-لیف-لایه-بردار-الیاف-طبیعی-پشت-کمری-نرگس-گل.html"
     }
   ],
   "stores": {
@@ -9207,7 +9255,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 86,
+      "pages": 87,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -13112,14 +13160,62 @@
           "discount": 12,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/ضد-عفونی-کننده/174473-چسب-حاوی-پد-بندآورنده-خونریزی-کیتوتک.html"
+        },
+        {
+          "name": "لیف ماساژ زبر برای جلوگیری از افتادگی پوست پلی استر شایلین",
+          "oldPrice": 291892,
+          "newPrice": 248108,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177921-لیف-ماساژ-زبر-برای-جلوگیری-از-افتادگی-پوست-پلی-استر-شایلین.html"
+        },
+        {
+          "name": "لیف حمام توری طرح گل کاتوس",
+          "oldPrice": 342600,
+          "newPrice": 291210,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177396-لیف-حمام-توری-طرح-گل-کاتوس.html"
+        },
+        {
+          "name": "لیف ماساژ زبر برای جلوگیری از افتادگی پوست شایلین",
+          "oldPrice": 352285,
+          "newPrice": 299442,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177920-لیف-ماساژ-زبر-برای-جلوگیری-از-افتادگی-پوست-شایلین.html"
+        },
+        {
+          "name": "لیف گیاهی لایه بردار پوست شایلین",
+          "oldPrice": 366376,
+          "newPrice": 311420,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177919-لیف-گیاهی-لایه-بردار-پوست-شایلین.html"
+        },
+        {
+          "name": "لیف لایه بردار الیاف طبیعی بیضی پشت کشدار نرگس گل",
+          "oldPrice": 486000,
+          "newPrice": 413100,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177394-لیف-لایه-بردار-الیاف-طبیعی-بیضی-پشت-کشدار-نرگس-گل.html"
+        },
+        {
+          "name": "لیف لایه بردار الیاف طبیعی پشت کمری نرگس گل",
+          "oldPrice": 793800,
+          "newPrice": 674730,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/بهداشت/لیف/177392-لیف-لایه-بردار-الیاف-طبیعی-پشت-کمری-نرگس-گل.html"
         }
       ],
-      "count": 488,
+      "count": 494,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:18:57.826728+00:00",
+      "updatedAt": "2026-12-05T22:19:01.595688+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -13135,9 +13231,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 488,
-      "pages": 86,
-      "updatedAt": "2026-12-05T22:18:57.826728+00:00",
+      "count": 494,
+      "pages": 87,
+      "updatedAt": "2026-12-05T22:19:01.595688+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
