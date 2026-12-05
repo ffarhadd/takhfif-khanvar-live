@@ -7,6 +7,7 @@ import importlib.util
 import json
 import traceback
 import subprocess
+import os
 
 ROOT = Path(__file__).resolve().parent
 SPEC = importlib.util.spec_from_file_location("collector_server", ROOT / "server.py")
@@ -68,11 +69,16 @@ def main():
             print(f"Could not read previous snapshot: {exc}", flush=True)
 
     stores = previous.get("stores", {})
-    print("Sequential collection order: " + " -> ".join(ORDER), flush=True)
+    requested_store = os.environ.get("STORE_KEY", "").strip()
+    if requested_store and requested_store not in ORDER:
+        raise SystemExit(f"Unknown STORE_KEY: {requested_store}")
+    selected = (requested_store,) if requested_store else ORDER
+    print("Sequential collection order: " + " -> ".join(selected), flush=True)
 
-    for index, key in enumerate(ORDER, start=1):
+    for index, key in enumerate(selected, start=1):
         print(f"[{index}/{len(ORDER)}] Starting {collector.LABELS[key]}", flush=True)
         started = now()
+        previous_store = json.loads(json.dumps(stores.get(key) or {}))
         def checkpoint(products, pages, errors):
             # Keep the last complete snapshot visible while this refresh is incomplete.
             old = stores.get(key) or {}
@@ -126,23 +132,21 @@ def main():
             if result["ok"]:
                 stores[key] = result
                 print(f"{key}: COMPLETE — {len(products)} products / {pages} pages", flush=True)
+            elif previous_store.get("products"):
+                previous_store["lastAttemptAt"] = result["updatedAt"]
+                previous_store["lastAttemptError"] = result["error"] or "Incomplete collection"
+                stores[key] = previous_store
+                print(f"{key}: PARTIAL attempt; kept previous snapshot", flush=True)
             else:
-                # Keep the last complete snapshot if the current attempt was incomplete.
-                old = stores.get(key)
-                if old and old.get("ok"):
-                    old["lastAttemptAt"] = result["updatedAt"]
-                    old["lastAttemptError"] = result["error"]
-                    print(f"{key}: PARTIAL attempt; kept previous complete snapshot", flush=True)
-                else:
-                    stores[key] = result
-                    print(f"{key}: PARTIAL — {len(products)} products / {pages} pages", flush=True)
+                stores[key] = result
+                print(f"{key}: PARTIAL — {len(products)} products / {pages} pages", flush=True)
         except Exception as exc:
             message = str(exc)
-            old = stores.get(key)
-            if old and old.get("ok"):
-                old["lastAttemptAt"] = now()
-                old["lastAttemptError"] = message
-                print(f"{key}: FAILED; kept previous complete snapshot: {message}", flush=True)
+            if previous_store.get("products"):
+                previous_store["lastAttemptAt"] = now()
+                previous_store["lastAttemptError"] = message
+                stores[key] = previous_store
+                print(f"{key}: FAILED; kept previous snapshot: {message}", flush=True)
             else:
                 stores[key] = {
                     "ok": False, "partial": False, "store": key,
