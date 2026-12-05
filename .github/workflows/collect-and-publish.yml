@@ -77,6 +77,7 @@ jobs:
       - name: جمع‌آوری اکالا
         env:
           STORE_KEY: okala
+          OKALA_AREA: مرکز تهران
         run: python collect_all.py
       - name: آماده‌سازی نسخه اکالا
         uses: actions/upload-pages-artifact@v4
