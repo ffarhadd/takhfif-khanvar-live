@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:19:22.156226+00:00",
+  "updatedAt": "2026-12-05T22:19:26.070998+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -6681,6 +6681,38 @@
       "discount": 16,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/ماسک/178785-ژل-ماسک-روشن-کننده-حاوی-عصاره-انار-و-لیکوریس-175-میلی-لیتری-استارلیدی.html"
+    },
+    {
+      "name": "كرم وازلین مخصوص اطفال حاوی اسرین و کاندولا وموم 75 میلی لیتری كنز",
+      "oldPrice": 199950,
+      "newPrice": 173957,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/6843-كرم-وازلین-مخصوص-اطفال-حاوی-اسرین-و-کاندولا-وموم-75-میلی-لیتری-كنز.html"
+    },
+    {
+      "name": "وازلین بهداشتی 200 میلی لیتری اوک شاین",
+      "oldPrice": 300000,
+      "newPrice": 255000,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/178681-وازلین-بهداشتی-200-میلی-لیتری-اوک-شاین.html"
+    },
+    {
+      "name": "وازلین بهداشتی حاوی زینک اکساید 120 میلی لیتری دفلی",
+      "oldPrice": 397200,
+      "newPrice": 345564,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/169891-وازلین-بهداشتی-حاوی-زینک-اکساید-120-میلی-لیتری-دفلی.html"
+    },
+    {
+      "name": "وازلین بهداشتی معطر و حاوی زینک اکساید 120 میلی لیتری دفلی",
+      "oldPrice": 397200,
+      "newPrice": 345564,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/173695-وازلین-بهداشتی-معطر-و-حاوی-زینک-اکساید-120-میلی-لیتری-دفلی.html"
     }
   ],
   "stores": {
@@ -9343,7 +9375,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 89,
+      "pages": 90,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -13384,15 +13416,47 @@
           "discount": 16,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/ماسک/178785-ژل-ماسک-روشن-کننده-حاوی-عصاره-انار-و-لیکوریس-175-میلی-لیتری-استارلیدی.html"
+        },
+        {
+          "name": "كرم وازلین مخصوص اطفال حاوی اسرین و کاندولا وموم 75 میلی لیتری كنز",
+          "oldPrice": 199950,
+          "newPrice": 173957,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/6843-كرم-وازلین-مخصوص-اطفال-حاوی-اسرین-و-کاندولا-وموم-75-میلی-لیتری-كنز.html"
+        },
+        {
+          "name": "وازلین بهداشتی 200 میلی لیتری اوک شاین",
+          "oldPrice": 300000,
+          "newPrice": 255000,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/178681-وازلین-بهداشتی-200-میلی-لیتری-اوک-شاین.html"
+        },
+        {
+          "name": "وازلین بهداشتی حاوی زینک اکساید 120 میلی لیتری دفلی",
+          "oldPrice": 397200,
+          "newPrice": 345564,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/169891-وازلین-بهداشتی-حاوی-زینک-اکساید-120-میلی-لیتری-دفلی.html"
+        },
+        {
+          "name": "وازلین بهداشتی معطر و حاوی زینک اکساید 120 میلی لیتری دفلی",
+          "oldPrice": 397200,
+          "newPrice": 345564,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-و-مراقبت-پوست/مراقبت/وازلین/173695-وازلین-بهداشتی-معطر-و-حاوی-زینک-اکساید-120-میلی-لیتری-دفلی.html"
         }
       ],
-      "count": 505,
+      "count": 509,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:19:22.156143+00:00",
+      "updatedAt": "2026-12-05T22:19:26.070908+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -13408,9 +13472,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 505,
-      "pages": 89,
-      "updatedAt": "2026-12-05T22:19:22.156143+00:00",
+      "count": 509,
+      "pages": 90,
+      "updatedAt": "2026-12-05T22:19:26.070908+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
