@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:10:07.609650+00:00",
+  "updatedAt": "2026-12-05T22:10:11.923457+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -385,6 +385,134 @@
       "discount": 15,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7-%D8%A7%D9%85%DA%AF%D8%A7"
+    },
+    {
+      "name": "روغن سرخ کردنی بدون پالم 1350 گرمی فامیلا",
+      "oldPrice": 604516,
+      "newPrice": 568245,
+      "discount": 6,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "دستکش ساق کوتاه سایز متوسط لندی",
+      "oldPrice": 440000,
+      "newPrice": 316888,
+      "discount": 28,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%DA%A9%D8%B4-%D8%B3%D8%A7%D9%82-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D8%B3%D8%A7%DB%8C%D8%B2-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D9%84%D9%86%D8%AF%DB%8C"
+    },
+    {
+      "name": "سوسیس آلمانی توری 500 گرمی سولیکو کاله",
+      "oldPrice": 370700,
+      "newPrice": 333630,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B3%D9%88%D8%B3%DB%8C%D8%B3-%D8%A2%D9%84%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85-%D8%B3%D9%88%D9%84%DB%8C%DA%A9%D9%88"
+    },
+    {
+      "name": "کیک اسفنجی با مغزی کرم کاکائو 40 گرمی مزمز",
+      "oldPrice": 35000,
+      "newPrice": 31500,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%DB%8C%DA%A9-%D8%A7%D8%B3%D9%81%D9%86%D8%AC%DB%8C-%D8%A8%D8%A7-%D9%85%D8%BA%D8%B2%DB%8C-%DA%A9%D8%B1%D9%85-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88-40%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%B2%D9%85%D8%B2"
+    },
+    {
+      "name": "زعفران 1 گرمی نوین زعفران",
+      "oldPrice": 655000,
+      "newPrice": 523869,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86-%DB%8C%DA%A9-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%D9%88%DB%8C%D9%86-%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86"
+    },
+    {
+      "name": "زعفران 4 گرمی نوین زعفران",
+      "oldPrice": 2550000,
+      "newPrice": 2040000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%D9%88%DB%8C%D9%86-%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86"
+    },
+    {
+      "name": "چیپس با طعم سس آلفردو 105 گرمی وی نیتو",
+      "oldPrice": 180000,
+      "newPrice": 135000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D8%AE%D8%A7%D9%85%D9%87-105-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+    },
+    {
+      "name": "چیپس با طعم سس آلفردو 55 گرمی وی نیتو",
+      "oldPrice": 100000,
+      "newPrice": 75000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%AE%D8%A7%D9%85%D9%87-%D9%88-%D9%82%D8%A7%D8%B1%DA%86-55-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+    },
+    {
+      "name": "سس مایونز با چربی کاهش یافته 1400 گرمی فامیلا",
+      "oldPrice": 850000,
+      "newPrice": 634323,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B3%D8%B3-%D9%85%D8%A7%DB%8C%D9%88%D9%86%D8%B2-%DA%A9%D8%A7%D9%87%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-1400-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "کافی میکس 2*1 کلاسیک 24 عددی مولتی کافه",
+      "oldPrice": 960000,
+      "newPrice": 768000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%A7%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D8%B3-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A91-2-24-%D8%B9%D8%AF%D8%AF%DB%8C-14-%DA%AF%D8%B1%D9%85-%D8%B7%D8%B1%D8%AD-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%81%D9%87"
+    },
+    {
+      "name": "پودر کافی میت 200 گرمی نستله",
+      "oldPrice": 690000,
+      "newPrice": 586500,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%DA%A9%D8%A7%D9%81%DB%8C-%D9%85%DB%8C%D8%AA-200-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%D8%B3%D8%AA%D9%84%D9%87"
+    },
+    {
+      "name": "پودر قهوه فوری کلاسیک شیشه 100 گرمی مولتی کافه",
+      "oldPrice": 990000,
+      "newPrice": 841500,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%82%D9%87%D9%88%D9%87-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C-100-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%81%D9%87"
+    },
+    {
+      "name": "مایع لباسشویی کودک سبز آبی 2000 گرمی پینوبیبی",
+      "oldPrice": 768000,
+      "newPrice": 645002,
+      "discount": 16,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%DA%A9%D9%88%D8%AF%DA%A9-%D8%B3%D8%A8%D8%B2-%D8%A2%D8%A8%DB%8C-2000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DB%8C%D9%86%D9%88%D8%A8%DB%8C%D8%A8%DB%8C"
+    },
+    {
+      "name": "نکتار آناناس 1 لیتری فروت لند",
+      "oldPrice": 340000,
+      "newPrice": 278800,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B11-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AF"
+    },
+    {
+      "name": "نکتار انبه 200 سی سی فروت لند",
+      "oldPrice": 65000,
+      "newPrice": 51903,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/200%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AFcc-%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A7%D9%86%D8%A8%D9%87"
+    },
+    {
+      "name": "بستنی چوبی میرکس شکلات میهن",
+      "oldPrice": 50000,
+      "newPrice": 37969,
+      "discount": 24,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B3%D8%AA%D9%86%DB%8C-%DA%86%D9%88%D8%A8%DB%8C-%D9%85%DB%8C%D8%B1%DA%A9%D8%B3-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%D9%85%DB%8C%D9%87%D9%86"
     }
   ],
   "stores": {
@@ -393,7 +521,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 3,
+      "pages": 4,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -778,12 +906,140 @@
           "discount": 15,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7-%D8%A7%D9%85%DA%AF%D8%A7"
+        },
+        {
+          "name": "روغن سرخ کردنی بدون پالم 1350 گرمی فامیلا",
+          "oldPrice": 604516,
+          "newPrice": 568245,
+          "discount": 6,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "دستکش ساق کوتاه سایز متوسط لندی",
+          "oldPrice": 440000,
+          "newPrice": 316888,
+          "discount": 28,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%DA%A9%D8%B4-%D8%B3%D8%A7%D9%82-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D8%B3%D8%A7%DB%8C%D8%B2-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D9%84%D9%86%D8%AF%DB%8C"
+        },
+        {
+          "name": "سوسیس آلمانی توری 500 گرمی سولیکو کاله",
+          "oldPrice": 370700,
+          "newPrice": 333630,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B3%D9%88%D8%B3%DB%8C%D8%B3-%D8%A2%D9%84%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85-%D8%B3%D9%88%D9%84%DB%8C%DA%A9%D9%88"
+        },
+        {
+          "name": "کیک اسفنجی با مغزی کرم کاکائو 40 گرمی مزمز",
+          "oldPrice": 35000,
+          "newPrice": 31500,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%DB%8C%DA%A9-%D8%A7%D8%B3%D9%81%D9%86%D8%AC%DB%8C-%D8%A8%D8%A7-%D9%85%D8%BA%D8%B2%DB%8C-%DA%A9%D8%B1%D9%85-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88-40%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%B2%D9%85%D8%B2"
+        },
+        {
+          "name": "زعفران 1 گرمی نوین زعفران",
+          "oldPrice": 655000,
+          "newPrice": 523869,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86-%DB%8C%DA%A9-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%D9%88%DB%8C%D9%86-%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86"
+        },
+        {
+          "name": "زعفران 4 گرمی نوین زعفران",
+          "oldPrice": 2550000,
+          "newPrice": 2040000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%D9%88%DB%8C%D9%86-%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86"
+        },
+        {
+          "name": "چیپس با طعم سس آلفردو 105 گرمی وی نیتو",
+          "oldPrice": 180000,
+          "newPrice": 135000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D8%AE%D8%A7%D9%85%D9%87-105-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+        },
+        {
+          "name": "چیپس با طعم سس آلفردو 55 گرمی وی نیتو",
+          "oldPrice": 100000,
+          "newPrice": 75000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%AE%D8%A7%D9%85%D9%87-%D9%88-%D9%82%D8%A7%D8%B1%DA%86-55-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+        },
+        {
+          "name": "سس مایونز با چربی کاهش یافته 1400 گرمی فامیلا",
+          "oldPrice": 850000,
+          "newPrice": 634323,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B3%D8%B3-%D9%85%D8%A7%DB%8C%D9%88%D9%86%D8%B2-%DA%A9%D8%A7%D9%87%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-1400-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "کافی میکس 2*1 کلاسیک 24 عددی مولتی کافه",
+          "oldPrice": 960000,
+          "newPrice": 768000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%A7%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D8%B3-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A91-2-24-%D8%B9%D8%AF%D8%AF%DB%8C-14-%DA%AF%D8%B1%D9%85-%D8%B7%D8%B1%D8%AD-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%81%D9%87"
+        },
+        {
+          "name": "پودر کافی میت 200 گرمی نستله",
+          "oldPrice": 690000,
+          "newPrice": 586500,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%DA%A9%D8%A7%D9%81%DB%8C-%D9%85%DB%8C%D8%AA-200-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%D8%B3%D8%AA%D9%84%D9%87"
+        },
+        {
+          "name": "پودر قهوه فوری کلاسیک شیشه 100 گرمی مولتی کافه",
+          "oldPrice": 990000,
+          "newPrice": 841500,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%82%D9%87%D9%88%D9%87-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C-100-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%81%D9%87"
+        },
+        {
+          "name": "مایع لباسشویی کودک سبز آبی 2000 گرمی پینوبیبی",
+          "oldPrice": 768000,
+          "newPrice": 645002,
+          "discount": 16,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%DA%A9%D9%88%D8%AF%DA%A9-%D8%B3%D8%A8%D8%B2-%D8%A2%D8%A8%DB%8C-2000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DB%8C%D9%86%D9%88%D8%A8%DB%8C%D8%A8%DB%8C"
+        },
+        {
+          "name": "نکتار آناناس 1 لیتری فروت لند",
+          "oldPrice": 340000,
+          "newPrice": 278800,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B11-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AF"
+        },
+        {
+          "name": "نکتار انبه 200 سی سی فروت لند",
+          "oldPrice": 65000,
+          "newPrice": 51903,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/200%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AFcc-%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A7%D9%86%D8%A8%D9%87"
+        },
+        {
+          "name": "بستنی چوبی میرکس شکلات میهن",
+          "oldPrice": 50000,
+          "newPrice": 37969,
+          "discount": 24,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B3%D8%AA%D9%86%DB%8C-%DA%86%D9%88%D8%A8%DB%8C-%D9%85%DB%8C%D8%B1%DA%A9%D8%B3-%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%D9%85%DB%8C%D9%87%D9%86"
         }
       ],
-      "count": 48,
+      "count": 64,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:10:07.609628+00:00",
+      "updatedAt": "2026-12-05T22:10:11.923421+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -791,9 +1047,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 48,
-      "pages": 3,
-      "updatedAt": "2026-12-05T22:10:07.609628+00:00",
+      "count": 64,
+      "pages": 4,
+      "updatedAt": "2026-12-05T22:10:11.923421+00:00",
       "error": ""
     },
     "shahrvand": {
