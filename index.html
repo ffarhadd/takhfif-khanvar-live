@@ -1154,6 +1154,19 @@ el("queryInput").addEventListener("input", function(){
   }).catch(function(){
     el("status").textContent = "خواندن اطلاعات ذخیره‌شده ممکن نشد؛ اتصال اینترنت را بررسی کنید.";
   });
+
+  // Keep an already-open page synchronized with published checkpoints.
+  setInterval(function(){
+    PRODUCTS_FILE_PROMISE = null;
+    loadPublishedProducts().then(function(data){
+      ["ofogh","okala","shahrvand","etka"].forEach(function(k){
+        var store = data && data.stores ? data.stores[k] : null;
+        if(store && Array.isArray(store.products) && store.products.length){
+          addItems(store.products, STORE_LABELS[k], true);
+        }
+      });
+    }).catch(function(){});
+  }, 60000);
 })();
 </script>
 </body>
