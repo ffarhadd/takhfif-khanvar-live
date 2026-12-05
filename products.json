@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:28:09.167184+00:00",
+  "updatedAt": "2026-12-05T22:28:12.971810+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2385,6 +2385,38 @@
       "discount": 1,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+    },
+    {
+      "name": "دستمال کاغذی 150 برگ 2 لایه تنو",
+      "oldPrice": 136000,
+      "newPrice": 134708,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C150-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%AA%D9%86%D9%88"
+    },
+    {
+      "name": "دستمال کاغذی100 برگ 2 لایه تنو",
+      "oldPrice": 88452,
+      "newPrice": 87629,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C100-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%AA%D9%86%D9%88"
+    },
+    {
+      "name": "دستمال کاغذی 150 برگ 2 لایه سفید سری پرنیان سافتلن",
+      "oldPrice": 60000,
+      "newPrice": 59500,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-%D8%AF%D9%88-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B3%D8%B1%DB%8C-%D9%BE%D8%B1%D9%86%DB%8C%D8%A7%D9%86-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "دستمال توالت 2 رول 3 لایه طرح ابر کلین آپ",
+      "oldPrice": 135000,
+      "newPrice": 133900,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%A8%D8%B1-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
     },
     {
       "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -7921,7 +7953,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 29,
+      "pages": 30,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -10306,13 +10338,45 @@
           "discount": 1,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+        },
+        {
+          "name": "دستمال کاغذی 150 برگ 2 لایه تنو",
+          "oldPrice": 136000,
+          "newPrice": 134708,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C150-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%AA%D9%86%D9%88"
+        },
+        {
+          "name": "دستمال کاغذی100 برگ 2 لایه تنو",
+          "oldPrice": 88452,
+          "newPrice": 87629,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C100-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%AA%D9%86%D9%88"
+        },
+        {
+          "name": "دستمال کاغذی 150 برگ 2 لایه سفید سری پرنیان سافتلن",
+          "oldPrice": 60000,
+          "newPrice": 59500,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-%D8%AF%D9%88-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B3%D8%B1%DB%8C-%D9%BE%D8%B1%D9%86%DB%8C%D8%A7%D9%86-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "دستمال توالت 2 رول 3 لایه طرح ابر کلین آپ",
+          "oldPrice": 135000,
+          "newPrice": 133900,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%A8%D8%B1-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
         }
       ],
-      "count": 298,
-      "refreshCount": 298,
+      "count": 302,
+      "refreshCount": 302,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:28:09.167147+00:00",
+      "updatedAt": "2026-12-05T22:28:12.971772+00:00",
       "startedAt": "2026-12-05T22:26:19.631435+00:00"
     },
     "shahrvand": {
@@ -15865,9 +15929,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 298,
-      "pages": 29,
-      "updatedAt": "2026-12-05T22:28:09.167147+00:00",
+      "count": 302,
+      "pages": 30,
+      "updatedAt": "2026-12-05T22:28:12.971772+00:00",
       "error": ""
     },
     "shahrvand": {
