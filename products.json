@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:25.633856+00:00",
+  "updatedAt": "2026-12-05T22:21:29.470738+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7505,6 +7505,70 @@
       "discount": 11,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64898-روغن-حیوانی-کرمانشاهی-(گوسفند)-900-گرمی-نیک-منش.html"
+    },
+    {
+      "name": "روغن کنجد 500 گرمی سمن",
+      "oldPrice": 930000,
+      "newPrice": 799800,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/1162-روغن-کنجد-500-گرمی-سمن.html"
+    },
+    {
+      "name": "روغن کنجد 900 گرمی سمن",
+      "oldPrice": 1680000,
+      "newPrice": 1444800,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/1163-روغن-کنجد-900-گرمی-سمن.html"
+    },
+    {
+      "name": "روغن کنجد تصفیه شده 880 گرمی شیررضا",
+      "oldPrice": 1950000,
+      "newPrice": 1560000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/65986-روغن-کنجد-تصفیه-شده-880-گرمی-شیررضا.html"
+    },
+    {
+      "name": "روغن کنجد 880 گرمی شیررضا",
+      "oldPrice": 2000000,
+      "newPrice": 1600000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/65985-روغن-کنجد-880-گرمی-شیررضا.html"
+    },
+    {
+      "name": "روغن کنجد بکر 1 لیتری ورژن",
+      "oldPrice": 2148000,
+      "newPrice": 1396200,
+      "discount": 35,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/42144-روغن-کنجد-بکر-1-لیتری-ورژن.html"
+    },
+    {
+      "name": "روغن کنجد تصفیه شده 1.8 لیتری پیک",
+      "oldPrice": 2300000,
+      "newPrice": 1955000,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/167254-روغن-کنجد-تصفیه-شده-1.8-لیتری-پیک.html"
+    },
+    {
+      "name": "روغن کنجد 1.5 لیتری سمن",
+      "oldPrice": 2550000,
+      "newPrice": 2193000,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/1164-روغن-کنجد-1.5-لیتری-سمن.html"
+    },
+    {
+      "name": "روغن کنجد تصفیه شده 1800 میلی‌لیتری شیررضا",
+      "oldPrice": 3500000,
+      "newPrice": 2800000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/65984-روغن-کنجد-تصفیه-شده-1800-میلی‌لیتری-شیررضا.html"
     }
   ],
   "stores": {
@@ -10167,7 +10231,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 120,
+      "pages": 121,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -15032,15 +15096,79 @@
           "discount": 11,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64898-روغن-حیوانی-کرمانشاهی-(گوسفند)-900-گرمی-نیک-منش.html"
+        },
+        {
+          "name": "روغن کنجد 500 گرمی سمن",
+          "oldPrice": 930000,
+          "newPrice": 799800,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/1162-روغن-کنجد-500-گرمی-سمن.html"
+        },
+        {
+          "name": "روغن کنجد 900 گرمی سمن",
+          "oldPrice": 1680000,
+          "newPrice": 1444800,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/1163-روغن-کنجد-900-گرمی-سمن.html"
+        },
+        {
+          "name": "روغن کنجد تصفیه شده 880 گرمی شیررضا",
+          "oldPrice": 1950000,
+          "newPrice": 1560000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/65986-روغن-کنجد-تصفیه-شده-880-گرمی-شیررضا.html"
+        },
+        {
+          "name": "روغن کنجد 880 گرمی شیررضا",
+          "oldPrice": 2000000,
+          "newPrice": 1600000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/65985-روغن-کنجد-880-گرمی-شیررضا.html"
+        },
+        {
+          "name": "روغن کنجد بکر 1 لیتری ورژن",
+          "oldPrice": 2148000,
+          "newPrice": 1396200,
+          "discount": 35,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/42144-روغن-کنجد-بکر-1-لیتری-ورژن.html"
+        },
+        {
+          "name": "روغن کنجد تصفیه شده 1.8 لیتری پیک",
+          "oldPrice": 2300000,
+          "newPrice": 1955000,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/167254-روغن-کنجد-تصفیه-شده-1.8-لیتری-پیک.html"
+        },
+        {
+          "name": "روغن کنجد 1.5 لیتری سمن",
+          "oldPrice": 2550000,
+          "newPrice": 2193000,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/1164-روغن-کنجد-1.5-لیتری-سمن.html"
+        },
+        {
+          "name": "روغن کنجد تصفیه شده 1800 میلی‌لیتری شیررضا",
+          "oldPrice": 3500000,
+          "newPrice": 2800000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-کنجد/65984-روغن-کنجد-تصفیه-شده-1800-میلی‌لیتری-شیررضا.html"
         }
       ],
-      "count": 608,
+      "count": 616,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:25.633767+00:00",
+      "updatedAt": "2026-12-05T22:21:29.470650+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -15056,9 +15184,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 608,
-      "pages": 120,
-      "updatedAt": "2026-12-05T22:21:25.633767+00:00",
+      "count": 616,
+      "pages": 121,
+      "updatedAt": "2026-12-05T22:21:29.470650+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
