@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:20:18.761207+00:00",
+  "updatedAt": "2026-12-05T22:20:22.483011+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -6857,6 +6857,126 @@
       "discount": 11,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/پسته/170337-خلال-پسته-30-گرمی-کرالیچین.html"
+    },
+    {
+      "name": "مغز بادام زمینی روکش دار کچاپ 35 گرمی مزمز",
+      "oldPrice": 60000,
+      "newPrice": 54000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/1339-مغز-بادام-زمینی-روکش-دار-کچاپ-35-گرمی-مزمز.html"
+    },
+    {
+      "name": "بادام زمینی روکشدار فلفلی 35 گرمی مزمز",
+      "oldPrice": 60000,
+      "newPrice": 54000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/1340-بادام-زمینی-روکشدار-فلفلی-35-گرمی-مزمز.html"
+    },
+    {
+      "name": "بادام زمینی روکش دار پنیری 35 گرمی مزمز",
+      "oldPrice": 60000,
+      "newPrice": 54000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/1341-بادام-زمینی-روکش-دار-پنیری-35-گرمی-مزمز.html"
+    },
+    {
+      "name": "بادام زمینی نمکی 30 گرمی مزمز",
+      "oldPrice": 60000,
+      "newPrice": 54000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/166643-بادام-زمینی-نمکی-30-گرمی-مزمز.html"
+    },
+    {
+      "name": "بادام زمینی روکش دار پنیر ناچو 30 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/167657-بادام-زمینی-روکش-دار-پنیر-ناچو-30-گرمی-چی-توز.html"
+    },
+    {
+      "name": "بادام زمینی روکش دار هالوپینو 30 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/167658-بادام-زمینی-روکش-دار-هالوپینو-30-گرمی-چی-توز.html"
+    },
+    {
+      "name": "بادام زمینی روکش دار خامه و سبزیجات 30 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/167659-بادام-زمینی-روکش-دار-خامه-و-سبزیجات-30-گرمی-چی-توز.html"
+    },
+    {
+      "name": "بادام زمینی سرکه نمکی 40 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/169216-بادام-زمینی-سرکه-نمکی-40-گرمی-چی-توز.html"
+    },
+    {
+      "name": "بادام زمینی نمکی 40 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/169217-بادام-زمینی-نمکی-40-گرمی-چی-توز.html"
+    },
+    {
+      "name": "بادام زمینی روکش دار سرکه زمینی 40 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/177760-بادام-زمینی-روکش-دار-سرکه-زمینی-40-گرمی-چی-توز.html"
+    },
+    {
+      "name": "بادام زمینی روکش دار سالسا 40 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/177761-بادام-زمینی-روکش-دار-سالسا-40-گرمی-چی-توز.html"
+    },
+    {
+      "name": "بادام هندی نمکی 30 گرمی مزمز",
+      "oldPrice": 200000,
+      "newPrice": 180000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/173877-بادام-هندی-نمکی-30-گرمی-مزمز.html"
+    },
+    {
+      "name": "خلال بادام درختی 30 گرمی کرالیچین",
+      "oldPrice": 364000,
+      "newPrice": 323960,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/170336-خلال-بادام-درختی-30-گرمی-کرالیچین.html"
+    },
+    {
+      "name": "بادام زمینی نمکی 350 گرمی مزمز",
+      "oldPrice": 520000,
+      "newPrice": 468000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/173828-بادام-زمینی-نمکی-350-گرمی-مزمز.html"
+    },
+    {
+      "name": "بادام زمینی نمکی 350 گرمی چی توز",
+      "oldPrice": 520000,
+      "newPrice": 457600,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/177759-بادام-زمینی-نمکی-350-گرمی-چی-توز.html"
     }
   ],
   "stores": {
@@ -9519,7 +9639,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 103,
+      "pages": 104,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -13736,15 +13856,135 @@
           "discount": 11,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/پسته/170337-خلال-پسته-30-گرمی-کرالیچین.html"
+        },
+        {
+          "name": "مغز بادام زمینی روکش دار کچاپ 35 گرمی مزمز",
+          "oldPrice": 60000,
+          "newPrice": 54000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/1339-مغز-بادام-زمینی-روکش-دار-کچاپ-35-گرمی-مزمز.html"
+        },
+        {
+          "name": "بادام زمینی روکشدار فلفلی 35 گرمی مزمز",
+          "oldPrice": 60000,
+          "newPrice": 54000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/1340-بادام-زمینی-روکشدار-فلفلی-35-گرمی-مزمز.html"
+        },
+        {
+          "name": "بادام زمینی روکش دار پنیری 35 گرمی مزمز",
+          "oldPrice": 60000,
+          "newPrice": 54000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/1341-بادام-زمینی-روکش-دار-پنیری-35-گرمی-مزمز.html"
+        },
+        {
+          "name": "بادام زمینی نمکی 30 گرمی مزمز",
+          "oldPrice": 60000,
+          "newPrice": 54000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/166643-بادام-زمینی-نمکی-30-گرمی-مزمز.html"
+        },
+        {
+          "name": "بادام زمینی روکش دار پنیر ناچو 30 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/167657-بادام-زمینی-روکش-دار-پنیر-ناچو-30-گرمی-چی-توز.html"
+        },
+        {
+          "name": "بادام زمینی روکش دار هالوپینو 30 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/167658-بادام-زمینی-روکش-دار-هالوپینو-30-گرمی-چی-توز.html"
+        },
+        {
+          "name": "بادام زمینی روکش دار خامه و سبزیجات 30 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/167659-بادام-زمینی-روکش-دار-خامه-و-سبزیجات-30-گرمی-چی-توز.html"
+        },
+        {
+          "name": "بادام زمینی سرکه نمکی 40 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/169216-بادام-زمینی-سرکه-نمکی-40-گرمی-چی-توز.html"
+        },
+        {
+          "name": "بادام زمینی نمکی 40 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/169217-بادام-زمینی-نمکی-40-گرمی-چی-توز.html"
+        },
+        {
+          "name": "بادام زمینی روکش دار سرکه زمینی 40 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/177760-بادام-زمینی-روکش-دار-سرکه-زمینی-40-گرمی-چی-توز.html"
+        },
+        {
+          "name": "بادام زمینی روکش دار سالسا 40 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/177761-بادام-زمینی-روکش-دار-سالسا-40-گرمی-چی-توز.html"
+        },
+        {
+          "name": "بادام هندی نمکی 30 گرمی مزمز",
+          "oldPrice": 200000,
+          "newPrice": 180000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/173877-بادام-هندی-نمکی-30-گرمی-مزمز.html"
+        },
+        {
+          "name": "خلال بادام درختی 30 گرمی کرالیچین",
+          "oldPrice": 364000,
+          "newPrice": 323960,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/170336-خلال-بادام-درختی-30-گرمی-کرالیچین.html"
+        },
+        {
+          "name": "بادام زمینی نمکی 350 گرمی مزمز",
+          "oldPrice": 520000,
+          "newPrice": 468000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/173828-بادام-زمینی-نمکی-350-گرمی-مزمز.html"
+        },
+        {
+          "name": "بادام زمینی نمکی 350 گرمی چی توز",
+          "oldPrice": 520000,
+          "newPrice": 457600,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/خشکبار-و-آجیل/بادام/177759-بادام-زمینی-نمکی-350-گرمی-چی-توز.html"
         }
       ],
-      "count": 527,
+      "count": 542,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:20:18.761117+00:00",
+      "updatedAt": "2026-12-05T22:20:22.482914+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -13760,9 +14000,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 527,
-      "pages": 103,
-      "updatedAt": "2026-12-05T22:20:18.761117+00:00",
+      "count": 542,
+      "pages": 104,
+      "updatedAt": "2026-12-05T22:20:22.482914+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
