@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:11:53.159230+00:00",
+  "updatedAt": "2026-12-05T22:11:57.177160+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2193,6 +2193,102 @@
       "discount": 4,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-100-%D8%A8%D8%B1%DA%AF-%D8%B3%D9%87-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D9%84%D8%A7%DB%8C%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "پودر لباسشویی دستی 500 گرمی برف",
+      "oldPrice": 94932,
+      "newPrice": 90698,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D8%AF%D8%B3%D8%AA%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D8%B1%D9%81"
+    },
+    {
+      "name": "دستمال کاغذی 150 برگ 2 لایه سری باغ بهشت سافتلن",
+      "oldPrice": 157000,
+      "newPrice": 151112,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D8%A8%D8%A7%D8%BA-%D8%A8%D9%87%D8%B4%D8%AA-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "دستمال 100 برگ 2 لایه سری باغ بهشت سافتلن",
+      "oldPrice": 108000,
+      "newPrice": 103950,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-100-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D8%A8%D8%A7%D8%BA-%D8%A8%D9%87%D8%B4%D8%AA-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "دستمال کاغذی 100 برگ 3 لایه تنو",
+      "oldPrice": 136000,
+      "newPrice": 131417,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-100-%D8%A8%D8%B1%DA%AF-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%AA%D9%86%D9%88"
+    },
+    {
+      "name": "دستمال کاغذی سافت پک 250 برگ 2 لایه 1 عددی تنو",
+      "oldPrice": 180200,
+      "newPrice": 175040,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA-%D9%BE%DA%A9-250%D8%A8%D8%B1%DA%AF-2%D9%84%D8%A7%DB%8C%D9%87-1%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D9%86%D9%88"
+    },
+    {
+      "name": "دستمال کاغذی سافت پک 250 برگ 2 لایه 1 عددی پاپیا",
+      "oldPrice": 221000,
+      "newPrice": 214671,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA-%D9%BE%DA%A9-250%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-1%D8%B9%D8%AF%D8%AF%DB%8C-%D9%BE%D8%A7%D9%BE%DB%8C%D8%A7"
+    },
+    {
+      "name": "دستمال توالت 2 رول 4 لایه پاپیا",
+      "oldPrice": 156200,
+      "newPrice": 153154,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%BE%D8%A7%D9%BE%DB%8C%D8%A7"
+    },
+    {
+      "name": "دستمال کاغذی 150 برگ 2 لایه ایزی پیک",
+      "oldPrice": 33790,
+      "newPrice": 33192,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%A7%DB%8C%D8%B2%DB%8C-%D9%BE%DB%8C%DA%A9"
+    },
+    {
+      "name": "پودر لباسشویی ماشینی یونیورسال روشن شوی 500گرمی تاژ",
+      "oldPrice": 17776,
+      "newPrice": 17500,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%DB%8C%D9%88%D9%86%DB%8C%D9%88%D8%B1%D8%B3%D8%A7%D9%84-%D8%B1%D9%88%D8%B4%D9%86-%D8%B4%D9%88%DB%8C500%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
+    },
+    {
+      "name": "پودر لباسشویی دستی با کف فراوان 500 گرمی سافتلن",
+      "oldPrice": 94710,
+      "newPrice": 93498,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D8%AF%D8%B3%D8%AA%DB%8C-%D8%A8%D8%A7-%DA%A9%D9%81-%D9%81%D8%B1%D8%A7%D9%88%D8%A7%D9%86-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "دستمال کاغذی مکعبی 75 برگ 2 لایه بیتا",
+      "oldPrice": 83978,
+      "newPrice": 82900,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-%D8%AC%D8%B9%D8%A8%D9%87-%D8%A7%DB%8C-%D9%85%DA%A9%D8%B9%D8%A8%DB%8C-75-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%A8%DB%8C%D8%AA%D8%A7"
+    },
+    {
+      "name": "دستمال کاغذی 150 برگ 2 لایه بافت کلین آپ",
+      "oldPrice": 131500,
+      "newPrice": 129896,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-%D8%AF%D9%88-%D9%84%D8%A7%DB%8C%D9%87-%D8%A8%D8%A7%D9%81%D8%AA-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
     }
   ],
   "stores": {
@@ -2201,7 +2297,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 27,
+      "pages": 28,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4394,12 +4490,108 @@
           "discount": 4,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-100-%D8%A8%D8%B1%DA%AF-%D8%B3%D9%87-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D9%84%D8%A7%DB%8C%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "پودر لباسشویی دستی 500 گرمی برف",
+          "oldPrice": 94932,
+          "newPrice": 90698,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D8%AF%D8%B3%D8%AA%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D8%B1%D9%81"
+        },
+        {
+          "name": "دستمال کاغذی 150 برگ 2 لایه سری باغ بهشت سافتلن",
+          "oldPrice": 157000,
+          "newPrice": 151112,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D8%A8%D8%A7%D8%BA-%D8%A8%D9%87%D8%B4%D8%AA-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "دستمال 100 برگ 2 لایه سری باغ بهشت سافتلن",
+          "oldPrice": 108000,
+          "newPrice": 103950,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-100-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D8%A8%D8%A7%D8%BA-%D8%A8%D9%87%D8%B4%D8%AA-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "دستمال کاغذی 100 برگ 3 لایه تنو",
+          "oldPrice": 136000,
+          "newPrice": 131417,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-100-%D8%A8%D8%B1%DA%AF-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%AA%D9%86%D9%88"
+        },
+        {
+          "name": "دستمال کاغذی سافت پک 250 برگ 2 لایه 1 عددی تنو",
+          "oldPrice": 180200,
+          "newPrice": 175040,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA-%D9%BE%DA%A9-250%D8%A8%D8%B1%DA%AF-2%D9%84%D8%A7%DB%8C%D9%87-1%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D9%86%D9%88"
+        },
+        {
+          "name": "دستمال کاغذی سافت پک 250 برگ 2 لایه 1 عددی پاپیا",
+          "oldPrice": 221000,
+          "newPrice": 214671,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA-%D9%BE%DA%A9-250%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-1%D8%B9%D8%AF%D8%AF%DB%8C-%D9%BE%D8%A7%D9%BE%DB%8C%D8%A7"
+        },
+        {
+          "name": "دستمال توالت 2 رول 4 لایه پاپیا",
+          "oldPrice": 156200,
+          "newPrice": 153154,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%BE%D8%A7%D9%BE%DB%8C%D8%A7"
+        },
+        {
+          "name": "دستمال کاغذی 150 برگ 2 لایه ایزی پیک",
+          "oldPrice": 33790,
+          "newPrice": 33192,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%A7%DB%8C%D8%B2%DB%8C-%D9%BE%DB%8C%DA%A9"
+        },
+        {
+          "name": "پودر لباسشویی ماشینی یونیورسال روشن شوی 500گرمی تاژ",
+          "oldPrice": 17776,
+          "newPrice": 17500,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%DB%8C%D9%88%D9%86%DB%8C%D9%88%D8%B1%D8%B3%D8%A7%D9%84-%D8%B1%D9%88%D8%B4%D9%86-%D8%B4%D9%88%DB%8C500%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
+        },
+        {
+          "name": "پودر لباسشویی دستی با کف فراوان 500 گرمی سافتلن",
+          "oldPrice": 94710,
+          "newPrice": 93498,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D8%AF%D8%B3%D8%AA%DB%8C-%D8%A8%D8%A7-%DA%A9%D9%81-%D9%81%D8%B1%D8%A7%D9%88%D8%A7%D9%86-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "دستمال کاغذی مکعبی 75 برگ 2 لایه بیتا",
+          "oldPrice": 83978,
+          "newPrice": 82900,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-%D8%AC%D8%B9%D8%A8%D9%87-%D8%A7%DB%8C-%D9%85%DA%A9%D8%B9%D8%A8%DB%8C-75-%D8%A8%D8%B1%DA%AF-2-%D9%84%D8%A7%DB%8C%D9%87-%D8%A8%DB%8C%D8%AA%D8%A7"
+        },
+        {
+          "name": "دستمال کاغذی 150 برگ 2 لایه بافت کلین آپ",
+          "oldPrice": 131500,
+          "newPrice": 129896,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150-%D8%A8%D8%B1%DA%AF-%D8%AF%D9%88-%D9%84%D8%A7%DB%8C%D9%87-%D8%A8%D8%A7%D9%81%D8%AA-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
         }
       ],
-      "count": 274,
+      "count": 286,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:11:53.159180+00:00",
+      "updatedAt": "2026-12-05T22:11:57.177118+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -4407,9 +4599,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 274,
-      "pages": 27,
-      "updatedAt": "2026-12-05T22:11:53.159180+00:00",
+      "count": 286,
+      "pages": 28,
+      "updatedAt": "2026-12-05T22:11:57.177118+00:00",
       "error": ""
     },
     "shahrvand": {
