@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:11:31.486027+00:00",
+  "updatedAt": "2026-12-05T22:11:35.977920+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1905,6 +1905,62 @@
       "discount": 8,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
+    },
+    {
+      "name": "ماست پرچرب 900 گرمی سون کاله",
+      "oldPrice": 239000,
+      "newPrice": 221292,
+      "discount": 7,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%B3%D9%88%D9%86-900-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "ماست پرچرب 4 درصد چربی 2700 گرمی سون کاله",
+      "oldPrice": 598000,
+      "newPrice": 561112,
+      "discount": 6,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "روغن نیمه جامد حاوی روغن ذرت 5 کیلوگرمی قو",
+      "oldPrice": 2574260,
+      "newPrice": 2445550,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
+    },
+    {
+      "name": "برنج طارم معطر اعلاء 10 کیلوگرمی ساحل کنار",
+      "oldPrice": 5940000,
+      "newPrice": 5689930,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D8%B7%D8%A7%D8%B1%D9%85-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D8%A1-10-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+    },
+    {
+      "name": "برنج طارم معطر اعلاء 5 کیلوگرمی ساحل کنار",
+      "oldPrice": 2970000,
+      "newPrice": 2844960,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D8%B7%D8%A7%D8%B1%D9%85-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D8%A1-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+    },
+    {
+      "name": "برنج هاشمی معطر اعلا 10 کیلوگرمی ساحل کنار",
+      "oldPrice": 5995000,
+      "newPrice": 5749200,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7-10-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+    },
+    {
+      "name": "برنج هاشمی معطر اعلا 5 کیلوگرمی ساحل کنار",
+      "oldPrice": 2997500,
+      "newPrice": 2874600,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
     }
   ],
   "stores": {
@@ -1913,7 +1969,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 22,
+      "pages": 23,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3818,12 +3874,68 @@
           "discount": 8,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
+        },
+        {
+          "name": "ماست پرچرب 900 گرمی سون کاله",
+          "oldPrice": 239000,
+          "newPrice": 221292,
+          "discount": 7,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%B3%D9%88%D9%86-900-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "ماست پرچرب 4 درصد چربی 2700 گرمی سون کاله",
+          "oldPrice": 598000,
+          "newPrice": 561112,
+          "discount": 6,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "روغن نیمه جامد حاوی روغن ذرت 5 کیلوگرمی قو",
+          "oldPrice": 2574260,
+          "newPrice": 2445550,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
+        },
+        {
+          "name": "برنج طارم معطر اعلاء 10 کیلوگرمی ساحل کنار",
+          "oldPrice": 5940000,
+          "newPrice": 5689930,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D8%B7%D8%A7%D8%B1%D9%85-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D8%A1-10-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+        },
+        {
+          "name": "برنج طارم معطر اعلاء 5 کیلوگرمی ساحل کنار",
+          "oldPrice": 2970000,
+          "newPrice": 2844960,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D8%B7%D8%A7%D8%B1%D9%85-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D8%A1-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+        },
+        {
+          "name": "برنج هاشمی معطر اعلا 10 کیلوگرمی ساحل کنار",
+          "oldPrice": 5995000,
+          "newPrice": 5749200,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7-10-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+        },
+        {
+          "name": "برنج هاشمی معطر اعلا 5 کیلوگرمی ساحل کنار",
+          "oldPrice": 2997500,
+          "newPrice": 2874600,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
         }
       ],
-      "count": 238,
+      "count": 245,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:11:31.485983+00:00",
+      "updatedAt": "2026-12-05T22:11:35.977876+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -3831,9 +3943,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 238,
-      "pages": 22,
-      "updatedAt": "2026-12-05T22:11:31.485983+00:00",
+      "count": 245,
+      "pages": 23,
+      "updatedAt": "2026-12-05T22:11:35.977876+00:00",
       "error": ""
     },
     "shahrvand": {
