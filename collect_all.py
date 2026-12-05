@@ -50,25 +50,34 @@ def save(stores):
     print(f"Checkpoint saved: {len(products)} products total", flush=True)
 
 
-def publish_checkpoint():
-    subprocess.run(["git", "add", "products.json"], cwd=ROOT, check=True)
-    changed = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
-    if changed.returncode == 0:
-        return
-    subprocess.run(["git", "commit", "-m", "Progressive product data update"], cwd=ROOT, check=True)
-    # A workflow-file update can reach main while a collector is running.
-    # Rebase on the newest main before pushing to avoid losing the store snapshot.
+def publish_checkpoint(stores, key):
+    # Merge only the store refreshed by this run into the latest main snapshot.
+    # This avoids products.json rebase conflicts and preserves other stores.
     last_error = None
-    for attempt in range(1, 4):
+    for attempt in range(1, 6):
         subprocess.run(["git", "fetch", "origin", "main"], cwd=ROOT, check=True)
-        rebased = subprocess.run(
-            ["git", "rebase", "origin/main"], cwd=ROOT,
-            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True
+        remote_text = subprocess.run(
+            ["git", "show", "origin/main:products.json"],
+            cwd=ROOT, check=True, stdout=subprocess.PIPE, text=True
+        ).stdout
+        remote_data = json.loads(remote_text)
+        remote_stores = remote_data.get("stores", {})
+        remote_stores[key] = stores.get(key, {})
+        stores.clear()
+        stores.update(remote_stores)
+
+        subprocess.run(["git", "reset", "--hard", "origin/main"], cwd=ROOT, check=True)
+        save(stores)
+        subprocess.run(["git", "add", "products.json"], cwd=ROOT, check=True)
+        changed = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
+        if changed.returncode == 0:
+            print("No new store data to publish.", flush=True)
+            return
+
+        subprocess.run(
+            ["git", "commit", "-m", "Progressive product data update"],
+            cwd=ROOT, check=True
         )
-        if rebased.returncode != 0:
-            subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, check=False)
-            last_error = rebased.stdout
-            break
         pushed = subprocess.run(
             ["git", "push", "origin", "HEAD:main"], cwd=ROOT,
             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True
@@ -77,9 +86,9 @@ def publish_checkpoint():
             print("Checkpoint published to main branch.", flush=True)
             return
         last_error = pushed.stdout
-        print(f"Push attempt {attempt} failed; retrying against latest main.", flush=True)
-    raise RuntimeError(f"Could not publish checkpoint after rebasing: {last_error}")
+        print(f"Push attempt {attempt} failed; merging latest store data again.", flush=True)
 
+    raise RuntimeError(f"Could not publish checkpoint after merging latest main: {last_error}")
 
 def main():
     previous = {"stores": {}}
@@ -180,7 +189,7 @@ def main():
 
         # Save after each store so a later store failure cannot erase earlier results.
         save(stores)
-        publish_checkpoint()
+        publish_checkpoint(stores, key)
 
     print("All store attempts finished.", flush=True)
 
