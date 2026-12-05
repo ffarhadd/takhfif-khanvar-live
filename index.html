@@ -867,6 +867,7 @@ function loadSelectedStores(showLoading){
     return el("st-"+k).checked;
   });
   if(!keys.length){
+    el("fetchBtn").disabled = false;
     clearDisplayedProducts();
     el("storeUpdateTimes").textContent = "زمان به‌روزرسانی فروشگاه‌ها پس از انتخاب نمایش داده می‌شود.";
     el("status").textContent = "ابتدا یک یا چند فروشگاه را انتخاب کنید.";
