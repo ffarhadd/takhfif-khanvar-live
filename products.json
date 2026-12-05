@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:14:41.814052+00:00",
+  "updatedAt": "2026-12-05T22:14:46.000961+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3929,6 +3929,14 @@
       "discount": 12,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179444-خمیر-دندان-سفید-کننده-با-طعم-نعنا-130-گرمی-مریدنت.html"
+    },
+    {
+      "name": "نخ دندان زغالی 50 متری بنسر",
+      "oldPrice": 281500,
+      "newPrice": 140750,
+      "discount": 50,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/نخ-دندان/167501-نخ-دندان-زغالی-50-متری-بنسر.html"
     }
   ],
   "stores": {
@@ -6591,7 +6599,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 26,
+      "pages": 27,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -7880,14 +7888,22 @@
           "discount": 12,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/خمیر-دندان/179444-خمیر-دندان-سفید-کننده-با-طعم-نعنا-130-گرمی-مریدنت.html"
+        },
+        {
+          "name": "نخ دندان زغالی 50 متری بنسر",
+          "oldPrice": 281500,
+          "newPrice": 140750,
+          "discount": 50,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/نخ-دندان/167501-نخ-دندان-زغالی-50-متری-بنسر.html"
         }
       ],
-      "count": 161,
+      "count": 162,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:14:41.813984+00:00",
+      "updatedAt": "2026-12-05T22:14:46.000893+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -7903,9 +7919,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 161,
-      "pages": 26,
-      "updatedAt": "2026-12-05T22:14:41.813984+00:00",
+      "count": 162,
+      "pages": 27,
+      "updatedAt": "2026-12-05T22:14:46.000893+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
