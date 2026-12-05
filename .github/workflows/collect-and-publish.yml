@@ -3,6 +3,12 @@ name: جمع‌آوری و انتشار تخفیف‌ها
 
 on:
   workflow_dispatch:
+    inputs:
+      stores:
+        description: 'فروشگاه‌های موردنظر (فهرست کلیدها با ویرگول یا all)'
+        required: false
+        default: 'all'
+        type: string
   schedule:
     - cron: '30 1 * * *'
   push:
@@ -46,62 +52,74 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: جمع‌آوری افق کوروش
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'ofogh') }}
         env:
           STORE_KEY: ofogh
         run: python collect_all.py
       - name: آماده‌سازی نسخه افق کوروش
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'ofogh') }}
         uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-ofogh
           path: '.'
           include-hidden-files: true
       - name: انتشار پس از افق کوروش
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'ofogh') }}
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-ofogh
 
       - name: جمع‌آوری شهروند
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'shahrvand') }}
         env:
           STORE_KEY: shahrvand
         run: python collect_all.py
       - name: آماده‌سازی نسخه شهروند
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'shahrvand') }}
         uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-shahrvand
           path: '.'
           include-hidden-files: true
       - name: انتشار پس از شهروند
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'shahrvand') }}
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-shahrvand
 
       - name: جمع‌آوری اکالا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'okala') }}
         env:
           STORE_KEY: okala
           OKALA_AREA: مرکز تهران
         run: python collect_all.py
       - name: آماده‌سازی نسخه اکالا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'okala') }}
         uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-okala
           path: '.'
           include-hidden-files: true
       - name: انتشار پس از اکالا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'okala') }}
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-okala
 
       - name: جمع‌آوری اتکا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'etka') }}
         env:
           STORE_KEY: etka
         run: python collect_all.py
       - name: آماده‌سازی نسخه اتکا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'etka') }}
         uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-etka
           path: '.'
           include-hidden-files: true
       - name: انتشار پس از اتکا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'etka') }}
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-etka
