@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:48.573532+00:00",
+  "updatedAt": "2026-12-05T22:21:53.851547+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7777,6 +7777,134 @@
       "discount": 8,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/مکمل-غذایی-کودک/170668-غذای-کودک-گندم-135-گرمی-ماجان.html"
+    },
+    {
+      "name": "چی پف 45 گرمی چی توز",
+      "oldPrice": 60000,
+      "newPrice": 52800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/176114-چی-پف-45-گرمی-چی-توز.html"
+    },
+    {
+      "name": "چی پف بالشتی 30 گرمی چی‌توز",
+      "oldPrice": 80000,
+      "newPrice": 70400,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42156-چی-پف-بالشتی-30-گرمی-چی‌توز.html"
+    },
+    {
+      "name": "چی پف ذرتی 55 گرمی چی‌توز",
+      "oldPrice": 80000,
+      "newPrice": 70400,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42157-چی-پف-ذرتی-55-گرمی-چی‌توز.html"
+    },
+    {
+      "name": "چی پف ذرتی 100 گرمی چی‌توز",
+      "oldPrice": 120000,
+      "newPrice": 105600,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42165-چی-پف-ذرتی-100-گرمی-چی‌توز.html"
+    },
+    {
+      "name": "چی فلکس بالشتی 105 گرمی چی‌توز",
+      "oldPrice": 120000,
+      "newPrice": 105600,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42166-چی-فلکس-بالشتی-105-گرمی-چی‌توز.html"
+    },
+    {
+      "name": "غلات صبحانه توپی کاکائویی 300 گرمی الفی",
+      "oldPrice": 380000,
+      "newPrice": 326800,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/177630-غلات-صبحانه-توپی-کاکائویی-300-گرمی-الفی.html"
+    },
+    {
+      "name": "غلات صبحانه حلقه میوه ای 300 گرمی الفی",
+      "oldPrice": 380000,
+      "newPrice": 326800,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/177696-غلات-صبحانه-حلقه-میوه-ای-300-گرمی-الفی.html"
+    },
+    {
+      "name": "کرن فلکس چیکو کرانچ 375 گرمی ولوتینا",
+      "oldPrice": 390000,
+      "newPrice": 312000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42961-کرن-فلکس-چیکو-کرانچ-375-گرمی-ولوتینا.html"
+    },
+    {
+      "name": "غلات صبحانه چیکو فروتی با طعم توت فرنگی 375 گرمی ولوتینا",
+      "oldPrice": 390000,
+      "newPrice": 312000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/172527-غلات-صبحانه-چیکو-فروتی-با-طعم-توت-فرنگی-375-گرمی-ولوتینا.html"
+    },
+    {
+      "name": "کورن فلکس رنگی 375 گرمی ولوتینا",
+      "oldPrice": 390000,
+      "newPrice": 312000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/172528-کورن-فلکس-رنگی-375-گرمی-ولوتینا.html"
+    },
+    {
+      "name": "چی پف بالشتی 375 گرمی چی‌توز",
+      "oldPrice": 400000,
+      "newPrice": 352000,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42160-چی-پف-بالشتی-375-گرمی-چی‌توز.html"
+    },
+    {
+      "name": "غلات صبحانه با مغزی کاکائویی 375 گرمی چی‌توز",
+      "oldPrice": 400000,
+      "newPrice": 352000,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42161-غلات-صبحانه-با-مغزی-کاکائویی-375-گرمی-چی‌توز.html"
+    },
+    {
+      "name": "غلات صبحانه پرک ذرت 375 گرمی چی توز",
+      "oldPrice": 400000,
+      "newPrice": 352000,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/170973-غلات-صبحانه-پرک-ذرت-375-گرمی-چی-توز.html"
+    },
+    {
+      "name": "غلات صبحانه گندم، برنج و مالت 300 گرمی کوپا",
+      "oldPrice": 429000,
+      "newPrice": 407550,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/170163-غلات-صبحانه-گندم،-برنج-و-مالت-300-گرمی-کوپا.html"
+    },
+    {
+      "name": "غلات صبحانه عسلی 300 گرمی کوپا",
+      "oldPrice": 429000,
+      "newPrice": 407550,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/170165-غلات-صبحانه-عسلی-300-گرمی-کوپا.html"
+    },
+    {
+      "name": "غلات صبحانه بر پایه ذرت کوپا",
+      "oldPrice": 429000,
+      "newPrice": 407550,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/173484-غلات-صبحانه-بر-پایه-ذرت-کوپا.html"
     }
   ],
   "stores": {
@@ -10439,7 +10567,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 126,
+      "pages": 127,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -15576,15 +15704,143 @@
           "discount": 8,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/مکمل-غذایی-کودک/170668-غذای-کودک-گندم-135-گرمی-ماجان.html"
+        },
+        {
+          "name": "چی پف 45 گرمی چی توز",
+          "oldPrice": 60000,
+          "newPrice": 52800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/176114-چی-پف-45-گرمی-چی-توز.html"
+        },
+        {
+          "name": "چی پف بالشتی 30 گرمی چی‌توز",
+          "oldPrice": 80000,
+          "newPrice": 70400,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42156-چی-پف-بالشتی-30-گرمی-چی‌توز.html"
+        },
+        {
+          "name": "چی پف ذرتی 55 گرمی چی‌توز",
+          "oldPrice": 80000,
+          "newPrice": 70400,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42157-چی-پف-ذرتی-55-گرمی-چی‌توز.html"
+        },
+        {
+          "name": "چی پف ذرتی 100 گرمی چی‌توز",
+          "oldPrice": 120000,
+          "newPrice": 105600,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42165-چی-پف-ذرتی-100-گرمی-چی‌توز.html"
+        },
+        {
+          "name": "چی فلکس بالشتی 105 گرمی چی‌توز",
+          "oldPrice": 120000,
+          "newPrice": 105600,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42166-چی-فلکس-بالشتی-105-گرمی-چی‌توز.html"
+        },
+        {
+          "name": "غلات صبحانه توپی کاکائویی 300 گرمی الفی",
+          "oldPrice": 380000,
+          "newPrice": 326800,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/177630-غلات-صبحانه-توپی-کاکائویی-300-گرمی-الفی.html"
+        },
+        {
+          "name": "غلات صبحانه حلقه میوه ای 300 گرمی الفی",
+          "oldPrice": 380000,
+          "newPrice": 326800,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/177696-غلات-صبحانه-حلقه-میوه-ای-300-گرمی-الفی.html"
+        },
+        {
+          "name": "کرن فلکس چیکو کرانچ 375 گرمی ولوتینا",
+          "oldPrice": 390000,
+          "newPrice": 312000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42961-کرن-فلکس-چیکو-کرانچ-375-گرمی-ولوتینا.html"
+        },
+        {
+          "name": "غلات صبحانه چیکو فروتی با طعم توت فرنگی 375 گرمی ولوتینا",
+          "oldPrice": 390000,
+          "newPrice": 312000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/172527-غلات-صبحانه-چیکو-فروتی-با-طعم-توت-فرنگی-375-گرمی-ولوتینا.html"
+        },
+        {
+          "name": "کورن فلکس رنگی 375 گرمی ولوتینا",
+          "oldPrice": 390000,
+          "newPrice": 312000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/172528-کورن-فلکس-رنگی-375-گرمی-ولوتینا.html"
+        },
+        {
+          "name": "چی پف بالشتی 375 گرمی چی‌توز",
+          "oldPrice": 400000,
+          "newPrice": 352000,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42160-چی-پف-بالشتی-375-گرمی-چی‌توز.html"
+        },
+        {
+          "name": "غلات صبحانه با مغزی کاکائویی 375 گرمی چی‌توز",
+          "oldPrice": 400000,
+          "newPrice": 352000,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/42161-غلات-صبحانه-با-مغزی-کاکائویی-375-گرمی-چی‌توز.html"
+        },
+        {
+          "name": "غلات صبحانه پرک ذرت 375 گرمی چی توز",
+          "oldPrice": 400000,
+          "newPrice": 352000,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/170973-غلات-صبحانه-پرک-ذرت-375-گرمی-چی-توز.html"
+        },
+        {
+          "name": "غلات صبحانه گندم، برنج و مالت 300 گرمی کوپا",
+          "oldPrice": 429000,
+          "newPrice": 407550,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/170163-غلات-صبحانه-گندم،-برنج-و-مالت-300-گرمی-کوپا.html"
+        },
+        {
+          "name": "غلات صبحانه عسلی 300 گرمی کوپا",
+          "oldPrice": 429000,
+          "newPrice": 407550,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/170165-غلات-صبحانه-عسلی-300-گرمی-کوپا.html"
+        },
+        {
+          "name": "غلات صبحانه بر پایه ذرت کوپا",
+          "oldPrice": 429000,
+          "newPrice": 407550,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/173484-غلات-صبحانه-بر-پایه-ذرت-کوپا.html"
         }
       ],
-      "count": 642,
+      "count": 658,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:48.573429+00:00",
+      "updatedAt": "2026-12-05T22:21:53.851442+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -15600,9 +15856,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 642,
-      "pages": 126,
-      "updatedAt": "2026-12-05T22:21:48.573429+00:00",
+      "count": 658,
+      "pages": 127,
+      "updatedAt": "2026-12-05T22:21:53.851442+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
