@@ -1,0 +1,69 @@
+name: جمع‌آوری و انتشار تخفیف‌ها
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'server.py'
+      - 'collect_all.py'
+      - 'requirements.txt'
+      - 'index.html'
+      - '.github/workflows/collect-and-publish.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: discount-data-publish
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: دریافت کد
+        uses: actions/checkout@v4
+      - name: آماده‌سازی پایتون
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: نصب وابستگی‌ها
+        run: pip install -r requirements.txt
+      - name: دریافت اطلاعات فروشگاه‌ها
+        run: python collect_all.py
+      - name: ذخیرهٔ اطلاعات تازه
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit"
+          else
+            git commit -m "Update discount products"
+            git push
+          fi
+
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: دریافت کد و داده‌ها
+        uses: actions/checkout@v4
+      - name: تنظیم انتشار صفحات
+        uses: actions/configure-pages@v5
+      - name: آماده‌سازی سایت
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+      - name: انتشار سایت
+        id: deployment
+        uses: actions/deploy-pages@v4
