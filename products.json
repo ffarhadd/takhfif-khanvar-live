@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:10:47.415040+00:00",
+  "updatedAt": "2026-12-05T22:10:51.623140+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1153,6 +1153,102 @@
       "discount": 8,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%81%D8%AA-%D9%85%DB%8C%D9%88%D9%87-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه گازدار سیب و انبه پت 1 لیتری ساندیس",
+      "oldPrice": 120000,
+      "newPrice": 111000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%B3%DB%8C%D8%A8-%D9%88-%D8%A7%D9%86%D8%A8%D9%87-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+    },
+    {
+      "name": "آبمیوه انار و هویج سیاه شیشه 800 سی سی ساندیس",
+      "oldPrice": 200000,
+      "newPrice": 185000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A7%D8%B1-%D9%88-%D9%87%D9%88%DB%8C%D8%AC-%D8%B3%DB%8C%D8%A7%D9%87-%D8%B4%DB%8C%D8%B4%D9%87-800-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+    },
+    {
+      "name": "آبمیوه انگور قرمز شیشه 800 سی سی ساندیس",
+      "oldPrice": 200000,
+      "newPrice": 185000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%DA%AF%D9%88%D8%B1-%D9%82%D8%B1%D9%85%D8%B2-%D8%B4%DB%8C%D8%B4%D9%87-800-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+    },
+    {
+      "name": "آبمیوه گازدار سیب پت 1 لیتری ساندیس",
+      "oldPrice": 120000,
+      "newPrice": 111000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%B3%DB%8C%D8%A8-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+    },
+    {
+      "name": "آبمیوه گازدار انگورقرمز پت 1 لیتری ساندیس",
+      "oldPrice": 120000,
+      "newPrice": 111000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A7%D9%86%DA%AF%D9%88%D8%B1%D9%82%D8%B1%D9%85%D8%B2-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+    },
+    {
+      "name": "آبمیوه گازدار آلبالو پت 1 لیتری ساندیس",
+      "oldPrice": 120000,
+      "newPrice": 111000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%BE%D8%AA-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+    },
+    {
+      "name": "آبمیوه پرتقال 200 سی سی سان استار",
+      "oldPrice": 65000,
+      "newPrice": 60125,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%BE%D8%B1%D8%AA%D8%BA%D8%A7%D9%84-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه آناناس 1 لیتری سان استار",
+      "oldPrice": 340000,
+      "newPrice": 314500,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه انبه 1 لیتری سان استار",
+      "oldPrice": 340000,
+      "newPrice": 314500,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "نوشیدنی آلوئه ورا 1.5 لیتری دالاس",
+      "oldPrice": 259000,
+      "newPrice": 239575,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A2%D9%84%D9%88%DB%8C%D9%87-%D9%88%D8%B1%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%AF%D8%A7%D9%84%D8%A7%D8%B3"
+    },
+    {
+      "name": "نوشیدنی ویتامین سی 240 سی سی شیشه دالاس",
+      "oldPrice": 120000,
+      "newPrice": 111000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-240-%D8%AF%D8%A7%D9%84%D8%A7%D8%B3"
+    },
+    {
+      "name": "آبمیوه انبه کدو حلوایی 800 سی سی ساندیس",
+      "oldPrice": 200000,
+      "newPrice": 185000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-%D9%88-%DA%A9%D8%AF%D9%88-%D8%AD%D9%84%D9%88%D8%A7%DB%8C%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-800-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
     }
   ],
   "stores": {
@@ -1161,7 +1257,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 12,
+      "pages": 13,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2314,12 +2410,108 @@
           "discount": 8,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%81%D8%AA-%D9%85%DB%8C%D9%88%D9%87-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه گازدار سیب و انبه پت 1 لیتری ساندیس",
+          "oldPrice": 120000,
+          "newPrice": 111000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%B3%DB%8C%D8%A8-%D9%88-%D8%A7%D9%86%D8%A8%D9%87-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+        },
+        {
+          "name": "آبمیوه انار و هویج سیاه شیشه 800 سی سی ساندیس",
+          "oldPrice": 200000,
+          "newPrice": 185000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A7%D8%B1-%D9%88-%D9%87%D9%88%DB%8C%D8%AC-%D8%B3%DB%8C%D8%A7%D9%87-%D8%B4%DB%8C%D8%B4%D9%87-800-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+        },
+        {
+          "name": "آبمیوه انگور قرمز شیشه 800 سی سی ساندیس",
+          "oldPrice": 200000,
+          "newPrice": 185000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%DA%AF%D9%88%D8%B1-%D9%82%D8%B1%D9%85%D8%B2-%D8%B4%DB%8C%D8%B4%D9%87-800-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+        },
+        {
+          "name": "آبمیوه گازدار سیب پت 1 لیتری ساندیس",
+          "oldPrice": 120000,
+          "newPrice": 111000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%B3%DB%8C%D8%A8-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+        },
+        {
+          "name": "آبمیوه گازدار انگورقرمز پت 1 لیتری ساندیس",
+          "oldPrice": 120000,
+          "newPrice": 111000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A7%D9%86%DA%AF%D9%88%D8%B1%D9%82%D8%B1%D9%85%D8%B2-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+        },
+        {
+          "name": "آبمیوه گازدار آلبالو پت 1 لیتری ساندیس",
+          "oldPrice": 120000,
+          "newPrice": 111000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%BE%D8%AA-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
+        },
+        {
+          "name": "آبمیوه پرتقال 200 سی سی سان استار",
+          "oldPrice": 65000,
+          "newPrice": 60125,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%BE%D8%B1%D8%AA%D8%BA%D8%A7%D9%84-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه آناناس 1 لیتری سان استار",
+          "oldPrice": 340000,
+          "newPrice": 314500,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه انبه 1 لیتری سان استار",
+          "oldPrice": 340000,
+          "newPrice": 314500,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "نوشیدنی آلوئه ورا 1.5 لیتری دالاس",
+          "oldPrice": 259000,
+          "newPrice": 239575,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A2%D9%84%D9%88%DB%8C%D9%87-%D9%88%D8%B1%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%AF%D8%A7%D9%84%D8%A7%D8%B3"
+        },
+        {
+          "name": "نوشیدنی ویتامین سی 240 سی سی شیشه دالاس",
+          "oldPrice": 120000,
+          "newPrice": 111000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-240-%D8%AF%D8%A7%D9%84%D8%A7%D8%B3"
+        },
+        {
+          "name": "آبمیوه انبه کدو حلوایی 800 سی سی ساندیس",
+          "oldPrice": 200000,
+          "newPrice": 185000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-%D9%88-%DA%A9%D8%AF%D9%88-%D8%AD%D9%84%D9%88%D8%A7%DB%8C%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-800-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
         }
       ],
-      "count": 144,
+      "count": 156,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:10:47.415010+00:00",
+      "updatedAt": "2026-12-05T22:10:51.623107+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -2327,9 +2519,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 144,
-      "pages": 12,
-      "updatedAt": "2026-12-05T22:10:47.415010+00:00",
+      "count": 156,
+      "pages": 13,
+      "updatedAt": "2026-12-05T22:10:51.623107+00:00",
       "error": ""
     },
     "shahrvand": {
