@@ -12,7 +12,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent
 INDEX = ROOT / "index.html"
-TIMEOUT = 25
+TIMEOUT = 12
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; TakhfifKhanvar/2.0)", "Accept": "text/html,application/json,*/*"}
 LOCKS = {key: Lock() for key in ("ofogh", "shahrvand", "okala", "etka")}
 
@@ -54,7 +54,7 @@ def collect_ofogh():
         ["beverage-offer", "grocery1401", "kalabarg", "sanitary-cleaning1401", "special-offer"]]
     products, seen, pages, errors = [], set(), 0, []
     for root in roots:
-        for page in range(1, 41):
+        for page in range(1, 9):
             try:
                 soup = BeautifulSoup(get(root, {"page": page}).text, "html.parser")
                 pages += 1
@@ -81,7 +81,7 @@ def collect_ofogh():
 def collect_shahrvand():
     products, seen, pages, errors = [], set(), 0, []
     for cat in SHAH_CATS:
-        for page in range(1, 101):
+        for page in range(1, 9):
             try:
                 url = cat + ("&" if "?" in cat else "?") + f"pagesize[]={100}&orderd[]=orderd-discount&page[]={page}&ajax=ok"
                 soup=BeautifulSoup(get(url).text,"html.parser"); pages+=1
@@ -106,7 +106,7 @@ def collect_shahrvand():
 def collect_okala():
     products, seen, pages, errors = [], set(), 0, []
     store_id=53494
-    for page in range(1, 501):
+    for page in range(1, 31):
         try:
             data=get("https://apigateway.okala.com/api/carousel/v4/offers/highest-discount",
                      {"storeId":store_id,"take":100,"page":page}).json()
