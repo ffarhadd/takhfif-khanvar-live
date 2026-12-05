@@ -6,6 +6,7 @@ from pathlib import Path
 import importlib.util
 import json
 import traceback
+import subprocess
 
 ROOT = Path(__file__).resolve().parent
 SPEC = importlib.util.spec_from_file_location("collector_server", ROOT / "server.py")
@@ -48,6 +49,16 @@ def save(stores):
     print(f"Checkpoint saved: {len(products)} products total", flush=True)
 
 
+def publish_checkpoint():
+    subprocess.run(["git", "add", "products.json"], cwd=ROOT, check=True)
+    changed = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
+    if changed.returncode == 0:
+        return
+    subprocess.run(["git", "commit", "-m", "Progressive product data update"], cwd=ROOT, check=True)
+    subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=ROOT, check=True)
+    print("Checkpoint published to main branch.", flush=True)
+
+
 def main():
     previous = {"stores": {}}
     if OUT.exists():
@@ -77,7 +88,8 @@ def main():
                 "startedAt": started,
             }
             save(stores)
-            print(f"{key}: page {pages} saved — {len(products)} products", flush=True)
+            publish_checkpoint()
+            print(f"{key}: page {pages} saved and published — {len(products)} products", flush=True)
 
         try:
             products, pages, errors = collector.COLLECTORS[key](progress=checkpoint)
@@ -126,6 +138,7 @@ def main():
 
         # Save after each store so a later store failure cannot erase earlier results.
         save(stores)
+        publish_checkpoint()
 
     print("All store attempts finished.", flush=True)
 
