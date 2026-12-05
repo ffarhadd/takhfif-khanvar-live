@@ -48,7 +48,7 @@ def get(url, params=None):
     return r
 
 
-def collect_ofogh():
+def collect_ofogh(progress=None):
     roots = ["https://shop.okcs.com/special-discounts"] + [
         "https://shop.okcs.com/group/" + x for x in
         ["beverage-offer", "grocery1401", "kalabarg", "sanitary-cleaning1401", "special-offer"]]
@@ -70,6 +70,7 @@ def collect_ofogh():
                 for p in batch:
                     key=p['name']
                     if key not in seen: seen.add(key); products.append(p)
+                if progress: progress(products, pages, errors)
                 if not batch: break
                 time.sleep(.15)
             except Exception as e:
@@ -78,7 +79,7 @@ def collect_ofogh():
     return products, pages, errors
 
 
-def collect_shahrvand():
+def collect_shahrvand(progress=None):
     products, seen, pages, errors = [], set(), 0, []
     for cat in SHAH_CATS:
         for page in range(1, 9):
@@ -96,6 +97,7 @@ def collect_shahrvand():
                 for p in batch:
                     key=p['name']
                     if key not in seen: seen.add(key); products.append(p)
+                if progress: progress(products, pages, errors)
                 if len(cards)<100: break
                 time.sleep(.1)
             except Exception as e:
@@ -103,7 +105,7 @@ def collect_shahrvand():
     return products, pages, errors
 
 
-def collect_okala():
+def collect_okala(progress=None):
     products, seen, pages, errors = [], set(), 0, []
     store_id=53494
     for page in range(1, 31):
@@ -115,6 +117,7 @@ def collect_okala():
                 old=round(float(x.get("price") or 0)/10); new=round(float(x.get("okPrice") or 0)/10)
                 p=normalize(x.get("name"),old,new,"اکالا",f"https://www.okala.com/product/{x.get('productId') or x.get('id')}?storeId={store_id}")
                 if p and p['name'] not in seen: seen.add(p['name']); products.append(p)
+            if progress: progress(products, pages, errors)
             if not rows or page >= int(data.get("totalPages") or 1): break
             time.sleep(.12)
         except Exception as e:
@@ -122,7 +125,7 @@ def collect_okala():
     return products, pages, errors
 
 
-def collect_etka():
+def collect_etka(progress=None):
     products, seen, pages, errors = [], set(), 0, []
     endpoint="https://etkala.ir/wp-json/wc/store/v1/products"
     for page in range(1, 501):
@@ -136,6 +139,7 @@ def collect_etka():
                 new=prices.get("sale_price") or x.get("sale_price") or x.get("salePrice") or prices.get("price")
                 p=normalize(x.get("name") or x.get("title"),old,new,"اتکا",x.get("permalink") or x.get("url") or x.get("link") or "")
                 if p and p['name'] not in seen: seen.add(p['name']); products.append(p)
+            if progress: progress(products, pages, errors)
             if len(rows)<100: break
             time.sleep(.15)
         except Exception as e:
