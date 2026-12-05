@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:15:11.312259+00:00",
+  "updatedAt": "2026-12-05T22:15:17.209189+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3953,6 +3953,70 @@
       "discount": 13,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/دهانشویه/179084-محلول-دهانشویه-سفید-کننده-دندان-400-میلی-لیتری-پرودنتین.html"
+    },
+    {
+      "name": "دستمال ماشین نرگس دو لایه 100 برگ چشمک",
+      "oldPrice": 134405,
+      "newPrice": 120965,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/5906-دستمال-ماشین-نرگس-دو-لایه-100-برگ-چشمک.html"
+    },
+    {
+      "name": "دستمال ماشین سنبل 2 لایه 100 برگ چشمک",
+      "oldPrice": 134405,
+      "newPrice": 120965,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/5911-دستمال-ماشین-سنبل-2-لایه-100-برگ-چشمک.html"
+    },
+    {
+      "name": "دستمال کاغذی نرگس دو لایه 100 برگ چشمک",
+      "oldPrice": 135160,
+      "newPrice": 121644,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/5899-دستمال-کاغذی-نرگس-دو-لایه-100-برگ-چشمک.html"
+    },
+    {
+      "name": "دستمال کاغذی دو لایه 150 برگ تنو",
+      "oldPrice": 136000,
+      "newPrice": 121040,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/6070-دستمال-کاغذی-دو-لایه-150-برگ-تنو.html"
+    },
+    {
+      "name": "دستمال کاغذی سه لایه 100 برگ پاپیا",
+      "oldPrice": 147200,
+      "newPrice": 131008,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/6062-دستمال-کاغذی-سه-لایه-100-برگ-پاپیا.html"
+    },
+    {
+      "name": "دستمال کاغذی طرح o-Box دو لایه 150 برگ کیولین",
+      "oldPrice": 147200,
+      "newPrice": 125120,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/178624-دستمال-کاغذی-طرح-o-Box-دو-لایه-150-برگ-کیولین.html"
+    },
+    {
+      "name": "دستمال کاغذی طرح کلکسیون بافت دو لایه 150 برگ کلین آپ",
+      "oldPrice": 157500,
+      "newPrice": 133875,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/178625-دستمال-کاغذی-طرح-کلکسیون-بافت-دو-لایه-150-برگ-کلین-آپ.html"
+    },
+    {
+      "name": "دستمال کاغذی دو لایه 150 برگ پرمیس",
+      "oldPrice": 159772,
+      "newPrice": 139002,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/6055-دستمال-کاغذی-دو-لایه-150-برگ-پرمیس.html"
     }
   ],
   "stores": {
@@ -6615,7 +6679,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 33,
+      "pages": 34,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -7928,14 +7992,78 @@
           "discount": 13,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/دهانشویه/179084-محلول-دهانشویه-سفید-کننده-دندان-400-میلی-لیتری-پرودنتین.html"
+        },
+        {
+          "name": "دستمال ماشین نرگس دو لایه 100 برگ چشمک",
+          "oldPrice": 134405,
+          "newPrice": 120965,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/5906-دستمال-ماشین-نرگس-دو-لایه-100-برگ-چشمک.html"
+        },
+        {
+          "name": "دستمال ماشین سنبل 2 لایه 100 برگ چشمک",
+          "oldPrice": 134405,
+          "newPrice": 120965,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/5911-دستمال-ماشین-سنبل-2-لایه-100-برگ-چشمک.html"
+        },
+        {
+          "name": "دستمال کاغذی نرگس دو لایه 100 برگ چشمک",
+          "oldPrice": 135160,
+          "newPrice": 121644,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/5899-دستمال-کاغذی-نرگس-دو-لایه-100-برگ-چشمک.html"
+        },
+        {
+          "name": "دستمال کاغذی دو لایه 150 برگ تنو",
+          "oldPrice": 136000,
+          "newPrice": 121040,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/6070-دستمال-کاغذی-دو-لایه-150-برگ-تنو.html"
+        },
+        {
+          "name": "دستمال کاغذی سه لایه 100 برگ پاپیا",
+          "oldPrice": 147200,
+          "newPrice": 131008,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/6062-دستمال-کاغذی-سه-لایه-100-برگ-پاپیا.html"
+        },
+        {
+          "name": "دستمال کاغذی طرح o-Box دو لایه 150 برگ کیولین",
+          "oldPrice": 147200,
+          "newPrice": 125120,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/178624-دستمال-کاغذی-طرح-o-Box-دو-لایه-150-برگ-کیولین.html"
+        },
+        {
+          "name": "دستمال کاغذی طرح کلکسیون بافت دو لایه 150 برگ کلین آپ",
+          "oldPrice": 157500,
+          "newPrice": 133875,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/178625-دستمال-کاغذی-طرح-کلکسیون-بافت-دو-لایه-150-برگ-کلین-آپ.html"
+        },
+        {
+          "name": "دستمال کاغذی دو لایه 150 برگ پرمیس",
+          "oldPrice": 159772,
+          "newPrice": 139002,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-کاغذی/6055-دستمال-کاغذی-دو-لایه-150-برگ-پرمیس.html"
         }
       ],
-      "count": 164,
+      "count": 172,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:15:11.312196+00:00",
+      "updatedAt": "2026-12-05T22:15:17.209134+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -7951,9 +8079,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 164,
-      "pages": 33,
-      "updatedAt": "2026-12-05T22:15:11.312196+00:00",
+      "count": 172,
+      "pages": 34,
+      "updatedAt": "2026-12-05T22:15:17.209134+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
