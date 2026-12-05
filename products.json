@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:20:45.741299+00:00",
+  "updatedAt": "2026-12-05T22:20:49.650485+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7145,6 +7145,70 @@
       "discount": 25,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/963-خرمای-مضافتی-600-گرمی-مروارید‌سیاه.html"
+    },
+    {
+      "name": "آلو زرد 200 گرمی خشکپاک",
+      "oldPrice": 420000,
+      "newPrice": 378000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/169183-آلو-زرد-200-گرمی-خشکپاک.html"
+    },
+    {
+      "name": "آلو خورشتی زرد 400 گرمی آوانه",
+      "oldPrice": 754762,
+      "newPrice": 603810,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/173826-آلو-خورشتی-زرد-400-گرمی-آوانه.html"
+    },
+    {
+      "name": "آلو بخارا 400 گرمی برکت",
+      "oldPrice": 829900,
+      "newPrice": 622425,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/166794-آلو-بخارا-400-گرمی-برکت.html"
+    },
+    {
+      "name": "آلو زرد 450 گرمی خشکپاک",
+      "oldPrice": 850000,
+      "newPrice": 765000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/607-آلو-زرد-450-گرمی-خشکپاک.html"
+    },
+    {
+      "name": "آلو بخارا 400 گرمی سحرخیز",
+      "oldPrice": 1100000,
+      "newPrice": 990000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/168623-آلو-بخارا-400-گرمی-سحرخیز.html"
+    },
+    {
+      "name": "قیسی 380 گرمی خشکپاک",
+      "oldPrice": 1190000,
+      "newPrice": 1071000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/612-قیسی-380-گرمی-خشکپاک.html"
+    },
+    {
+      "name": "آلو بخارا 650 گرمی خشکپاک",
+      "oldPrice": 1325000,
+      "newPrice": 1192500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/606-آلو-بخارا-650-گرمی-خشکپاک.html"
+    },
+    {
+      "name": "آلو بخارا خورشتی 650 گرمی برکت",
+      "oldPrice": 1359900,
+      "newPrice": 1223910,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/167403-آلو-بخارا-خورشتی-650-گرمی-برکت.html"
     }
   ],
   "stores": {
@@ -9807,7 +9871,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 110,
+      "pages": 111,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -14312,15 +14376,79 @@
           "discount": 25,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/خرما/963-خرمای-مضافتی-600-گرمی-مروارید‌سیاه.html"
+        },
+        {
+          "name": "آلو زرد 200 گرمی خشکپاک",
+          "oldPrice": 420000,
+          "newPrice": 378000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/169183-آلو-زرد-200-گرمی-خشکپاک.html"
+        },
+        {
+          "name": "آلو خورشتی زرد 400 گرمی آوانه",
+          "oldPrice": 754762,
+          "newPrice": 603810,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/173826-آلو-خورشتی-زرد-400-گرمی-آوانه.html"
+        },
+        {
+          "name": "آلو بخارا 400 گرمی برکت",
+          "oldPrice": 829900,
+          "newPrice": 622425,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/166794-آلو-بخارا-400-گرمی-برکت.html"
+        },
+        {
+          "name": "آلو زرد 450 گرمی خشکپاک",
+          "oldPrice": 850000,
+          "newPrice": 765000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/607-آلو-زرد-450-گرمی-خشکپاک.html"
+        },
+        {
+          "name": "آلو بخارا 400 گرمی سحرخیز",
+          "oldPrice": 1100000,
+          "newPrice": 990000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/168623-آلو-بخارا-400-گرمی-سحرخیز.html"
+        },
+        {
+          "name": "قیسی 380 گرمی خشکپاک",
+          "oldPrice": 1190000,
+          "newPrice": 1071000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/612-قیسی-380-گرمی-خشکپاک.html"
+        },
+        {
+          "name": "آلو بخارا 650 گرمی خشکپاک",
+          "oldPrice": 1325000,
+          "newPrice": 1192500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/606-آلو-بخارا-650-گرمی-خشکپاک.html"
+        },
+        {
+          "name": "آلو بخارا خورشتی 650 گرمی برکت",
+          "oldPrice": 1359900,
+          "newPrice": 1223910,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/میوه‌های-خشک/آلو/167403-آلو-بخارا-خورشتی-650-گرمی-برکت.html"
         }
       ],
-      "count": 563,
+      "count": 571,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:20:45.741199+00:00",
+      "updatedAt": "2026-12-05T22:20:49.650383+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -14336,9 +14464,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 563,
-      "pages": 110,
-      "updatedAt": "2026-12-05T22:20:45.741199+00:00",
+      "count": 571,
+      "pages": 111,
+      "updatedAt": "2026-12-05T22:20:49.650383+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
