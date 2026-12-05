@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:22:02.112536+00:00",
+  "updatedAt": "2026-12-05T22:22:07.646193+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -8033,6 +8033,134 @@
       "discount": 9,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1582-ماکارونی-رشته‌ای-1.5-غنی-شده-900-گرمی-زر‌ماکارون.html"
+    },
+    {
+      "name": "نودل گوشت مخصوص کودک 75 گرمی آماده‌لذیذ",
+      "oldPrice": 60000,
+      "newPrice": 45000,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64451-نودل-گوشت-مخصوص-کودک-75-گرمی-آماده‌لذیذ.html"
+    },
+    {
+      "name": "نودل با طعم سبزیجات 75 گرمی آماده لذیذ",
+      "oldPrice": 60000,
+      "newPrice": 36000,
+      "discount": 40,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64453-نودل-با-طعم-سبزیجات-75-گرمی-آماده-لذیذ.html"
+    },
+    {
+      "name": "نودل با طعم قارچ مخصوص کودک 75 گرمی آماده‌لذیذ",
+      "oldPrice": 60000,
+      "newPrice": 45000,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/72720-نودل-با-طعم-قارچ-مخصوص-کودک-75-گرمی-آماده‌لذیذ.html"
+    },
+    {
+      "name": "نودل مرغ مخصوص کودک 75 گرمی آماده‌لذیذ",
+      "oldPrice": 60000,
+      "newPrice": 45000,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/72721-نودل-مرغ-مخصوص-کودک-75-گرمی-آماده‌لذیذ.html"
+    },
+    {
+      "name": "نودالیت با طعم قارچ و پنیر پیتزا 75 گرمی آماده لذیذ",
+      "oldPrice": 60000,
+      "newPrice": 45000,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/166637-نودالیت-با-طعم-قارچ-و-پنیر-پیتزا-75-گرمی-آماده-لذیذ.html"
+    },
+    {
+      "name": "نودالیت با طعم کاری 75 گرمی آماده لذیذ",
+      "oldPrice": 60000,
+      "newPrice": 45000,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/170157-نودالیت-با-طعم-کاری-75-گرمی-آماده-لذیذ.html"
+    },
+    {
+      "name": "نودل با طعم گوشت 77 گرمی هاتی‌نودل",
+      "oldPrice": 65000,
+      "newPrice": 58500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/9854-نودل-با-طعم-گوشت-77-گرمی-هاتی‌نودل.html"
+    },
+    {
+      "name": "نودل با طعم سبزیجات 77 گرمی هاتی‌نودل",
+      "oldPrice": 65000,
+      "newPrice": 58500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/9855-نودل-با-طعم-سبزیجات-77-گرمی-هاتی‌نودل.html"
+    },
+    {
+      "name": "نودل با طعم زعفرانی 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64431-نودل-با-طعم-زعفرانی-75-گرمی-الیت.html"
+    },
+    {
+      "name": "نودل با طعم قارچ 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64432-نودل-با-طعم-قارچ-75-گرمی-الیت.html"
+    },
+    {
+      "name": "نودل با طعم سبزیجات 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64433-نودل-با-طعم-سبزیجات-75-گرمی-الیت.html"
+    },
+    {
+      "name": "نودالیت با طعم مرغ 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64434-نودالیت-با-طعم-مرغ-75-گرمی-الیت.html"
+    },
+    {
+      "name": "نودل با طعم گوشت 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64435-نودل-با-طعم-گوشت-75-گرمی-الیت.html"
+    },
+    {
+      "name": "نودل با طعم قارچ و پنیر 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64438-نودل-با-طعم-قارچ-و-پنیر-75-گرمی-الیت.html"
+    },
+    {
+      "name": "نودل با ادویه ماسالا 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64440-نودل-با-ادویه-ماسالا-75-گرمی-الیت.html"
+    },
+    {
+      "name": "نودل با طعم کاری 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 73800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64446-نودل-با-طعم-کاری-75-گرمی-الیت.html"
     }
   ],
   "stores": {
@@ -10695,7 +10823,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 129,
+      "pages": 130,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -16088,15 +16216,143 @@
           "discount": 9,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1582-ماکارونی-رشته‌ای-1.5-غنی-شده-900-گرمی-زر‌ماکارون.html"
+        },
+        {
+          "name": "نودل گوشت مخصوص کودک 75 گرمی آماده‌لذیذ",
+          "oldPrice": 60000,
+          "newPrice": 45000,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64451-نودل-گوشت-مخصوص-کودک-75-گرمی-آماده‌لذیذ.html"
+        },
+        {
+          "name": "نودل با طعم سبزیجات 75 گرمی آماده لذیذ",
+          "oldPrice": 60000,
+          "newPrice": 36000,
+          "discount": 40,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64453-نودل-با-طعم-سبزیجات-75-گرمی-آماده-لذیذ.html"
+        },
+        {
+          "name": "نودل با طعم قارچ مخصوص کودک 75 گرمی آماده‌لذیذ",
+          "oldPrice": 60000,
+          "newPrice": 45000,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/72720-نودل-با-طعم-قارچ-مخصوص-کودک-75-گرمی-آماده‌لذیذ.html"
+        },
+        {
+          "name": "نودل مرغ مخصوص کودک 75 گرمی آماده‌لذیذ",
+          "oldPrice": 60000,
+          "newPrice": 45000,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/72721-نودل-مرغ-مخصوص-کودک-75-گرمی-آماده‌لذیذ.html"
+        },
+        {
+          "name": "نودالیت با طعم قارچ و پنیر پیتزا 75 گرمی آماده لذیذ",
+          "oldPrice": 60000,
+          "newPrice": 45000,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/166637-نودالیت-با-طعم-قارچ-و-پنیر-پیتزا-75-گرمی-آماده-لذیذ.html"
+        },
+        {
+          "name": "نودالیت با طعم کاری 75 گرمی آماده لذیذ",
+          "oldPrice": 60000,
+          "newPrice": 45000,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/170157-نودالیت-با-طعم-کاری-75-گرمی-آماده-لذیذ.html"
+        },
+        {
+          "name": "نودل با طعم گوشت 77 گرمی هاتی‌نودل",
+          "oldPrice": 65000,
+          "newPrice": 58500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/9854-نودل-با-طعم-گوشت-77-گرمی-هاتی‌نودل.html"
+        },
+        {
+          "name": "نودل با طعم سبزیجات 77 گرمی هاتی‌نودل",
+          "oldPrice": 65000,
+          "newPrice": 58500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/9855-نودل-با-طعم-سبزیجات-77-گرمی-هاتی‌نودل.html"
+        },
+        {
+          "name": "نودل با طعم زعفرانی 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64431-نودل-با-طعم-زعفرانی-75-گرمی-الیت.html"
+        },
+        {
+          "name": "نودل با طعم قارچ 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64432-نودل-با-طعم-قارچ-75-گرمی-الیت.html"
+        },
+        {
+          "name": "نودل با طعم سبزیجات 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64433-نودل-با-طعم-سبزیجات-75-گرمی-الیت.html"
+        },
+        {
+          "name": "نودالیت با طعم مرغ 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64434-نودالیت-با-طعم-مرغ-75-گرمی-الیت.html"
+        },
+        {
+          "name": "نودل با طعم گوشت 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64435-نودل-با-طعم-گوشت-75-گرمی-الیت.html"
+        },
+        {
+          "name": "نودل با طعم قارچ و پنیر 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64438-نودل-با-طعم-قارچ-و-پنیر-75-گرمی-الیت.html"
+        },
+        {
+          "name": "نودل با ادویه ماسالا 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64440-نودل-با-ادویه-ماسالا-75-گرمی-الیت.html"
+        },
+        {
+          "name": "نودل با طعم کاری 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 73800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64446-نودل-با-طعم-کاری-75-گرمی-الیت.html"
         }
       ],
-      "count": 674,
+      "count": 690,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:22:02.112430+00:00",
+      "updatedAt": "2026-12-05T22:22:07.646102+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -16112,9 +16368,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 674,
-      "pages": 129,
-      "updatedAt": "2026-12-05T22:22:02.112430+00:00",
+      "count": 690,
+      "pages": 130,
+      "updatedAt": "2026-12-05T22:22:07.646102+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
