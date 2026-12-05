@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:53.851547+00:00",
+  "updatedAt": "2026-12-05T22:21:57.897318+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7905,6 +7905,134 @@
       "discount": 5,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/173484-غلات-صبحانه-بر-پایه-ذرت-کوپا.html"
+    },
+    {
+      "name": "ماكارونی 1.4 - 500 گرمی جهان",
+      "oldPrice": 57700,
+      "newPrice": 51930,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1653-ماكارونی-1.4---500-گرمی-جهان.html"
+    },
+    {
+      "name": "پاستا پیگولی 500 گرمی جهان",
+      "oldPrice": 76000,
+      "newPrice": 68400,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1655-پاستا-پیگولی-500-گرمی-جهان.html"
+    },
+    {
+      "name": "پاستا فرمی 500 گرمی مانا",
+      "oldPrice": 78000,
+      "newPrice": 70200,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7950-پاستا-فرمی-500-گرمی-مانا.html"
+    },
+    {
+      "name": "ماکارونی فرمی سیم تلفنی 500 گرمی مانا",
+      "oldPrice": 78000,
+      "newPrice": 70200,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7957-ماکارونی-فرمی-سیم-تلفنی-500-گرمی-مانا.html"
+    },
+    {
+      "name": "ماکارونی مته‌ای نازک 500 گرمی مانا",
+      "oldPrice": 78000,
+      "newPrice": 70200,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7961-ماکارونی-مته‌ای-نازک-500-گرمی-مانا.html"
+    },
+    {
+      "name": "ماکارونی 1.2 - 700 گرمی جهان",
+      "oldPrice": 78500,
+      "newPrice": 72220,
+      "discount": 8,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1654-ماکارونی-1.2---700-گرمی-جهان.html"
+    },
+    {
+      "name": "اسپاگتی 1.2 - 700 گرمی مانا",
+      "oldPrice": 78500,
+      "newPrice": 72220,
+      "discount": 8,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7942-اسپاگتی-1.2---700-گرمی-مانا.html"
+    },
+    {
+      "name": "پاستا نیمه آماده با طعم تنوری 145 گرمی مانا",
+      "oldPrice": 91500,
+      "newPrice": 82350,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/72588-پاستا-نیمه-آماده-با-طعم-تنوری-145-گرمی-مانا.html"
+    },
+    {
+      "name": "پاستا نیمه آماده با طعم پنیر و کاری 145 گرمی مانا",
+      "oldPrice": 91500,
+      "newPrice": 82350,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/170636-پاستا-نیمه-آماده-با-طعم-پنیر-و-کاری-145-گرمی-مانا.html"
+    },
+    {
+      "name": "پاستا نیمه آماده پنه ریگاته با سبزیجات 180 گرمی تک‌ماکارون",
+      "oldPrice": 140000,
+      "newPrice": 133000,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/10679-پاستا-نیمه-آماده-پنه-ریگاته-با-سبزیجات-180-گرمی-تک‌ماکارون.html"
+    },
+    {
+      "name": "پاستا با طعم پیتزا 180 گرمی سبزان",
+      "oldPrice": 159001,
+      "newPrice": 138331,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1643-پاستا-با-طعم-پیتزا-180-گرمی-سبزان.html"
+    },
+    {
+      "name": "پاستا با طعم دود 180 گرمی سبزان",
+      "oldPrice": 159001,
+      "newPrice": 138331,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1645-پاستا-با-طعم-دود-180-گرمی-سبزان.html"
+    },
+    {
+      "name": "پاستا با طعم پنیر و ادویه کاری 180 گرمی سبزان",
+      "oldPrice": 159001,
+      "newPrice": 138331,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1647-پاستا-با-طعم-پنیر-و-ادویه-کاری-180-گرمی-سبزان.html"
+    },
+    {
+      "name": "پاستا با طعم قارچ و پنیر 180 گرمی سبزان",
+      "oldPrice": 159001,
+      "newPrice": 138331,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1648-پاستا-با-طعم-قارچ-و-پنیر-180-گرمی-سبزان.html"
+    },
+    {
+      "name": "پاستا با طعم قارچ و پنیر 180 گرمی الیت",
+      "oldPrice": 180000,
+      "newPrice": 159300,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1683-پاستا-با-طعم-قارچ-و-پنیر-180-گرمی-الیت.html"
+    },
+    {
+      "name": "ماکارونی رشته‌ای 1.5 غنی شده 900 گرمی زر‌ماکارون",
+      "oldPrice": 184700,
+      "newPrice": 168077,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1582-ماکارونی-رشته‌ای-1.5-غنی-شده-900-گرمی-زر‌ماکارون.html"
     }
   ],
   "stores": {
@@ -10567,7 +10695,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 127,
+      "pages": 128,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -15832,15 +15960,143 @@
           "discount": 5,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/کرن-فلکس-و-غلات-صبحانه/173484-غلات-صبحانه-بر-پایه-ذرت-کوپا.html"
+        },
+        {
+          "name": "ماكارونی 1.4 - 500 گرمی جهان",
+          "oldPrice": 57700,
+          "newPrice": 51930,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1653-ماكارونی-1.4---500-گرمی-جهان.html"
+        },
+        {
+          "name": "پاستا پیگولی 500 گرمی جهان",
+          "oldPrice": 76000,
+          "newPrice": 68400,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1655-پاستا-پیگولی-500-گرمی-جهان.html"
+        },
+        {
+          "name": "پاستا فرمی 500 گرمی مانا",
+          "oldPrice": 78000,
+          "newPrice": 70200,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7950-پاستا-فرمی-500-گرمی-مانا.html"
+        },
+        {
+          "name": "ماکارونی فرمی سیم تلفنی 500 گرمی مانا",
+          "oldPrice": 78000,
+          "newPrice": 70200,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7957-ماکارونی-فرمی-سیم-تلفنی-500-گرمی-مانا.html"
+        },
+        {
+          "name": "ماکارونی مته‌ای نازک 500 گرمی مانا",
+          "oldPrice": 78000,
+          "newPrice": 70200,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7961-ماکارونی-مته‌ای-نازک-500-گرمی-مانا.html"
+        },
+        {
+          "name": "ماکارونی 1.2 - 700 گرمی جهان",
+          "oldPrice": 78500,
+          "newPrice": 72220,
+          "discount": 8,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1654-ماکارونی-1.2---700-گرمی-جهان.html"
+        },
+        {
+          "name": "اسپاگتی 1.2 - 700 گرمی مانا",
+          "oldPrice": 78500,
+          "newPrice": 72220,
+          "discount": 8,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/7942-اسپاگتی-1.2---700-گرمی-مانا.html"
+        },
+        {
+          "name": "پاستا نیمه آماده با طعم تنوری 145 گرمی مانا",
+          "oldPrice": 91500,
+          "newPrice": 82350,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/72588-پاستا-نیمه-آماده-با-طعم-تنوری-145-گرمی-مانا.html"
+        },
+        {
+          "name": "پاستا نیمه آماده با طعم پنیر و کاری 145 گرمی مانا",
+          "oldPrice": 91500,
+          "newPrice": 82350,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/170636-پاستا-نیمه-آماده-با-طعم-پنیر-و-کاری-145-گرمی-مانا.html"
+        },
+        {
+          "name": "پاستا نیمه آماده پنه ریگاته با سبزیجات 180 گرمی تک‌ماکارون",
+          "oldPrice": 140000,
+          "newPrice": 133000,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/10679-پاستا-نیمه-آماده-پنه-ریگاته-با-سبزیجات-180-گرمی-تک‌ماکارون.html"
+        },
+        {
+          "name": "پاستا با طعم پیتزا 180 گرمی سبزان",
+          "oldPrice": 159001,
+          "newPrice": 138331,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1643-پاستا-با-طعم-پیتزا-180-گرمی-سبزان.html"
+        },
+        {
+          "name": "پاستا با طعم دود 180 گرمی سبزان",
+          "oldPrice": 159001,
+          "newPrice": 138331,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1645-پاستا-با-طعم-دود-180-گرمی-سبزان.html"
+        },
+        {
+          "name": "پاستا با طعم پنیر و ادویه کاری 180 گرمی سبزان",
+          "oldPrice": 159001,
+          "newPrice": 138331,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1647-پاستا-با-طعم-پنیر-و-ادویه-کاری-180-گرمی-سبزان.html"
+        },
+        {
+          "name": "پاستا با طعم قارچ و پنیر 180 گرمی سبزان",
+          "oldPrice": 159001,
+          "newPrice": 138331,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1648-پاستا-با-طعم-قارچ-و-پنیر-180-گرمی-سبزان.html"
+        },
+        {
+          "name": "پاستا با طعم قارچ و پنیر 180 گرمی الیت",
+          "oldPrice": 180000,
+          "newPrice": 159300,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1683-پاستا-با-طعم-قارچ-و-پنیر-180-گرمی-الیت.html"
+        },
+        {
+          "name": "ماکارونی رشته‌ای 1.5 غنی شده 900 گرمی زر‌ماکارون",
+          "oldPrice": 184700,
+          "newPrice": 168077,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/ماکارونی/1582-ماکارونی-رشته‌ای-1.5-غنی-شده-900-گرمی-زر‌ماکارون.html"
         }
       ],
-      "count": 658,
+      "count": 674,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:53.851442+00:00",
+      "updatedAt": "2026-12-05T22:21:57.897223+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -15856,9 +16112,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 658,
-      "pages": 127,
-      "updatedAt": "2026-12-05T22:21:53.851442+00:00",
+      "count": 674,
+      "pages": 128,
+      "updatedAt": "2026-12-05T22:21:57.897223+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
