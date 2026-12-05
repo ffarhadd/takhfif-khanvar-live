@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:12:09.781313+00:00",
+  "updatedAt": "2026-12-05T22:12:14.169667+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2417,6 +2417,70 @@
       "discount": 1,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%A8%D8%B1-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
+    },
+    {
+      "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
+      "oldPrice": 660000,
+      "newPrice": 429000,
+      "discount": 35,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
+    },
+    {
+      "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
+      "oldPrice": 620000,
+      "newPrice": 434000,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
+    },
+    {
+      "name": "ناگت مرغ 70 درصد نیمه آماده 1000 گرمی کیمبال",
+      "oldPrice": 900000,
+      "newPrice": 630000,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D8%A7%DA%AF%D8%AA-70-%DA%AF%D9%88%D8%B4%D8%AA-%D9%85%D8%B1%D8%BA-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%D9%86%D8%AC%D9%85%D8%AF-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
+    },
+    {
+      "name": "تخمه آفتابگردان نمکی رست شده 105 گرمی وی نات",
+      "oldPrice": 180000,
+      "newPrice": 135000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%B1%D8%B3%D8%AA-%D8%B4%D8%AF%D9%87-%D9%86%D9%85%DA%A9%DB%8C-105-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%D8%A7%D8%AA"
+    },
+    {
+      "name": "تخمه آفتابگردان رست شده با طعم سس رنچ 105 گرمی وی نات",
+      "oldPrice": 180000,
+      "newPrice": 135000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%B1%D8%B3%D8%AA-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%B3%D8%B3-%D8%B1%D9%86%DA%86-105-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%D8%A7%D8%AA"
+    },
+    {
+      "name": "چیپس نمکی 55 گرمی وی نیتو",
+      "oldPrice": 100000,
+      "newPrice": 75000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D9%86%D9%85%DA%A9%DB%8C-55-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+    },
+    {
+      "name": "چیپس بالزامیک 55 گرمی وی نیتو",
+      "oldPrice": 100000,
+      "newPrice": 75000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%A8%D8%A7%D9%84%D8%B2%D8%A7%D9%85%DB%8C%DA%A9-55-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+    },
+    {
+      "name": "تخمه آفتابگردان با طعم ماست موسیر 105 گرمی آذوقه",
+      "oldPrice": 180000,
+      "newPrice": 135000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%85%D8%A7%D8%B3%D8%AA-%D9%85%D9%88%D8%B3%DB%8C%D8%B1-105-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A2%D8%B0%D9%88%D9%82%D9%87"
     }
   ],
   "stores": {
@@ -2425,7 +2489,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 31,
+      "pages": 32,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4842,12 +4906,76 @@
           "discount": 1,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%A8%D8%B1-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
+        },
+        {
+          "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
+          "oldPrice": 660000,
+          "newPrice": 429000,
+          "discount": 35,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
+        },
+        {
+          "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
+          "oldPrice": 620000,
+          "newPrice": 434000,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
+        },
+        {
+          "name": "ناگت مرغ 70 درصد نیمه آماده 1000 گرمی کیمبال",
+          "oldPrice": 900000,
+          "newPrice": 630000,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D8%A7%DA%AF%D8%AA-70-%DA%AF%D9%88%D8%B4%D8%AA-%D9%85%D8%B1%D8%BA-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%D9%86%D8%AC%D9%85%D8%AF-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
+        },
+        {
+          "name": "تخمه آفتابگردان نمکی رست شده 105 گرمی وی نات",
+          "oldPrice": 180000,
+          "newPrice": 135000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%B1%D8%B3%D8%AA-%D8%B4%D8%AF%D9%87-%D9%86%D9%85%DA%A9%DB%8C-105-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%D8%A7%D8%AA"
+        },
+        {
+          "name": "تخمه آفتابگردان رست شده با طعم سس رنچ 105 گرمی وی نات",
+          "oldPrice": 180000,
+          "newPrice": 135000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%B1%D8%B3%D8%AA-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%B3%D8%B3-%D8%B1%D9%86%DA%86-105-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%D8%A7%D8%AA"
+        },
+        {
+          "name": "چیپس نمکی 55 گرمی وی نیتو",
+          "oldPrice": 100000,
+          "newPrice": 75000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D9%86%D9%85%DA%A9%DB%8C-55-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+        },
+        {
+          "name": "چیپس بالزامیک 55 گرمی وی نیتو",
+          "oldPrice": 100000,
+          "newPrice": 75000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%86%DB%8C%D9%BE%D8%B3-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%A8%D8%A7%D9%84%D8%B2%D8%A7%D9%85%DB%8C%DA%A9-55-%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C-%D9%86%DB%8C%D8%AA%D9%88"
+        },
+        {
+          "name": "تخمه آفتابگردان با طعم ماست موسیر 105 گرمی آذوقه",
+          "oldPrice": 180000,
+          "newPrice": 135000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%85%D8%A7%D8%B3%D8%AA-%D9%85%D9%88%D8%B3%DB%8C%D8%B1-105-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A2%D8%B0%D9%88%D9%82%D9%87"
         }
       ],
-      "count": 302,
+      "count": 310,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:12:09.781270+00:00",
+      "updatedAt": "2026-12-05T22:12:14.169612+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -4855,9 +4983,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 302,
-      "pages": 31,
-      "updatedAt": "2026-12-05T22:12:09.781270+00:00",
+      "count": 310,
+      "pages": 32,
+      "updatedAt": "2026-12-05T22:12:14.169612+00:00",
       "error": ""
     },
     "shahrvand": {
