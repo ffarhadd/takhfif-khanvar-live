@@ -103,9 +103,10 @@ def main():
                 "updatedAt": now(),
                 "startedAt": started,
             }
+            # Save the in-progress snapshot only in the runner. The published
+            # products.json remains untouched until this store finishes successfully.
             save(stores)
-            publish_checkpoint()
-            print(f"{key}: page {pages} saved and published — {len(products)} products", flush=True)
+            print(f"{key}: page {pages} saved locally; previous published site remains live — {len(products)} products", flush=True)
 
         try:
             products, pages, errors = collector.COLLECTORS[key](progress=checkpoint)
