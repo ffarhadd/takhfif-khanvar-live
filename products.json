@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:14:13.804641+00:00",
+  "updatedAt": "2026-12-05T22:14:32.607381+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3793,6 +3793,62 @@
       "discount": 16,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/آرایش-ناخن/44427-دستمال-لاک-پاک-کن-10عددی-یونی-لد.html"
+    },
+    {
+      "name": "مسواک متوسط فلکسی 3 عددی هایدنت",
+      "oldPrice": 199290,
+      "newPrice": 179361,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/179006-مسواک-متوسط-فلکسی-3-عددی-هایدنت.html"
+    },
+    {
+      "name": "مسواک سافت نرم ریجوی",
+      "oldPrice": 205187,
+      "newPrice": 184668,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/178712-مسواک-سافت-نرم-ریجوی.html"
+    },
+    {
+      "name": "مسواک مدیوم متوسط oral care ریجوی",
+      "oldPrice": 205187,
+      "newPrice": 184668,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/178757-مسواک-مدیوم-متوسط-oral-care-ریجوی.html"
+    },
+    {
+      "name": "مسواک متوسط بک ریچ 2 عددی هایدنت",
+      "oldPrice": 214370,
+      "newPrice": 192933,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/179004-مسواک-متوسط-بک-ریچ-2-عددی-هایدنت.html"
+    },
+    {
+      "name": "مسواک مدیوم متوسط Reclean ریجوی",
+      "oldPrice": 234520,
+      "newPrice": 211068,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/178756-مسواک-مدیوم-متوسط-Reclean-ریجوی.html"
+    },
+    {
+      "name": "مسواک سافت بنسر",
+      "oldPrice": 249900,
+      "newPrice": 124950,
+      "discount": 50,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/173474-مسواک-سافت-بنسر.html"
+    },
+    {
+      "name": "مسواک متوسط اکسترا کلینینگ بنسر",
+      "oldPrice": 249900,
+      "newPrice": 124950,
+      "discount": 50,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/175890-مسواک-متوسط-اکسترا-کلینینگ-بنسر.html"
     }
   ],
   "stores": {
@@ -6455,7 +6511,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 23,
+      "pages": 24,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -7608,12 +7664,70 @@
           "discount": 16,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/آرایش-ناخن/44427-دستمال-لاک-پاک-کن-10عددی-یونی-لد.html"
+        },
+        {
+          "name": "مسواک متوسط فلکسی 3 عددی هایدنت",
+          "oldPrice": 199290,
+          "newPrice": 179361,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/179006-مسواک-متوسط-فلکسی-3-عددی-هایدنت.html"
+        },
+        {
+          "name": "مسواک سافت نرم ریجوی",
+          "oldPrice": 205187,
+          "newPrice": 184668,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/178712-مسواک-سافت-نرم-ریجوی.html"
+        },
+        {
+          "name": "مسواک مدیوم متوسط oral care ریجوی",
+          "oldPrice": 205187,
+          "newPrice": 184668,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/178757-مسواک-مدیوم-متوسط-oral-care-ریجوی.html"
+        },
+        {
+          "name": "مسواک متوسط بک ریچ 2 عددی هایدنت",
+          "oldPrice": 214370,
+          "newPrice": 192933,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/179004-مسواک-متوسط-بک-ریچ-2-عددی-هایدنت.html"
+        },
+        {
+          "name": "مسواک مدیوم متوسط Reclean ریجوی",
+          "oldPrice": 234520,
+          "newPrice": 211068,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/178756-مسواک-مدیوم-متوسط-Reclean-ریجوی.html"
+        },
+        {
+          "name": "مسواک سافت بنسر",
+          "oldPrice": 249900,
+          "newPrice": 124950,
+          "discount": 50,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/173474-مسواک-سافت-بنسر.html"
+        },
+        {
+          "name": "مسواک متوسط اکسترا کلینینگ بنسر",
+          "oldPrice": 249900,
+          "newPrice": 124950,
+          "discount": 50,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/بهداشت-دهان-و-دندان/مسواک/175890-مسواک-متوسط-اکسترا-کلینینگ-بنسر.html"
         }
       ],
-      "count": 144,
-      "errors": [],
-      "error": "",
-      "updatedAt": "2026-12-05T22:14:13.804571+00:00",
+      "count": 151,
+      "errors": [
+        "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
+      ],
+      "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
+      "updatedAt": "2026-12-05T22:14:32.607325+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -7629,10 +7743,10 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 144,
-      "pages": 23,
-      "updatedAt": "2026-12-05T22:14:13.804571+00:00",
-      "error": ""
+      "count": 151,
+      "pages": 24,
+      "updatedAt": "2026-12-05T22:14:32.607325+00:00",
+      "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
       "ok": false,
