@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:33.146753+00:00",
+  "updatedAt": "2026-12-05T22:21:37.058344+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7577,6 +7577,126 @@
       "discount": 13,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/قند-و-شکر/شکر/177608-شیرین-کننده-کم-کالری-حاوی-استویا-90-گرمی-بیلو.html"
+    },
+    {
+      "name": "نان نیمه آماده یوفکا مخصوص سمبوسه 300 گرمی فرنان",
+      "oldPrice": 66000,
+      "newPrice": 59400,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/173710-نان-نیمه-آماده-یوفکا-مخصوص-سمبوسه-300-گرمی-فرنان.html"
+    },
+    {
+      "name": "آرد نشاسته 80 گرمی گلها",
+      "oldPrice": 71600,
+      "newPrice": 64440,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/33332-آرد-نشاسته-80-گرمی-گلها.html"
+    },
+    {
+      "name": "خمیر مایه 70 گرمی دزمایه طلایی",
+      "oldPrice": 79500,
+      "newPrice": 67575,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/179586-خمیر-مایه-70-گرمی-دزمایه-طلایی.html"
+    },
+    {
+      "name": "گندم پرک 450 گرمی برکت",
+      "oldPrice": 119900,
+      "newPrice": 107910,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/168387-گندم-پرک-450-گرمی-برکت.html"
+    },
+    {
+      "name": "نشاسته 75 گرمی برتر",
+      "oldPrice": 123200,
+      "newPrice": 107800,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/1063-نشاسته-75-گرمی-برتر.html"
+    },
+    {
+      "name": "پودر سوخاری 75 گرمی الیت",
+      "oldPrice": 132000,
+      "newPrice": 116820,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/64430-پودر-سوخاری-75-گرمی-الیت.html"
+    },
+    {
+      "name": "پودر سوخاری پفکی (تمپورا) 200 گرمی تردک",
+      "oldPrice": 141950,
+      "newPrice": 125626,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53912-پودر-سوخاری-پفکی-(تمپورا)-200-گرمی-تردک.html"
+    },
+    {
+      "name": "پودر میگو پفکی 200 گرمی تردک",
+      "oldPrice": 144950,
+      "newPrice": 128281,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53238-پودر-میگو-پفکی-200-گرمی-تردک.html"
+    },
+    {
+      "name": "جو پرک 450 گرمی سبزدانه",
+      "oldPrice": 149900,
+      "newPrice": 119920,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53225-جو-پرک-450-گرمی-سبزدانه.html"
+    },
+    {
+      "name": "پودر سوخاری 200 گرمی پانکو",
+      "oldPrice": 149900,
+      "newPrice": 125916,
+      "discount": 16,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/170495-پودر-سوخاری-200-گرمی-پانکو.html"
+    },
+    {
+      "name": "پودر سوخاری پولکی (پانکو سفید) 200 گرمی تردک",
+      "oldPrice": 151950,
+      "newPrice": 134476,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53911-پودر-سوخاری-پولکی-(پانکو-سفید)-200-گرمی-تردک.html"
+    },
+    {
+      "name": "آرد سفید گندم ۵۰۰ گرمی گلها",
+      "oldPrice": 155350,
+      "newPrice": 139815,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/1128-آرد-سفید-گندم-۵۰۰-گرمی-گلها.html"
+    },
+    {
+      "name": "پودر سوخاری با پودر پاپریکا 200 گرمی پانکو",
+      "oldPrice": 157700,
+      "newPrice": 132468,
+      "discount": 16,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/169931-پودر-سوخاری-با-پودر-پاپریکا-200-گرمی-پانکو.html"
+    },
+    {
+      "name": "آرد گندم 300 گرمی برتر",
+      "oldPrice": 159750,
+      "newPrice": 142178,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/1044-آرد-گندم-300-گرمی-برتر.html"
+    },
+    {
+      "name": "پودر سوخاری پولکی (پانکو طلایی) 200 گرمی تردک",
+      "oldPrice": 161950,
+      "newPrice": 143326,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53913-پودر-سوخاری-پولکی-(پانکو-طلایی)-200-گرمی-تردک.html"
     }
   ],
   "stores": {
@@ -10239,7 +10359,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 122,
+      "pages": 123,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -15176,15 +15296,135 @@
           "discount": 13,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/قند-و-شکر/شکر/177608-شیرین-کننده-کم-کالری-حاوی-استویا-90-گرمی-بیلو.html"
+        },
+        {
+          "name": "نان نیمه آماده یوفکا مخصوص سمبوسه 300 گرمی فرنان",
+          "oldPrice": 66000,
+          "newPrice": 59400,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/173710-نان-نیمه-آماده-یوفکا-مخصوص-سمبوسه-300-گرمی-فرنان.html"
+        },
+        {
+          "name": "آرد نشاسته 80 گرمی گلها",
+          "oldPrice": 71600,
+          "newPrice": 64440,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/33332-آرد-نشاسته-80-گرمی-گلها.html"
+        },
+        {
+          "name": "خمیر مایه 70 گرمی دزمایه طلایی",
+          "oldPrice": 79500,
+          "newPrice": 67575,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/179586-خمیر-مایه-70-گرمی-دزمایه-طلایی.html"
+        },
+        {
+          "name": "گندم پرک 450 گرمی برکت",
+          "oldPrice": 119900,
+          "newPrice": 107910,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/168387-گندم-پرک-450-گرمی-برکت.html"
+        },
+        {
+          "name": "نشاسته 75 گرمی برتر",
+          "oldPrice": 123200,
+          "newPrice": 107800,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/1063-نشاسته-75-گرمی-برتر.html"
+        },
+        {
+          "name": "پودر سوخاری 75 گرمی الیت",
+          "oldPrice": 132000,
+          "newPrice": 116820,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/64430-پودر-سوخاری-75-گرمی-الیت.html"
+        },
+        {
+          "name": "پودر سوخاری پفکی (تمپورا) 200 گرمی تردک",
+          "oldPrice": 141950,
+          "newPrice": 125626,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53912-پودر-سوخاری-پفکی-(تمپورا)-200-گرمی-تردک.html"
+        },
+        {
+          "name": "پودر میگو پفکی 200 گرمی تردک",
+          "oldPrice": 144950,
+          "newPrice": 128281,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53238-پودر-میگو-پفکی-200-گرمی-تردک.html"
+        },
+        {
+          "name": "جو پرک 450 گرمی سبزدانه",
+          "oldPrice": 149900,
+          "newPrice": 119920,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53225-جو-پرک-450-گرمی-سبزدانه.html"
+        },
+        {
+          "name": "پودر سوخاری 200 گرمی پانکو",
+          "oldPrice": 149900,
+          "newPrice": 125916,
+          "discount": 16,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/170495-پودر-سوخاری-200-گرمی-پانکو.html"
+        },
+        {
+          "name": "پودر سوخاری پولکی (پانکو سفید) 200 گرمی تردک",
+          "oldPrice": 151950,
+          "newPrice": 134476,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53911-پودر-سوخاری-پولکی-(پانکو-سفید)-200-گرمی-تردک.html"
+        },
+        {
+          "name": "آرد سفید گندم ۵۰۰ گرمی گلها",
+          "oldPrice": 155350,
+          "newPrice": 139815,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/1128-آرد-سفید-گندم-۵۰۰-گرمی-گلها.html"
+        },
+        {
+          "name": "پودر سوخاری با پودر پاپریکا 200 گرمی پانکو",
+          "oldPrice": 157700,
+          "newPrice": 132468,
+          "discount": 16,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/169931-پودر-سوخاری-با-پودر-پاپریکا-200-گرمی-پانکو.html"
+        },
+        {
+          "name": "آرد گندم 300 گرمی برتر",
+          "oldPrice": 159750,
+          "newPrice": 142178,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/1044-آرد-گندم-300-گرمی-برتر.html"
+        },
+        {
+          "name": "پودر سوخاری پولکی (پانکو طلایی) 200 گرمی تردک",
+          "oldPrice": 161950,
+          "newPrice": 143326,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53913-پودر-سوخاری-پولکی-(پانکو-طلایی)-200-گرمی-تردک.html"
         }
       ],
-      "count": 617,
+      "count": 632,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:33.146653+00:00",
+      "updatedAt": "2026-12-05T22:21:37.058256+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -15200,9 +15440,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 617,
-      "pages": 122,
-      "updatedAt": "2026-12-05T22:21:33.146653+00:00",
+      "count": 632,
+      "pages": 123,
+      "updatedAt": "2026-12-05T22:21:37.058256+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
