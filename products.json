@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:16:45.161059+00:00",
+  "updatedAt": "2026-12-05T22:16:48.734466+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4609,6 +4609,94 @@
       "discount": 10,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173458-لامپ-مهتابی-18-وات-سیدکو.html"
+    },
+    {
+      "name": "چسب زه ماشین 30 گرمی غفاری",
+      "oldPrice": 338173,
+      "newPrice": 304356,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/ملزومات-جانبی-خودرو/167524-چسب-زه-ماشین-30-گرمی-غفاری.html"
+    },
+    {
+      "name": "مایع شیشه شوی خودرو 2 لیتری پی اند سی",
+      "oldPrice": 349000,
+      "newPrice": 279200,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/175493-مایع-شیشه-شوی-خودرو-2-لیتری-پی-اند-سی.html"
+    },
+    {
+      "name": "اسپری کارواش بدون آب 500 میلی لیتری پی اند سی",
+      "oldPrice": 590000,
+      "newPrice": 531000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/62561-اسپری-کارواش-بدون-آب-500-میلی-لیتری-پی-اند-سی.html"
+    },
+    {
+      "name": "اسفنج پولیش 3 کاره پی اند سی",
+      "oldPrice": 608000,
+      "newPrice": 547200,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/177476-اسفنج-پولیش-3-کاره-پی-اند-سی.html"
+    },
+    {
+      "name": "اسپری تمیز کننده و سیاه کننده لاستیک 500 میلی لیتری پی اند سی",
+      "oldPrice": 632000,
+      "newPrice": 568800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/174508-اسپری-تمیز-کننده-و-سیاه-کننده-لاستیک-500-میلی-لیتری-پی-اند-سی.html"
+    },
+    {
+      "name": "اسفنج میکرو فیبر پی اند سی",
+      "oldPrice": 648000,
+      "newPrice": 583200,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/175535-اسفنج-میکرو-فیبر-پی-اند-سی.html"
+    },
+    {
+      "name": "دستکش تمیز کننده میکروفایبر 4 کاره پی‌اند‌سی",
+      "oldPrice": 668000,
+      "newPrice": 601200,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/32618-دستکش-تمیز-کننده-میکروفایبر-4-کاره-پی‌اند‌سی.html"
+    },
+    {
+      "name": "اسپری پاک کننده و جلا دهنده سطوح چرم 500 میلی لیتری پی اند سی",
+      "oldPrice": 673000,
+      "newPrice": 605700,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/62560-اسپری-پاک-کننده-و-جلا-دهنده-سطوح-چرم-500-میلی-لیتری-پی-اند-سی.html"
+    },
+    {
+      "name": "اسپری پاک کننده و جلا دهنده داشبورد 500 میلی لیتری پی اند سی",
+      "oldPrice": 705000,
+      "newPrice": 634500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/62559-اسپری-پاک-کننده-و-جلا-دهنده-داشبورد-500-میلی-لیتری-پی-اند-سی.html"
+    },
+    {
+      "name": "ضد یخ آماده مصرف 2 کیلویی کاسپین",
+      "oldPrice": 852200,
+      "newPrice": 809590,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/مصرفی-خودرو/ضد-یخ-و-آب-رادیاتور/168622-ضد-یخ-آماده-مصرف-2-کیلویی-کاسپین.html"
+    },
+    {
+      "name": "اسپری لاستیک شوی اس تی پی",
+      "oldPrice": 926000,
+      "newPrice": 833400,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/11166-اسپری-لاستیک-شوی-اس-تی-پی.html"
     }
   ],
   "stores": {
@@ -7271,7 +7359,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 56,
+      "pages": 57,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -9240,14 +9328,102 @@
           "discount": 10,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173458-لامپ-مهتابی-18-وات-سیدکو.html"
+        },
+        {
+          "name": "چسب زه ماشین 30 گرمی غفاری",
+          "oldPrice": 338173,
+          "newPrice": 304356,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/ملزومات-جانبی-خودرو/167524-چسب-زه-ماشین-30-گرمی-غفاری.html"
+        },
+        {
+          "name": "مایع شیشه شوی خودرو 2 لیتری پی اند سی",
+          "oldPrice": 349000,
+          "newPrice": 279200,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/175493-مایع-شیشه-شوی-خودرو-2-لیتری-پی-اند-سی.html"
+        },
+        {
+          "name": "اسپری کارواش بدون آب 500 میلی لیتری پی اند سی",
+          "oldPrice": 590000,
+          "newPrice": 531000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/62561-اسپری-کارواش-بدون-آب-500-میلی-لیتری-پی-اند-سی.html"
+        },
+        {
+          "name": "اسفنج پولیش 3 کاره پی اند سی",
+          "oldPrice": 608000,
+          "newPrice": 547200,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/177476-اسفنج-پولیش-3-کاره-پی-اند-سی.html"
+        },
+        {
+          "name": "اسپری تمیز کننده و سیاه کننده لاستیک 500 میلی لیتری پی اند سی",
+          "oldPrice": 632000,
+          "newPrice": 568800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/174508-اسپری-تمیز-کننده-و-سیاه-کننده-لاستیک-500-میلی-لیتری-پی-اند-سی.html"
+        },
+        {
+          "name": "اسفنج میکرو فیبر پی اند سی",
+          "oldPrice": 648000,
+          "newPrice": 583200,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/175535-اسفنج-میکرو-فیبر-پی-اند-سی.html"
+        },
+        {
+          "name": "دستکش تمیز کننده میکروفایبر 4 کاره پی‌اند‌سی",
+          "oldPrice": 668000,
+          "newPrice": 601200,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/32618-دستکش-تمیز-کننده-میکروفایبر-4-کاره-پی‌اند‌سی.html"
+        },
+        {
+          "name": "اسپری پاک کننده و جلا دهنده سطوح چرم 500 میلی لیتری پی اند سی",
+          "oldPrice": 673000,
+          "newPrice": 605700,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/62560-اسپری-پاک-کننده-و-جلا-دهنده-سطوح-چرم-500-میلی-لیتری-پی-اند-سی.html"
+        },
+        {
+          "name": "اسپری پاک کننده و جلا دهنده داشبورد 500 میلی لیتری پی اند سی",
+          "oldPrice": 705000,
+          "newPrice": 634500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/62559-اسپری-پاک-کننده-و-جلا-دهنده-داشبورد-500-میلی-لیتری-پی-اند-سی.html"
+        },
+        {
+          "name": "ضد یخ آماده مصرف 2 کیلویی کاسپین",
+          "oldPrice": 852200,
+          "newPrice": 809590,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/مصرفی-خودرو/ضد-یخ-و-آب-رادیاتور/168622-ضد-یخ-آماده-مصرف-2-کیلویی-کاسپین.html"
+        },
+        {
+          "name": "اسپری لاستیک شوی اس تی پی",
+          "oldPrice": 926000,
+          "newPrice": 833400,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/11166-اسپری-لاستیک-شوی-اس-تی-پی.html"
         }
       ],
-      "count": 246,
+      "count": 257,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:16:45.160997+00:00",
+      "updatedAt": "2026-12-05T22:16:48.734381+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -9263,9 +9439,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 246,
-      "pages": 56,
-      "updatedAt": "2026-12-05T22:16:45.160997+00:00",
+      "count": 257,
+      "pages": 57,
+      "updatedAt": "2026-12-05T22:16:48.734381+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
