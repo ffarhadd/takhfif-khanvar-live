@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:17:40.606238+00:00",
+  "updatedAt": "2026-12-05T22:17:44.624328+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -5265,6 +5265,70 @@
       "discount": 30,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/167183-سفره-یکبار-مصرف-50-متری-پرمیس.html"
+    },
+    {
+      "name": "قرص حشره کش 30 عددی تارومار",
+      "oldPrice": 275000,
+      "newPrice": 247500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174619-قرص-حشره-کش-30-عددی-تارومار.html"
+    },
+    {
+      "name": "طعمه سوسک 12 عددی تارومار",
+      "oldPrice": 285000,
+      "newPrice": 256500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174621-طعمه-سوسک-12-عددی-تارومار.html"
+    },
+    {
+      "name": "اسپری بدن دور کننده حشرات 100 میلی لیتری الفرار",
+      "oldPrice": 300000,
+      "newPrice": 270000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/178368-اسپری-بدن-دور-کننده-حشرات--100-میلی-لیتری--الفرار.html"
+    },
+    {
+      "name": "مایع سوسک کش قوی و موثر 1000 میلی لیتری اتک",
+      "oldPrice": 320000,
+      "newPrice": 281600,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174700-مایع-سوسک-کش-قوی-و-موثر-1000-میلی-لیتری-اتک.html"
+    },
+    {
+      "name": "سوسک کش 400 میلی لیتری تارومار",
+      "oldPrice": 350000,
+      "newPrice": 315000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174613-سوسک-کش-400-میلی-لیتری-تارومار.html"
+    },
+    {
+      "name": "سوسک کش بی بو 400 میلی لیتری تارومار",
+      "oldPrice": 350000,
+      "newPrice": 315000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174614-سوسک-کش-بی-بو-400-میلی-لیتری-تارومار.html"
+    },
+    {
+      "name": "حشره کش 400 میلی لیتری تارومار",
+      "oldPrice": 350000,
+      "newPrice": 315000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174615-حشره-کش-400-میلی-لیتری-تارومار.html"
+    },
+    {
+      "name": "اسپری بیدکش 300 میلی لیتری تارومار",
+      "oldPrice": 350000,
+      "newPrice": 315000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/177288-اسپری-بیدکش-300-میلی-لیتری-تارومار.html"
     }
   ],
   "stores": {
@@ -7927,7 +7991,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 68,
+      "pages": 69,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -10552,14 +10616,78 @@
           "discount": 30,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/167183-سفره-یکبار-مصرف-50-متری-پرمیس.html"
+        },
+        {
+          "name": "قرص حشره کش 30 عددی تارومار",
+          "oldPrice": 275000,
+          "newPrice": 247500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174619-قرص-حشره-کش-30-عددی-تارومار.html"
+        },
+        {
+          "name": "طعمه سوسک 12 عددی تارومار",
+          "oldPrice": 285000,
+          "newPrice": 256500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174621-طعمه-سوسک-12-عددی-تارومار.html"
+        },
+        {
+          "name": "اسپری بدن دور کننده حشرات 100 میلی لیتری الفرار",
+          "oldPrice": 300000,
+          "newPrice": 270000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/178368-اسپری-بدن-دور-کننده-حشرات--100-میلی-لیتری--الفرار.html"
+        },
+        {
+          "name": "مایع سوسک کش قوی و موثر 1000 میلی لیتری اتک",
+          "oldPrice": 320000,
+          "newPrice": 281600,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174700-مایع-سوسک-کش-قوی-و-موثر-1000-میلی-لیتری-اتک.html"
+        },
+        {
+          "name": "سوسک کش 400 میلی لیتری تارومار",
+          "oldPrice": 350000,
+          "newPrice": 315000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174613-سوسک-کش-400-میلی-لیتری-تارومار.html"
+        },
+        {
+          "name": "سوسک کش بی بو 400 میلی لیتری تارومار",
+          "oldPrice": 350000,
+          "newPrice": 315000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174614-سوسک-کش-بی-بو-400-میلی-لیتری-تارومار.html"
+        },
+        {
+          "name": "حشره کش 400 میلی لیتری تارومار",
+          "oldPrice": 350000,
+          "newPrice": 315000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/174615-حشره-کش-400-میلی-لیتری-تارومار.html"
+        },
+        {
+          "name": "اسپری بیدکش 300 میلی لیتری تارومار",
+          "oldPrice": 350000,
+          "newPrice": 315000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/حشره-کش/177288-اسپری-بیدکش-300-میلی-لیتری-تارومار.html"
         }
       ],
-      "count": 328,
+      "count": 336,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:17:40.606169+00:00",
+      "updatedAt": "2026-12-05T22:17:44.624254+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -10575,9 +10703,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 328,
-      "pages": 68,
-      "updatedAt": "2026-12-05T22:17:40.606169+00:00",
+      "count": 336,
+      "pages": 69,
+      "updatedAt": "2026-12-05T22:17:44.624254+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
