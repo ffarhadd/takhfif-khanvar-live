@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:12:18.596812+00:00",
+  "updatedAt": "2026-12-05T22:12:22.529950+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2545,6 +2545,22 @@
       "discount": 18,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D9%86%D8%A7%DB%8C%D9%84%D9%88%D9%86%DB%8C-800-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%AF%D8%A7%D9%87"
+    },
+    {
+      "name": "شامپو بدن کرمی هلو و بادام 400 گرمی اکتیو",
+      "oldPrice": 300896,
+      "newPrice": 246735,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%A8%D8%AF%D9%86-%DA%A9%D8%B1%D9%85%DB%8C-%D9%87%D9%84%D9%88-%D9%88-%D8%A8%D8%A7%D8%AF%D8%A7%D9%85-400-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+    },
+    {
+      "name": "مایع دستشویی رویای ابریشمی بنفش 2500 گرمی اکتیو",
+      "oldPrice": 632169,
+      "newPrice": 518378,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B1%D9%88%DB%8C%D8%A7%DB%8C-%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85%DB%8C-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
     }
   ],
   "stores": {
@@ -2553,7 +2569,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 33,
+      "pages": 34,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -5098,12 +5114,28 @@
           "discount": 18,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D9%86%D8%A7%DB%8C%D9%84%D9%88%D9%86%DB%8C-800-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%AF%D8%A7%D9%87"
+        },
+        {
+          "name": "شامپو بدن کرمی هلو و بادام 400 گرمی اکتیو",
+          "oldPrice": 300896,
+          "newPrice": 246735,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%A8%D8%AF%D9%86-%DA%A9%D8%B1%D9%85%DB%8C-%D9%87%D9%84%D9%88-%D9%88-%D8%A8%D8%A7%D8%AF%D8%A7%D9%85-400-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+        },
+        {
+          "name": "مایع دستشویی رویای ابریشمی بنفش 2500 گرمی اکتیو",
+          "oldPrice": 632169,
+          "newPrice": 518378,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B1%D9%88%DB%8C%D8%A7%DB%8C-%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85%DB%8C-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
         }
       ],
-      "count": 318,
+      "count": 320,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:12:18.596761+00:00",
+      "updatedAt": "2026-12-05T22:12:22.529902+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -5111,9 +5143,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 318,
-      "pages": 33,
-      "updatedAt": "2026-12-05T22:12:18.596761+00:00",
+      "count": 320,
+      "pages": 34,
+      "updatedAt": "2026-12-05T22:12:22.529902+00:00",
       "error": ""
     },
     "shahrvand": {
