@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:27:14.054245+00:00",
+  "updatedAt": "2026-12-05T22:27:17.973820+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7921,7 +7921,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 15,
+      "pages": 16,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -10309,10 +10309,10 @@
         }
       ],
       "count": 298,
-      "refreshCount": 175,
+      "refreshCount": 184,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:27:14.054206+00:00",
+      "updatedAt": "2026-12-05T22:27:17.973782+00:00",
       "startedAt": "2026-12-05T22:26:19.631435+00:00"
     },
     "shahrvand": {
@@ -15866,8 +15866,8 @@
       "ok": false,
       "partial": true,
       "count": 298,
-      "pages": 15,
-      "updatedAt": "2026-12-05T22:27:14.054206+00:00",
+      "pages": 16,
+      "updatedAt": "2026-12-05T22:27:17.973782+00:00",
       "error": ""
     },
     "shahrvand": {
