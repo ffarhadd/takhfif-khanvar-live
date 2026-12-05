@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:23:19.237451+00:00",
+  "updatedAt": "2026-12-05T22:23:23.448365+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -865,6 +865,102 @@
       "discount": 15,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
+      "name": "نوشابه 1.5 لیتری کوکاکولا",
+      "oldPrice": 140400,
+      "newPrice": 119340,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
+      "name": "نوشابه خانواده 2250 سی سی کوکاکولا",
+      "oldPrice": 189800,
+      "newPrice": 161330,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-2250-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
+    },
+    {
+      "name": "نوشابه کولا 300 سی سی پت کوکاکولا",
+      "oldPrice": 63250,
+      "newPrice": 53763,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-300-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%AA-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
+    },
+    {
+      "name": "نوشابه کولا 330 سی سی قوطی کوکا کولا",
+      "oldPrice": 107000,
+      "newPrice": 90950,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-330-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%82%D9%88%D8%B7%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7-%DA%A9%D9%88%D9%84%D8%A7"
+    },
+    {
+      "name": "نوشابه کوکا زیرو پت 300 سی سی کوکا کولا",
+      "oldPrice": 63250,
+      "newPrice": 53763,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88-300-%D9%BE%D8%AA-%DA%A9%D9%88%DA%A9%D8%A7-%DA%A9%D9%88%D9%84%D8%A7"
+    },
+    {
+      "name": "نوشابه 1.5 لیتری کوکاکولا زیرو",
+      "oldPrice": 140400,
+      "newPrice": 119340,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88"
+    },
+    {
+      "name": "نوشابه 330 سی سی قوطی کوکاکولا زیرو",
+      "oldPrice": 107000,
+      "newPrice": 90950,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88-330-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%82%D9%88%D8%B7%DB%8C"
+    },
+    {
+      "name": "نوشابه 250 سی سی شیشه کوکاکولا",
+      "oldPrice": 88700,
+      "newPrice": 75395,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
+    },
+    {
+      "name": "شربت پرتقال 1800گرمی موریس سان استار",
+      "oldPrice": 820000,
+      "newPrice": 697000,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%841800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "شربت شیشه آلبالو 780 گرمی موریس سان استار",
+      "oldPrice": 420000,
+      "newPrice": 357000,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-780-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "شربت شیشه پرتقال 780 گرمی موریس سان استار",
+      "oldPrice": 420000,
+      "newPrice": 357000,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%B4%DB%8C%D8%B4%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-780-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "ماءالشعیر کلاسیک 1 لیتری دلستر",
+      "oldPrice": 145000,
+      "newPrice": 128688,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
     },
     {
       "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -6401,7 +6497,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 9,
+      "pages": 10,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7266,12 +7362,108 @@
           "discount": 15,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
+          "name": "نوشابه 1.5 لیتری کوکاکولا",
+          "oldPrice": 140400,
+          "newPrice": 119340,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
+          "name": "نوشابه خانواده 2250 سی سی کوکاکولا",
+          "oldPrice": 189800,
+          "newPrice": 161330,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-2250-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
+        },
+        {
+          "name": "نوشابه کولا 300 سی سی پت کوکاکولا",
+          "oldPrice": 63250,
+          "newPrice": 53763,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-300-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D8%AA-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
+        },
+        {
+          "name": "نوشابه کولا 330 سی سی قوطی کوکا کولا",
+          "oldPrice": 107000,
+          "newPrice": 90950,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-330-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%82%D9%88%D8%B7%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7-%DA%A9%D9%88%D9%84%D8%A7"
+        },
+        {
+          "name": "نوشابه کوکا زیرو پت 300 سی سی کوکا کولا",
+          "oldPrice": 63250,
+          "newPrice": 53763,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88-300-%D9%BE%D8%AA-%DA%A9%D9%88%DA%A9%D8%A7-%DA%A9%D9%88%D9%84%D8%A7"
+        },
+        {
+          "name": "نوشابه 1.5 لیتری کوکاکولا زیرو",
+          "oldPrice": 140400,
+          "newPrice": 119340,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88"
+        },
+        {
+          "name": "نوشابه 330 سی سی قوطی کوکاکولا زیرو",
+          "oldPrice": 107000,
+          "newPrice": 90950,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88-330-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%82%D9%88%D8%B7%DB%8C"
+        },
+        {
+          "name": "نوشابه 250 سی سی شیشه کوکاکولا",
+          "oldPrice": 88700,
+          "newPrice": 75395,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
+        },
+        {
+          "name": "شربت پرتقال 1800گرمی موریس سان استار",
+          "oldPrice": 820000,
+          "newPrice": 697000,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%841800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "شربت شیشه آلبالو 780 گرمی موریس سان استار",
+          "oldPrice": 420000,
+          "newPrice": 357000,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-780-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "شربت شیشه پرتقال 780 گرمی موریس سان استار",
+          "oldPrice": 420000,
+          "newPrice": 357000,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%B4%DB%8C%D8%B4%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-780-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "ماءالشعیر کلاسیک 1 لیتری دلستر",
+          "oldPrice": 145000,
+          "newPrice": 128688,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
         }
       ],
-      "count": 108,
+      "count": 120,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:23:19.237414+00:00",
+      "updatedAt": "2026-12-05T22:23:23.448326+00:00",
       "startedAt": "2026-12-05T22:22:47.210772+00:00"
     },
     "shahrvand": {
@@ -12824,9 +13016,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 108,
-      "pages": 9,
-      "updatedAt": "2026-12-05T22:23:19.237414+00:00",
+      "count": 120,
+      "pages": 10,
+      "updatedAt": "2026-12-05T22:23:23.448326+00:00",
       "error": ""
     },
     "shahrvand": {
