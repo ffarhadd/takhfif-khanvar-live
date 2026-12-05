@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:00.700596+00:00",
+  "updatedAt": "2026-12-05T22:21:06.040805+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7233,6 +7233,70 @@
       "discount": 10,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/گروه-دانه‌های-روغنی/کنجد/176659-کنجد-عسلی-320-گرمی-حلوای-عقاب.html"
+    },
+    {
+      "name": "روغن سرخ کردنی کم جذب 810 گرمی غنچه",
+      "oldPrice": 328834,
+      "newPrice": 312392,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/170289-روغن-سرخ-کردنی-کم-جذب-810-گرمی-غنچه.html"
+    },
+    {
+      "name": "روغن آفتابگردان پالایش شده 810 گرمی غنچه پلاس",
+      "oldPrice": 334986,
+      "newPrice": 318237,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/176432-روغن-آفتابگردان-پالایش-شده-810-گرمی-غنچه-پلاس.html"
+    },
+    {
+      "name": "روغن آفتابگردان پالایش شده پخت و پز و سالاد 900 میلی لیتری لادن",
+      "oldPrice": 334986,
+      "newPrice": 314887,
+      "discount": 6,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/177311-روغن-آفتابگردان-پالایش-شده-پخت-و-پز-و-سالاد--900-میلی-لیتری-لادن.html"
+    },
+    {
+      "name": "روغن مایع سرخ کردنی بدون پالم 810 گرمی بهار الماس",
+      "oldPrice": 361273,
+      "newPrice": 339597,
+      "discount": 6,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/170191-روغن-مایع-سرخ-کردنی-بدون-پالم-810-گرمی-بهار-الماس.html"
+    },
+    {
+      "name": "روغن سرخ کردنی بدون پالم 810 گرمی غنچه",
+      "oldPrice": 361273,
+      "newPrice": 343209,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/170288-روغن-سرخ-کردنی-بدون-پالم-810-گرمی-غنچه.html"
+    },
+    {
+      "name": "روغن کانولا حاوی امگا سه و شش مخصوص پخت و پز و سالاد 900 میلی لیتری لادن",
+      "oldPrice": 392000,
+      "newPrice": 313600,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/168809-روغن-کانولا-حاوی-امگا-سه-و-شش-مخصوص-پخت-و-پز-و-سالاد-900-میلی-لیتری-لادن.html"
+    },
+    {
+      "name": "روغن آفتابگردان حاوی توکوفرول پالایش شده 1350 میلی لیتری غنچه",
+      "oldPrice": 543089,
+      "newPrice": 515935,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/176130-روغن-آفتابگردان-حاوی-توکوفرول-پالایش-شده-1350-میلی-لیتری-غنچه.html"
+    },
+    {
+      "name": "روغن آفتابگردان پالایش شده پخت و پز و سالاد 1500 میلی لیتری لادن",
+      "oldPrice": 543089,
+      "newPrice": 510504,
+      "discount": 6,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/177309-روغن-آفتابگردان-پالایش-شده-پخت-و-پز-و-سالاد-1500-میلی-لیتری-لادن.html"
     }
   ],
   "stores": {
@@ -9895,7 +9959,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 114,
+      "pages": 115,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -14488,15 +14552,79 @@
           "discount": 10,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خشکبار/گروه-دانه‌های-روغنی/کنجد/176659-کنجد-عسلی-320-گرمی-حلوای-عقاب.html"
+        },
+        {
+          "name": "روغن سرخ کردنی کم جذب 810 گرمی غنچه",
+          "oldPrice": 328834,
+          "newPrice": 312392,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/170289-روغن-سرخ-کردنی-کم-جذب-810-گرمی-غنچه.html"
+        },
+        {
+          "name": "روغن آفتابگردان پالایش شده 810 گرمی غنچه پلاس",
+          "oldPrice": 334986,
+          "newPrice": 318237,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/176432-روغن-آفتابگردان-پالایش-شده-810-گرمی-غنچه-پلاس.html"
+        },
+        {
+          "name": "روغن آفتابگردان پالایش شده پخت و پز و سالاد 900 میلی لیتری لادن",
+          "oldPrice": 334986,
+          "newPrice": 314887,
+          "discount": 6,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/177311-روغن-آفتابگردان-پالایش-شده-پخت-و-پز-و-سالاد--900-میلی-لیتری-لادن.html"
+        },
+        {
+          "name": "روغن مایع سرخ کردنی بدون پالم 810 گرمی بهار الماس",
+          "oldPrice": 361273,
+          "newPrice": 339597,
+          "discount": 6,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/170191-روغن-مایع-سرخ-کردنی-بدون-پالم-810-گرمی-بهار-الماس.html"
+        },
+        {
+          "name": "روغن سرخ کردنی بدون پالم 810 گرمی غنچه",
+          "oldPrice": 361273,
+          "newPrice": 343209,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/170288-روغن-سرخ-کردنی-بدون-پالم-810-گرمی-غنچه.html"
+        },
+        {
+          "name": "روغن کانولا حاوی امگا سه و شش مخصوص پخت و پز و سالاد 900 میلی لیتری لادن",
+          "oldPrice": 392000,
+          "newPrice": 313600,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/168809-روغن-کانولا-حاوی-امگا-سه-و-شش-مخصوص-پخت-و-پز-و-سالاد-900-میلی-لیتری-لادن.html"
+        },
+        {
+          "name": "روغن آفتابگردان حاوی توکوفرول پالایش شده 1350 میلی لیتری غنچه",
+          "oldPrice": 543089,
+          "newPrice": 515935,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/176130-روغن-آفتابگردان-حاوی-توکوفرول-پالایش-شده-1350-میلی-لیتری-غنچه.html"
+        },
+        {
+          "name": "روغن آفتابگردان پالایش شده پخت و پز و سالاد 1500 میلی لیتری لادن",
+          "oldPrice": 543089,
+          "newPrice": 510504,
+          "discount": 6,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-مایع/177309-روغن-آفتابگردان-پالایش-شده-پخت-و-پز-و-سالاد-1500-میلی-لیتری-لادن.html"
         }
       ],
-      "count": 574,
+      "count": 582,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:00.700507+00:00",
+      "updatedAt": "2026-12-05T22:21:06.040717+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -14512,9 +14640,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 574,
-      "pages": 114,
-      "updatedAt": "2026-12-05T22:21:00.700507+00:00",
+      "count": 582,
+      "pages": 115,
+      "updatedAt": "2026-12-05T22:21:06.040717+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
