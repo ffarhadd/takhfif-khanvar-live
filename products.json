@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:13.889037+00:00",
+  "updatedAt": "2026-12-05T22:21:17.952435+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7457,6 +7457,54 @@
       "discount": 15,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/177048-روغن-زیتون-برای-انواع-سالاد،-پخت-و-پزو-سرخ-کردن--500-میلی-لیتری-میلانو.html"
+    },
+    {
+      "name": "روغن کره 450 گرمی شکلی",
+      "oldPrice": 840000,
+      "newPrice": 743400,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/622-روغن-کره-450-گرمی-شکلی.html"
+    },
+    {
+      "name": "روغن حیوانی کرمانشاهی نوع اطمینان 450 گرمی نیک منش",
+      "oldPrice": 1070000,
+      "newPrice": 952300,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64895-روغن-حیوانی-کرمانشاهی-نوع-اطمینان-450-گرمی-نیک-منش.html"
+    },
+    {
+      "name": "روغن حیوانی کرمانشاهی نوع ممتاز 450 گرمی نیک منش",
+      "oldPrice": 1300000,
+      "newPrice": 1157000,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64893-روغن-حیوانی-کرمانشاهی-نوع-ممتاز-450-گرمی-نیک-منش.html"
+    },
+    {
+      "name": "روغن حیوانی کرمانشاهی (گاو) 900 گرمی نیک منش",
+      "oldPrice": 1980000,
+      "newPrice": 1762200,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64896-روغن-حیوانی-کرمانشاهی-(گاو)-900-گرمی-نیک-منش.html"
+    },
+    {
+      "name": "روغن حیوانی کرمانشاهی نوع ممتاز 900 گرمی نیک منش",
+      "oldPrice": 2440000,
+      "newPrice": 2171600,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64894-روغن-حیوانی-کرمانشاهی-نوع-ممتاز-900-گرمی-نیک-منش.html"
+    },
+    {
+      "name": "روغن حیوانی کرمانشاهی (گوسفند) 900 گرمی نیک منش",
+      "oldPrice": 2740000,
+      "newPrice": 2438600,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64898-روغن-حیوانی-کرمانشاهی-(گوسفند)-900-گرمی-نیک-منش.html"
     }
   ],
   "stores": {
@@ -10119,7 +10167,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 117,
+      "pages": 118,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -14936,15 +14984,63 @@
           "discount": 15,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-زیتون/177048-روغن-زیتون-برای-انواع-سالاد،-پخت-و-پزو-سرخ-کردن--500-میلی-لیتری-میلانو.html"
+        },
+        {
+          "name": "روغن کره 450 گرمی شکلی",
+          "oldPrice": 840000,
+          "newPrice": 743400,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/622-روغن-کره-450-گرمی-شکلی.html"
+        },
+        {
+          "name": "روغن حیوانی کرمانشاهی نوع اطمینان 450 گرمی نیک منش",
+          "oldPrice": 1070000,
+          "newPrice": 952300,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64895-روغن-حیوانی-کرمانشاهی-نوع-اطمینان-450-گرمی-نیک-منش.html"
+        },
+        {
+          "name": "روغن حیوانی کرمانشاهی نوع ممتاز 450 گرمی نیک منش",
+          "oldPrice": 1300000,
+          "newPrice": 1157000,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64893-روغن-حیوانی-کرمانشاهی-نوع-ممتاز-450-گرمی-نیک-منش.html"
+        },
+        {
+          "name": "روغن حیوانی کرمانشاهی (گاو) 900 گرمی نیک منش",
+          "oldPrice": 1980000,
+          "newPrice": 1762200,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64896-روغن-حیوانی-کرمانشاهی-(گاو)-900-گرمی-نیک-منش.html"
+        },
+        {
+          "name": "روغن حیوانی کرمانشاهی نوع ممتاز 900 گرمی نیک منش",
+          "oldPrice": 2440000,
+          "newPrice": 2171600,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64894-روغن-حیوانی-کرمانشاهی-نوع-ممتاز-900-گرمی-نیک-منش.html"
+        },
+        {
+          "name": "روغن حیوانی کرمانشاهی (گوسفند) 900 گرمی نیک منش",
+          "oldPrice": 2740000,
+          "newPrice": 2438600,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/روغن/روغن-حیوانی/64898-روغن-حیوانی-کرمانشاهی-(گوسفند)-900-گرمی-نیک-منش.html"
         }
       ],
-      "count": 602,
+      "count": 608,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:13.888955+00:00",
+      "updatedAt": "2026-12-05T22:21:17.952344+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -14960,9 +15056,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 602,
-      "pages": 117,
-      "updatedAt": "2026-12-05T22:21:13.888955+00:00",
+      "count": 608,
+      "pages": 118,
+      "updatedAt": "2026-12-05T22:21:17.952344+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
