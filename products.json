@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:15:40.669808+00:00",
+  "updatedAt": "2026-12-05T22:15:44.380043+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4353,6 +4353,54 @@
       "discount": 15,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/کاور-توالت-فرنگی/39965-روکش-یکبار-مصرف-توالت-فرنگی-40-عددی-پرسان.html"
+    },
+    {
+      "name": "کاندوم پلاتینیوم تنگ کننده تاخیری خاردار 12 عددی شادو",
+      "oldPrice": 170500,
+      "newPrice": 155155,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179244-کاندوم-پلاتینیوم-تنگ-کننده-تاخیری-خاردار-12-عددی-شادو.html"
+    },
+    {
+      "name": "کاندوم نقره ای نازکترین و تاخیری 12 عددی شادو",
+      "oldPrice": 170500,
+      "newPrice": 155155,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179251-کاندوم-نقره-ای-نازکترین-و-تاخیری-12-عددی-شادو.html"
+    },
+    {
+      "name": "ژل لوبریکانت مدل تنگ کننده 100میلی لیتری بادیگارد",
+      "oldPrice": 275000,
+      "newPrice": 239250,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179210-ژل-لوبریکانت-مدل-تنگ-کننده-100میلی-لیتری-بادیگارد.html"
+    },
+    {
+      "name": "ژل لوبریکانت ارگاسم وگرم کننده بادیگارد",
+      "oldPrice": 275000,
+      "newPrice": 239250,
+      "discount": 13,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179212-ژل-لوبریکانت-ارگاسم-وگرم-کننده-بادیگارد.html"
+    },
+    {
+      "name": "کاندوم مستر ساده سه در یک 12 عددی کدکس",
+      "oldPrice": 484000,
+      "newPrice": 411400,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179206-کاندوم-مستر-ساده-سه-در-یک-12-عددی-کدکس.html"
+    },
+    {
+      "name": "کاندوم 5 کاره گرم ساده 12 عددی کدکس",
+      "oldPrice": 484000,
+      "newPrice": 411400,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179208-کاندوم-5-کاره-گرم-ساده-12-عددی-کدکس.html"
     }
   ],
   "stores": {
@@ -7015,7 +7063,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 40,
+      "pages": 41,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -8728,14 +8776,62 @@
           "discount": 15,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/کاور-توالت-فرنگی/39965-روکش-یکبار-مصرف-توالت-فرنگی-40-عددی-پرسان.html"
+        },
+        {
+          "name": "کاندوم پلاتینیوم تنگ کننده تاخیری خاردار 12 عددی شادو",
+          "oldPrice": 170500,
+          "newPrice": 155155,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179244-کاندوم-پلاتینیوم-تنگ-کننده-تاخیری-خاردار-12-عددی-شادو.html"
+        },
+        {
+          "name": "کاندوم نقره ای نازکترین و تاخیری 12 عددی شادو",
+          "oldPrice": 170500,
+          "newPrice": 155155,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179251-کاندوم-نقره-ای-نازکترین-و-تاخیری-12-عددی-شادو.html"
+        },
+        {
+          "name": "ژل لوبریکانت مدل تنگ کننده 100میلی لیتری بادیگارد",
+          "oldPrice": 275000,
+          "newPrice": 239250,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179210-ژل-لوبریکانت-مدل-تنگ-کننده-100میلی-لیتری-بادیگارد.html"
+        },
+        {
+          "name": "ژل لوبریکانت ارگاسم وگرم کننده بادیگارد",
+          "oldPrice": 275000,
+          "newPrice": 239250,
+          "discount": 13,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179212-ژل-لوبریکانت-ارگاسم-وگرم-کننده-بادیگارد.html"
+        },
+        {
+          "name": "کاندوم مستر ساده سه در یک 12 عددی کدکس",
+          "oldPrice": 484000,
+          "newPrice": 411400,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179206-کاندوم-مستر-ساده-سه-در-یک-12-عددی-کدکس.html"
+        },
+        {
+          "name": "کاندوم 5 کاره گرم ساده 12 عددی کدکس",
+          "oldPrice": 484000,
+          "newPrice": 411400,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/محصولات-جنسی/179208-کاندوم-5-کاره-گرم-ساده-12-عددی-کدکس.html"
         }
       ],
-      "count": 214,
+      "count": 220,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:15:40.669747+00:00",
+      "updatedAt": "2026-12-05T22:15:44.379985+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -8751,9 +8847,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 214,
-      "pages": 40,
-      "updatedAt": "2026-12-05T22:15:40.669747+00:00",
+      "count": 220,
+      "pages": 41,
+      "updatedAt": "2026-12-05T22:15:44.379985+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
