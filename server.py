@@ -106,24 +106,223 @@ def collect_shahrvand(progress=None):
 
 
 def collect_okala(progress=None):
-    products, seen, pages, errors = [], set(), 0, []
-    store_id=53494
-    for page in range(1, 31):
-        try:
-            data=get("https://apigateway.okala.com/api/carousel/v4/offers/highest-discount",
-                     {"storeId":store_id,"take":100,"page":page}).json()
-            rows=data.get("entities") or []; pages+=1
-            for x in rows:
-                old=round(float(x.get("price") or 0)/10); new=round(float(x.get("okPrice") or 0)/10)
-                p=normalize(x.get("name"),old,new,"اکالا",f"https://www.okala.com/product/{x.get('productId') or x.get('id')}?storeId={store_id}")
-                if p and p['name'] not in seen: seen.add(p['name']); products.append(p)
-            if progress: progress(products, pages, errors)
-            if not rows or page >= int(data.get("totalPages") or 1): break
-            time.sleep(.12)
-        except Exception as e:
-            errors.append(str(e)); break
-    return products, pages, errors
+    """برداشت اکالا مطابق مسیرها و ساختار پاسخ نسخه اندرویدی."""
+    import uuid
+    from urllib.parse import quote
 
+    api = "https://apigateway.okala.com/api"
+    site = "https://www.okala.com/"
+    area = os.environ.get("OKALA_AREA", "مرکز تهران").strip() or "مرکز تهران"
+    headers = {
+        **HEADERS,
+        "Accept": "application/json",
+        "Accept-Language": "fa-IR,fa;q=0.9,en;q=0.8",
+        "Origin": "https://www.okala.com",
+        "Referer": site,
+        "source": "okala",
+        "ui-version": "2.0",
+        "x-user-unique-id": str(uuid.uuid4()),
+    }
+
+    def api_get(path, params=None):
+        response = requests.get(
+            api + path, params=params, headers=headers, timeout=25
+        )
+        response.raise_for_status()
+        body = response.json()
+        if body.get("success") is False or body.get("isSuccess") is False:
+            raise ValueError(
+                str(body.get("errorMessage") or body.get("message") or "پاسخ ناموفق از اکالا")
+            )
+        return body
+
+    def product_name(item):
+        preferred = (
+            "productname", "product_name", "producttitle", "product_title",
+            "maintitle", "main_title", "title", "name", "displayname",
+            "display_name", "persianname", "persian_name", "faname",
+            "fa_name", "label", "seotitle", "seo_title", "caption",
+        )
+        nested = {
+            "product", "productinfo", "product_info", "productdetail",
+            "product_detail", "detail", "details", "data", "item",
+            "attributes", "specifications",
+        }
+        candidates = []
+
+        def visit(obj, depth=0):
+            if depth > 5 or not isinstance(obj, dict):
+                return
+            keys = list(obj.keys())
+            for wanted in preferred:
+                key = next((k for k in keys if str(k).lower() == wanted), None)
+                if key is not None and isinstance(obj.get(key), str):
+                    candidates.append(obj[key])
+            for key, value in obj.items():
+                if str(key).lower() not in nested or depth >= 5:
+                    continue
+                if isinstance(value, dict):
+                    visit(value, depth + 1)
+                elif isinstance(value, list) and depth < 4:
+                    for child in value:
+                        if isinstance(child, dict):
+                            visit(child, depth + 1)
+
+        visit(item)
+        invalid = {
+            "ناموجود", "موجود نیست", "موجودی ندارد", "نامشخص",
+            "بدون نام", "نام کالا", "کالا", "محصول", "محصول ناموجود",
+            "unavailable", "not available", "out of stock", "null",
+            "undefined", "n/a",
+        }
+        for candidate in candidates:
+            name = re.sub(r"\\s+", " ", str(candidate or "")).strip()
+            lowered = name.lower()
+            if (
+                2 <= len(name) <= 220
+                and lowered not in invalid
+                and "ناموجود" not in name
+                and "موجود نیست" not in name
+                and "not available" not in lowered
+                and "out of stock" not in lowered
+                and not all(ch.isdigit() or ch.isspace() or ch in ",٬.-٪%" for ch in name)
+            ):
+                return name
+        return ""
+
+    def product_url(row, product_id):
+        for key in ("productUrl", "url", "link", "webUrl", "slug"):
+            value = str(row.get(key) or "").strip()
+            if not value or value == "null":
+                continue
+            if value.startswith(("https://", "http://")):
+                return value
+            if value.startswith("/"):
+                return site.rstrip("/") + value
+        return f"{site}product/{product_id}" if product_id else site
+
+    products, seen, pages, errors = [], set(), 0, []
+    try:
+        if progress:
+            progress(products, pages, errors)
+
+        # تعیین شهر تهران و تبدیل نام محدوده به مختصات، همانند برنامه اندروید
+        cities_body = api_get("/voyager/C/Location/GetCitiesForReact")
+        cities = cities_body.get("data") or []
+        tehran = next(
+            (
+                city for city in cities
+                if isinstance(city, dict)
+                and str(city.get("name") or "").replace("ي", "ی").replace("ك", "ک").strip() == "تهران"
+            ),
+            None,
+        )
+        if not tehran:
+            raise ValueError("شهر تهران در فهرست مکان‌یابی اکالا پیدا نشد.")
+
+        location = api_get(
+            "/parsimap/forward",
+            {
+                "searchText": area,
+                "district": tehran.get("name", "تهران"),
+                "onlyInDistrict": "false",
+            },
+        )
+        candidates = location.get("results") or []
+        if location.get("status") != "OK" or not candidates:
+            raise ValueError(f"محدوده «{area}» در اکالا پیدا نشد.")
+        center = ((candidates[0].get("geo_location") or {}).get("center") or {})
+        lat, lon = center.get("lat"), center.get("lng")
+        if lat is None or lon is None:
+            raise ValueError("مختصات محدوده از اکالا دریافت نشد.")
+
+        if progress:
+            progress(products, pages, errors)
+        nearby = api_get(
+            "/opex/v4/stores/nearby",
+            {"latitude": str(lat), "longitude": str(lon)},
+        )
+        store_rows = ((nearby.get("data") or {}).get("stores") or [])
+        selected_store = None
+        for store in store_rows:
+            if not isinstance(store, dict):
+                continue
+            closed = ((store.get("earliestSlot") or {}).get("isClosed", False))
+            if not closed:
+                candidate_id = store.get("storeId")
+                if candidate_id:
+                    selected_store = candidate_id
+                    break
+        if not selected_store:
+            raise ValueError(f"فروشگاه فعال اکالا برای محدوده «{area}» پیدا نشد.")
+
+        category_body = api_get(
+            "/unicorn/v3/categories/nearby",
+            {"sId": str(selected_store), "ch": "false"},
+        )
+        category_rows = ((category_body.get("data") or {}).get("categories") or [])
+        eligible = [
+            category for category in category_rows
+            if isinstance(category, dict)
+            and str(category.get("latinName") or "").strip()
+            and str(category.get("latinName") or "").lower() != "tobacco"
+        ]
+        if not eligible:
+            raise ValueError("فهرست دسته‌بندی‌های اکالا خالی است.")
+
+        total_categories = len(eligible)
+        for category in eligible:
+            slug = str(category.get("latinName") or "").strip()
+            title = str(category.get("name") or slug)
+            body = api_get(
+                f"/unicorn/v2/products/store/{quote(str(selected_store), safe='')}",
+                {"slug": slug, "Sort": "2"},
+            )
+            rows = body.get("data") or []
+            if not isinstance(rows, list):
+                raise ValueError(f"ساختار کالاهای دسته «{title}» معتبر نیست.")
+            pages += 1
+            for row in rows:
+                if not isinstance(row, dict):
+                    continue
+                name = product_name(row)
+                product_id = row.get("id") or row.get("productId")
+                try:
+                    old_rial = float(row.get("price") or 0)
+                    new_rial = float(row.get("okPrice") or 0)
+                except (TypeError, ValueError):
+                    continue
+                old_toman, new_toman = int(old_rial / 10), int(new_rial / 10)
+                discount_reported = digits(row.get("discountPercent"))
+                has_quantity = row.get("hasQuantity")
+                if has_quantity is None:
+                    has_quantity = digits(row.get("quantity")) > 0
+                if (
+                    not name or not product_id or old_toman <= new_toman or new_toman <= 0
+                    or not has_quantity or row.get("supplyStatus") == 2
+                ):
+                    continue
+                product = normalize(
+                    name, old_toman, new_toman, "اکالا",
+                    product_url(row, product_id),
+                )
+                if not product:
+                    continue
+                if 1 <= discount_reported <= 99 and abs(discount_reported - product["discount"]) <= 2:
+                    product["discount"] = discount_reported
+                key = str(product_id)
+                if key not in seen:
+                    seen.add(key)
+                    products.append(product)
+            if progress:
+                progress(products, pages, errors)
+            time.sleep(.08)
+
+        if not products:
+            raise ValueError("در دسته‌های بررسی‌شده کالای تخفیف‌دارِ موجود پیدا نشد.")
+    except Exception as exc:
+        errors.append(str(exc))
+    return products, pages, errors
 
 def collect_etka(progress=None):
     """برداشت اتکا مطابق ساختار صفحه‌بندی و داده‌های نسخه اندرویدی."""
