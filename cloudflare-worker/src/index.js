@@ -30,21 +30,29 @@ export default {
     if (!headers["Access-Control-Allow-Origin"]) return json({ ok: false, error: "origin_not_allowed" }, 403);
     if (new URL(request.url).pathname !== "/run") return json({ ok: false, error: "not_found" }, 404, headers);
     if (request.method !== "POST") return json({ ok: false, error: "method_not_allowed" }, 405, headers);
-    if (!env.GITHUB_TOKEN || !env.WORKER_SECRET) {
+    if (!env.GITHUB_TOKEN || !env.TURNSTILE_SECRET) {
       return json({ ok: false, error: "worker_not_configured" }, 503, headers);
     }
 
-    const auth = request.headers.get("Authorization") || "";
-    if (auth !== "Bearer " + env.WORKER_SECRET) {
-      return json({ ok: false, error: "unauthorized" }, 401, headers);
-    }
-
-    let body;
+        let body;
     try { body = await request.json(); } catch (_) {
       return json({ ok: false, error: "invalid_json" }, 400, headers);
     }
-    if (!body || body.action !== "run") {
-      return json({ ok: false, error: "invalid_action" }, 400, headers);
+    if (!body || body.action !== "run" || !body.turnstileToken) {
+      return json({ ok: false, error: "captcha_required" }, 400, headers);
+    }
+
+    const verifyForm = new URLSearchParams();
+    verifyForm.set("secret", env.TURNSTILE_SECRET);
+    verifyForm.set("response", body.turnstileToken);
+    const verifyResponse = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: verifyForm
+    });
+    const verification = await verifyResponse.json();
+    if (!verification.success || (verification.hostname && verification.hostname !== "ffarhadd.github.io")) {
+      return json({ ok: false, error: "captcha_failed" }, 403, headers);
     }
 
     const response = await fetch(
