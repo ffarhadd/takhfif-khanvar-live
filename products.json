@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:16:48.734466+00:00",
+  "updatedAt": "2026-12-05T22:16:52.535126+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4697,6 +4697,110 @@
       "discount": 10,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/11166-اسپری-لاستیک-شوی-اس-تی-پی.html"
+    },
+    {
+      "name": "زغال باربیکیو 1 کیلویی زغال قالب",
+      "oldPrice": 250000,
+      "newPrice": 212500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177360-زغال-باربیکیو-1-کیلویی-زغال-قالب.html"
+    },
+    {
+      "name": "زغال 900 گرمی زغال قالب",
+      "oldPrice": 350000,
+      "newPrice": 297500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177359-زغال--900-گرمی-زغال-قالب.html"
+    },
+    {
+      "name": "توری کباب ماهی دسته استیل قفل دار 56 سانتی متری بارک",
+      "oldPrice": 521600,
+      "newPrice": 417280,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177358-توری-کباب-ماهی-دسته-استیل-قفل-دار-56-سانتی-متری-بارک.html"
+    },
+    {
+      "name": "سيخ جگر استیل 6 عددی امیر",
+      "oldPrice": 540350,
+      "newPrice": 453894,
+      "discount": 16,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177363-سيخ-جگر-استیل-6-عددی-امیر.html"
+    },
+    {
+      "name": "سيخ جوجه استیل 6 عددی امیر",
+      "oldPrice": 770758,
+      "newPrice": 647437,
+      "discount": 16,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177364-سيخ-جوجه-استیل-6-عددی-امیر.html"
+    },
+    {
+      "name": "قوری آلومینیوم رنگی سایز 22 یک لیتری بارک",
+      "oldPrice": 945000,
+      "newPrice": 756000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177315-قوری-آلومینیوم-رنگی-سایز-22--یک-لیتری-بارک.html"
+    },
+    {
+      "name": "قوری آلومینیوم سفید سایز 26 یک و نیم لیتری بارک",
+      "oldPrice": 988000,
+      "newPrice": 790400,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177318-قوری-آلومینیوم-سفید-سایز-26--یک-و-نیم-لیتری-بارک.html"
+    },
+    {
+      "name": "توری کباب جوجه فلزی بارک",
+      "oldPrice": 1464000,
+      "newPrice": 1171200,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177361-توری-کباب-جوجه-فلزی-بارک.html"
+    },
+    {
+      "name": "کتری آلومینیوم سفید سایز 33 چهار لیتری بارک",
+      "oldPrice": 1770000,
+      "newPrice": 1504500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177316-کتری-آلومینیوم-سفید-سایز-33-چهار-لیتری-بارک.html"
+    },
+    {
+      "name": "کتری آلومینیوم رنگی سایز 33 چهار لیتری بارک",
+      "oldPrice": 2086190,
+      "newPrice": 1668952,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177317-کتری-آلومینیوم-رنگی-سایز-33-چهار-لیتری-بارک.html"
+    },
+    {
+      "name": "توری کباب فلزی بارک",
+      "oldPrice": 2170000,
+      "newPrice": 1736000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177362-توری-کباب-فلزی-بارک.html"
+    },
+    {
+      "name": "سرویس چای خوری مسافرتی 6 نفره لیمون",
+      "oldPrice": 3388000,
+      "newPrice": 3049200,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/ظروف/172839-سرویس-چای-خوری-مسافرتی-6-نفره-لیمون.html"
+    },
+    {
+      "name": "سرویس مسافرتی 60 پارچه 4 قفل 6 نفره لیمون",
+      "oldPrice": 5477000,
+      "newPrice": 4929300,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/ظروف/172840-سرویس-مسافرتی-60-پارچه-4-قفل-6-نفره-لیمون.html"
     }
   ],
   "stores": {
@@ -7359,7 +7463,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 57,
+      "pages": 58,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -9416,14 +9520,118 @@
           "discount": 10,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/خودرو/نظافت-خودرو/11166-اسپری-لاستیک-شوی-اس-تی-پی.html"
+        },
+        {
+          "name": "زغال باربیکیو 1 کیلویی زغال قالب",
+          "oldPrice": 250000,
+          "newPrice": 212500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177360-زغال-باربیکیو-1-کیلویی-زغال-قالب.html"
+        },
+        {
+          "name": "زغال 900 گرمی زغال قالب",
+          "oldPrice": 350000,
+          "newPrice": 297500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177359-زغال--900-گرمی-زغال-قالب.html"
+        },
+        {
+          "name": "توری کباب ماهی دسته استیل قفل دار 56 سانتی متری بارک",
+          "oldPrice": 521600,
+          "newPrice": 417280,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177358-توری-کباب-ماهی-دسته-استیل-قفل-دار-56-سانتی-متری-بارک.html"
+        },
+        {
+          "name": "سيخ جگر استیل 6 عددی امیر",
+          "oldPrice": 540350,
+          "newPrice": 453894,
+          "discount": 16,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177363-سيخ-جگر-استیل-6-عددی-امیر.html"
+        },
+        {
+          "name": "سيخ جوجه استیل 6 عددی امیر",
+          "oldPrice": 770758,
+          "newPrice": 647437,
+          "discount": 16,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177364-سيخ-جوجه-استیل-6-عددی-امیر.html"
+        },
+        {
+          "name": "قوری آلومینیوم رنگی سایز 22 یک لیتری بارک",
+          "oldPrice": 945000,
+          "newPrice": 756000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177315-قوری-آلومینیوم-رنگی-سایز-22--یک-لیتری-بارک.html"
+        },
+        {
+          "name": "قوری آلومینیوم سفید سایز 26 یک و نیم لیتری بارک",
+          "oldPrice": 988000,
+          "newPrice": 790400,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177318-قوری-آلومینیوم-سفید-سایز-26--یک-و-نیم-لیتری-بارک.html"
+        },
+        {
+          "name": "توری کباب جوجه فلزی بارک",
+          "oldPrice": 1464000,
+          "newPrice": 1171200,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177361-توری-کباب-جوجه-فلزی-بارک.html"
+        },
+        {
+          "name": "کتری آلومینیوم سفید سایز 33 چهار لیتری بارک",
+          "oldPrice": 1770000,
+          "newPrice": 1504500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177316-کتری-آلومینیوم-سفید-سایز-33-چهار-لیتری-بارک.html"
+        },
+        {
+          "name": "کتری آلومینیوم رنگی سایز 33 چهار لیتری بارک",
+          "oldPrice": 2086190,
+          "newPrice": 1668952,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-خانگی/ظروف-آشپزی-و-سرو/کتری-و-قوری/177317-کتری-آلومینیوم-رنگی-سایز-33-چهار-لیتری-بارک.html"
+        },
+        {
+          "name": "توری کباب فلزی بارک",
+          "oldPrice": 2170000,
+          "newPrice": 1736000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/تجهیزات-جانبی-سفر/177362-توری-کباب-فلزی-بارک.html"
+        },
+        {
+          "name": "سرویس چای خوری مسافرتی 6 نفره لیمون",
+          "oldPrice": 3388000,
+          "newPrice": 3049200,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/ظروف/172839-سرویس-چای-خوری-مسافرتی-6-نفره-لیمون.html"
+        },
+        {
+          "name": "سرویس مسافرتی 60 پارچه 4 قفل 6 نفره لیمون",
+          "oldPrice": 5477000,
+          "newPrice": 4929300,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/لوازم-سفر-و-کمپینگ/ظروف/172840-سرویس-مسافرتی-60-پارچه-4-قفل-6-نفره-لیمون.html"
         }
       ],
-      "count": 257,
+      "count": 270,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:16:48.734381+00:00",
+      "updatedAt": "2026-12-05T22:16:52.535060+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -9439,9 +9647,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 257,
-      "pages": 57,
-      "updatedAt": "2026-12-05T22:16:48.734381+00:00",
+      "count": 270,
+      "pages": 58,
+      "updatedAt": "2026-12-05T22:16:52.535060+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
