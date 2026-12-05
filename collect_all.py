@@ -74,14 +74,30 @@ def main():
         print(f"[{index}/{len(ORDER)}] Starting {collector.LABELS[key]}", flush=True)
         started = now()
         def checkpoint(products, pages, errors):
+            # Keep the last complete snapshot visible while this refresh is incomplete.
+            old = stores.get(key) or {}
+            visible = []
+            seen = set()
+            for item in (old.get("products", []) + products):
+                item_key = (item.get("source", ""), item.get("name", ""))
+                if item_key in seen:
+                    # Prefer the newest page's values (prices may have changed).
+                    for pos in range(len(visible) - 1, -1, -1):
+                        if (visible[pos].get("source", ""), visible[pos].get("name", "")) == item_key:
+                            visible[pos] = item
+                            break
+                else:
+                    seen.add(item_key)
+                    visible.append(item)
             stores[key] = {
                 "ok": False,
                 "partial": True,
                 "store": key,
                 "storeName": collector.LABELS[key],
                 "pages": int(pages),
-                "products": products,
-                "count": len(products),
+                "products": visible,
+                "count": len(visible),
+                "refreshCount": len(products),
                 "errors": errors[:12],
                 "error": "؛ ".join(errors[:2]) if errors else "",
                 "updatedAt": now(),
