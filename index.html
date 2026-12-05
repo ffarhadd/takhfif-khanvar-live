@@ -292,6 +292,7 @@ input[type=checkbox] {
 /* نسخه ۵ */
 .empty-state{text-align:center;padding:42px 16px;color:#7d8583;font-size:15px;line-height:1.9;}
 </style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <header class="app-header">
   <h1>تخفیف‌خانوار</h1>
@@ -349,6 +350,7 @@ input[type=checkbox] {
         </g>
       </svg>
     </div>
+    <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired"></div>
     <button class="btn-fetch" id="fetchBtn">
       <span class="fetch-label" id="fetchLabel">بررسی و دریافت اطلاعات</span>
       <span class="magnifier">
@@ -958,6 +960,11 @@ function updateProgress(){
   el("pageCount").textContent = "تعداد صفحات بررسی‌شده: " + fa(state.pagesChecked);
   el("productCount").textContent = "تعداد کالاهای نمایش‌داده‌شده: " + fa(total);
 }
+var COLLECTION_WORKER_URL = "YOUR_CLOUDFLARE_WORKER_URL/run";
+var turnstileToken = "";
+window.onTurnstileSuccess = function(token){ turnstileToken = token || ""; };
+window.onTurnstileExpired = function(){ turnstileToken = ""; };
+
 function startFetch(){
   if(anyStoreRunning()) return;
   var chosen = ["ofogh","okala","shahrvand","etka"].filter(function(k){
@@ -967,7 +974,34 @@ function startFetch(){
     el("status").textContent = "ابتدا حداقل یک فروشگاه را انتخاب کنید.";
     return;
   }
-  loadSelectedStores(true);
+  if(COLLECTION_WORKER_URL.indexOf("YOUR_CLOUDFLARE_WORKER_URL") !== -1){
+    el("status").textContent = "نشانی سرویس واسط هنوز در کد سایت تنظیم نشده است.";
+    return;
+  }
+  if(!turnstileToken){
+    el("status").textContent = "ابتدا تأیید امنیتی را انجام دهید.";
+    return;
+  }
+  el("fetchBtn").disabled = true;
+  el("status").textContent = "در حال ارسال درخواست جمع‌آوری تازه به سرویس واسط…";
+  fetch(COLLECTION_WORKER_URL, {
+    method: "POST",
+    headers: {"Content-Type":"application/json"},
+    body: JSON.stringify({action:"run", turnstileToken:turnstileToken})
+  }).then(function(response){
+    return response.json().then(function(data){
+      if(!response.ok || !data.ok) throw new Error(data.error || "ارسال درخواست ناموفق بود");
+      el("status").textContent = "درخواست جمع‌آوری ثبت شد. پس از پایان اجرای گیت‌هاب، اطلاعات تازه در سایت منتشر می‌شود.";
+      turnstileToken = "";
+      if(window.turnstile) window.turnstile.reset();
+    });
+  }).catch(function(err){
+    el("status").textContent = "ارسال درخواست ممکن نشد: " + (err && err.message ? err.message : "خطای ارتباط");
+    turnstileToken = "";
+    if(window.turnstile) window.turnstile.reset();
+  }).finally(function(){
+    el("fetchBtn").disabled = false;
+  });
 }
 
 /* ---------- فیلتر زنده، مرتب‌سازی، صفحه‌بندی ۵۰تایی ---------- */
