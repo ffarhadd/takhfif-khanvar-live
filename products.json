@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:15:22.030428+00:00",
+  "updatedAt": "2026-12-05T22:15:25.916261+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4145,6 +4145,94 @@
       "discount": 11,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-رولی/169388-دستمال-حوله-کاغذی-4-لایه-4-رول-پاپیا.html"
+    },
+    {
+      "name": "پد بی اختیاری بانوان 5 عددی تافته",
+      "oldPrice": 155000,
+      "newPrice": 131750,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179214-پد-بی-اختیاری-بانوان-5-عددی-تافته.html"
+    },
+    {
+      "name": "پد بی اختیاری ادرار آقایان 5 عددی تافته",
+      "oldPrice": 155000,
+      "newPrice": 131750,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179215-پد-بی-اختیاری-ادرار-آقایان-5-عددی-تافته.html"
+    },
+    {
+      "name": "زیرانداز بهداشتی تعویض پوشک (سایز 40*60) 10 عددی مای‌بیبی",
+      "oldPrice": 360000,
+      "newPrice": 324000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179750-زیرانداز-بهداشتی-تعویض-پوشک-(سایز-40*60)-10-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "پوشک چسبی سایز 4 نرمال 12 عددی مای‌بیبی",
+      "oldPrice": 368000,
+      "newPrice": 334880,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179743-پوشک-چسبی-سایز-4-نرمال-12-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "پوشک چسبی سایز 6 نرمال 10 عددی مای‌بیبی",
+      "oldPrice": 368000,
+      "newPrice": 334880,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179747-پوشک-چسبی-سایز-6-نرمال-10-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "پوشک چسبی سایز 5 نرمال 10 عددی مای‌بیبی",
+      "oldPrice": 368000,
+      "newPrice": 334880,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179745-پوشک-چسبی-سایز-5-نرمال-10-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "پوشک چسبی سایز 3 نرمال 14 عددی مای‌بیبی",
+      "oldPrice": 368000,
+      "newPrice": 334880,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179742-پوشک-چسبی-سایز-3-نرمال-14-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "پوشک چسبی سایز 2 نرمال 16 عددی مای‌بیبی",
+      "oldPrice": 368000,
+      "newPrice": 334880,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179740-پوشک-چسبی-سایز-2-نرمال-16-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "پوشک چسبی سایز یک نرمال 22 عددی مای‌بیبی",
+      "oldPrice": 368000,
+      "newPrice": 334880,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179738-پوشک-چسبی-سایز-یک-نرمال-22-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "پوشک چسبی سایز صفر نرمال 22 عددی مای‌بیبی",
+      "oldPrice": 368000,
+      "newPrice": 334880,
+      "discount": 9,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179737-پوشک-چسبی-سایز-صفر-نرمال-22-عددی-مای‌بیبی.html"
+    },
+    {
+      "name": "زیرانداز بهداشتی تعویض پوشک (سایز 40*60) 12 عددی تافته",
+      "oldPrice": 374000,
+      "newPrice": 332860,
+      "discount": 11,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/34661-زیرانداز-بهداشتی-تعویض-پوشک-(سایز-40*60)-12-عددی-تافته.html"
     }
   ],
   "stores": {
@@ -6807,7 +6895,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 35,
+      "pages": 36,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -8312,14 +8400,102 @@
           "discount": 11,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/دستمال-رولی/169388-دستمال-حوله-کاغذی-4-لایه-4-رول-پاپیا.html"
+        },
+        {
+          "name": "پد بی اختیاری بانوان 5 عددی تافته",
+          "oldPrice": 155000,
+          "newPrice": 131750,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179214-پد-بی-اختیاری-بانوان-5-عددی-تافته.html"
+        },
+        {
+          "name": "پد بی اختیاری ادرار آقایان 5 عددی تافته",
+          "oldPrice": 155000,
+          "newPrice": 131750,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179215-پد-بی-اختیاری-ادرار-آقایان-5-عددی-تافته.html"
+        },
+        {
+          "name": "زیرانداز بهداشتی تعویض پوشک (سایز 40*60) 10 عددی مای‌بیبی",
+          "oldPrice": 360000,
+          "newPrice": 324000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179750-زیرانداز-بهداشتی-تعویض-پوشک-(سایز-40*60)-10-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "پوشک چسبی سایز 4 نرمال 12 عددی مای‌بیبی",
+          "oldPrice": 368000,
+          "newPrice": 334880,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179743-پوشک-چسبی-سایز-4-نرمال-12-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "پوشک چسبی سایز 6 نرمال 10 عددی مای‌بیبی",
+          "oldPrice": 368000,
+          "newPrice": 334880,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179747-پوشک-چسبی-سایز-6-نرمال-10-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "پوشک چسبی سایز 5 نرمال 10 عددی مای‌بیبی",
+          "oldPrice": 368000,
+          "newPrice": 334880,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179745-پوشک-چسبی-سایز-5-نرمال-10-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "پوشک چسبی سایز 3 نرمال 14 عددی مای‌بیبی",
+          "oldPrice": 368000,
+          "newPrice": 334880,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179742-پوشک-چسبی-سایز-3-نرمال-14-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "پوشک چسبی سایز 2 نرمال 16 عددی مای‌بیبی",
+          "oldPrice": 368000,
+          "newPrice": 334880,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179740-پوشک-چسبی-سایز-2-نرمال-16-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "پوشک چسبی سایز یک نرمال 22 عددی مای‌بیبی",
+          "oldPrice": 368000,
+          "newPrice": 334880,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179738-پوشک-چسبی-سایز-یک-نرمال-22-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "پوشک چسبی سایز صفر نرمال 22 عددی مای‌بیبی",
+          "oldPrice": 368000,
+          "newPrice": 334880,
+          "discount": 9,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/179737-پوشک-چسبی-سایز-صفر-نرمال-22-عددی-مای‌بیبی.html"
+        },
+        {
+          "name": "زیرانداز بهداشتی تعویض پوشک (سایز 40*60) 12 عددی تافته",
+          "oldPrice": 374000,
+          "newPrice": 332860,
+          "discount": 11,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/دستمال-کاغذی-و-لوازم-بهداشتی/پوشک/34661-زیرانداز-بهداشتی-تعویض-پوشک-(سایز-40*60)-12-عددی-تافته.html"
         }
       ],
-      "count": 188,
+      "count": 199,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:15:22.030361+00:00",
+      "updatedAt": "2026-12-05T22:15:25.916178+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -8335,9 +8511,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 188,
-      "pages": 35,
-      "updatedAt": "2026-12-05T22:15:22.030361+00:00",
+      "count": 199,
+      "pages": 36,
+      "updatedAt": "2026-12-05T22:15:25.916178+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
