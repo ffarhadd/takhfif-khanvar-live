@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:12:22.529950+00:00",
+  "updatedAt": "2026-12-05T22:12:26.657106+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2561,6 +2561,46 @@
       "discount": 18,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B1%D9%88%DB%8C%D8%A7%DB%8C-%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85%DB%8C-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+    },
+    {
+      "name": "مایع دستشویی صدفی سفید عصاره آلوئه ورا 3750 گرمی اوه",
+      "oldPrice": 856740,
+      "newPrice": 728229,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D8%AF%D9%81%DB%8C-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%A2%D9%84%D9%88%D8%A6%D9%87-%D9%88%D8%B1%D8%A7-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%D9%87"
+    },
+    {
+      "name": "پنیر خامه ای بیضی 350 گرمی ویلی کاله",
+      "oldPrice": 265000,
+      "newPrice": 225250,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D8%AE%D8%A7%D9%85%D9%87-%D8%A7%DB%8C-%D9%88%DB%8C%D9%84%DB%8C-350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%DB%8C%D8%B6%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "شامپو سیر 450 گرمی پرژک",
+      "oldPrice": 235340,
+      "newPrice": 200039,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B3%DB%8C%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
+    },
+    {
+      "name": "پنیر لبنه 350 گرمی کاله",
+      "oldPrice": 246000,
+      "newPrice": 211816,
+      "discount": 14,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%84%D8%A8%D9%86%D9%87-350-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "پوشک بچه سایز 3 متوسط 38 عددی مای بی بی",
+      "oldPrice": 950000,
+      "newPrice": 836000,
+      "discount": 12,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B23-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-38%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
     }
   ],
   "stores": {
@@ -2569,7 +2609,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 34,
+      "pages": 35,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -5130,12 +5170,52 @@
           "discount": 18,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B1%D9%88%DB%8C%D8%A7%DB%8C-%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85%DB%8C-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+        },
+        {
+          "name": "مایع دستشویی صدفی سفید عصاره آلوئه ورا 3750 گرمی اوه",
+          "oldPrice": 856740,
+          "newPrice": 728229,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D8%AF%D9%81%DB%8C-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%A2%D9%84%D9%88%D8%A6%D9%87-%D9%88%D8%B1%D8%A7-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%D9%87"
+        },
+        {
+          "name": "پنیر خامه ای بیضی 350 گرمی ویلی کاله",
+          "oldPrice": 265000,
+          "newPrice": 225250,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D8%AE%D8%A7%D9%85%D9%87-%D8%A7%DB%8C-%D9%88%DB%8C%D9%84%DB%8C-350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%DB%8C%D8%B6%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "شامپو سیر 450 گرمی پرژک",
+          "oldPrice": 235340,
+          "newPrice": 200039,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B3%DB%8C%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
+        },
+        {
+          "name": "پنیر لبنه 350 گرمی کاله",
+          "oldPrice": 246000,
+          "newPrice": 211816,
+          "discount": 14,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%84%D8%A8%D9%86%D9%87-350-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "پوشک بچه سایز 3 متوسط 38 عددی مای بی بی",
+          "oldPrice": 950000,
+          "newPrice": 836000,
+          "discount": 12,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B23-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-38%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
         }
       ],
-      "count": 320,
+      "count": 325,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:12:22.529902+00:00",
+      "updatedAt": "2026-12-05T22:12:26.657057+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -5143,9 +5223,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 320,
-      "pages": 34,
-      "updatedAt": "2026-12-05T22:12:22.529902+00:00",
+      "count": 325,
+      "pages": 35,
+      "updatedAt": "2026-12-05T22:12:26.657057+00:00",
       "error": ""
     },
     "shahrvand": {
