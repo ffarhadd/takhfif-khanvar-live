@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:17:14.629151+00:00",
+  "updatedAt": "2026-12-05T22:17:22.352590+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4929,6 +4929,22 @@
       "discount": 13,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/خوشبو-کننده-هوا/172419-اسپری-خوشبوکننده-هوا-LONDON-با-حجم-250-میلی-لیتری-لاتراس.html"
+    },
+    {
+      "name": "پاکت جاروبرقی سامسونگ و صنام توتک",
+      "oldPrice": 620000,
+      "newPrice": 558000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/کیسه-جارو-برقی/176810-پاکت-جاروبرقی-سامسونگ-و-صنام-توتک.html"
+    },
+    {
+      "name": "پاکت جاروبرقی فیلیپس AEG P3P5 توتک",
+      "oldPrice": 620000,
+      "newPrice": 558000,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/کیسه-جارو-برقی/176811-پاکت-جاروبرقی-فیلیپس-AEG-P3P5-توتک.html"
     }
   ],
   "stores": {
@@ -7591,7 +7607,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 64,
+      "pages": 65,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -9880,14 +9896,30 @@
           "discount": 13,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/خوشبو-کننده-هوا/172419-اسپری-خوشبوکننده-هوا-LONDON-با-حجم-250-میلی-لیتری-لاتراس.html"
+        },
+        {
+          "name": "پاکت جاروبرقی سامسونگ و صنام توتک",
+          "oldPrice": 620000,
+          "newPrice": 558000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/کیسه-جارو-برقی/176810-پاکت-جاروبرقی-سامسونگ-و-صنام-توتک.html"
+        },
+        {
+          "name": "پاکت جاروبرقی فیلیپس AEG P3P5 توتک",
+          "oldPrice": 620000,
+          "newPrice": 558000,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/کیسه-جارو-برقی/176811-پاکت-جاروبرقی-فیلیپس-AEG-P3P5-توتک.html"
         }
       ],
-      "count": 286,
+      "count": 288,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:17:14.629087+00:00",
+      "updatedAt": "2026-12-05T22:17:22.352520+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -9903,9 +9935,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 286,
-      "pages": 64,
-      "updatedAt": "2026-12-05T22:17:14.629087+00:00",
+      "count": 288,
+      "pages": 65,
+      "updatedAt": "2026-12-05T22:17:22.352520+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
