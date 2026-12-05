@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:12:26.657106+00:00",
+  "updatedAt": "2026-12-05T22:12:30.919022+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2601,6 +2601,46 @@
       "discount": 12,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B23-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-38%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
+    },
+    {
+      "name": "بیسکویت جو طرح خوشه 200 گرمی جمانه",
+      "oldPrice": 125000,
+      "newPrice": 110938,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D8%AC%D9%88-%D8%AE%D9%88%D8%B4%D9%87-200-%DA%AF%D8%B1%D9%85-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+    },
+    {
+      "name": "بیسکویت جو نارگیلی حاوی دانه چیا 165 گرمی جمانه",
+      "oldPrice": 117000,
+      "newPrice": 103838,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%D8%A6%DB%8C%D8%AA-%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%DB%8C-%D8%AD%D8%A7%D9%88%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%86%DB%8C%D8%A7-165-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+    },
+    {
+      "name": "دستمال توالت 2 رول 4 لایه فول تایم",
+      "oldPrice": 136700,
+      "newPrice": 123030,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%81%D9%88%D9%84-%D8%AA%D8%A7%DB%8C%D9%85"
+    },
+    {
+      "name": "شیر بطری کم چرب 1000گرمی کاله",
+      "oldPrice": 179900,
+      "newPrice": 169547,
+      "discount": 6,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "شیر بطری پرچرب 1000گرمی کاله",
+      "oldPrice": 179900,
+      "newPrice": 178101,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
     }
   ],
   "stores": {
@@ -2609,7 +2649,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 35,
+      "pages": 36,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -5210,12 +5250,52 @@
           "discount": 12,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B23-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-38%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
+        },
+        {
+          "name": "بیسکویت جو طرح خوشه 200 گرمی جمانه",
+          "oldPrice": 125000,
+          "newPrice": 110938,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D8%AC%D9%88-%D8%AE%D9%88%D8%B4%D9%87-200-%DA%AF%D8%B1%D9%85-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+        },
+        {
+          "name": "بیسکویت جو نارگیلی حاوی دانه چیا 165 گرمی جمانه",
+          "oldPrice": 117000,
+          "newPrice": 103838,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%D8%A6%DB%8C%D8%AA-%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%DB%8C-%D8%AD%D8%A7%D9%88%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%86%DB%8C%D8%A7-165-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+        },
+        {
+          "name": "دستمال توالت 2 رول 4 لایه فول تایم",
+          "oldPrice": 136700,
+          "newPrice": 123030,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%81%D9%88%D9%84-%D8%AA%D8%A7%DB%8C%D9%85"
+        },
+        {
+          "name": "شیر بطری کم چرب 1000گرمی کاله",
+          "oldPrice": 179900,
+          "newPrice": 169547,
+          "discount": 6,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "شیر بطری پرچرب 1000گرمی کاله",
+          "oldPrice": 179900,
+          "newPrice": 178101,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
         }
       ],
-      "count": 325,
+      "count": 330,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:12:26.657057+00:00",
+      "updatedAt": "2026-12-05T22:12:30.918977+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -5223,9 +5303,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 325,
-      "pages": 35,
-      "updatedAt": "2026-12-05T22:12:26.657057+00:00",
+      "count": 330,
+      "pages": 36,
+      "updatedAt": "2026-12-05T22:12:30.918977+00:00",
       "error": ""
     },
     "shahrvand": {
