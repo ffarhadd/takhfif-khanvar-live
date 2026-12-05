@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:16:11.750995+00:00",
+  "updatedAt": "2026-12-05T22:16:18.315244+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4409,6 +4409,22 @@
       "discount": 14,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-طراحی-و-نقاشی/رنگ-آمیزی/مداد-رنگی/179674-مداد-رنگی-6-رنگ-آریا.html"
+    },
+    {
+      "name": "قیچی برش لبه کج بارک",
+      "oldPrice": 224000,
+      "newPrice": 179200,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-و-لوازم-اداری/مجموعه-لوازم-اداری/قیچی-اداری/175083-قیچی-برش-لبه-کج-بارک.html"
+    },
+    {
+      "name": "قیچی حیوانات بارک",
+      "oldPrice": 225000,
+      "newPrice": 180000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-و-لوازم-اداری/مجموعه-لوازم-اداری/قیچی-اداری/175084-قیچی-حیوانات-بارک.html"
     }
   ],
   "stores": {
@@ -7071,7 +7087,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 48,
+      "pages": 49,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -8840,14 +8856,30 @@
           "discount": 14,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-طراحی-و-نقاشی/رنگ-آمیزی/مداد-رنگی/179674-مداد-رنگی-6-رنگ-آریا.html"
+        },
+        {
+          "name": "قیچی برش لبه کج بارک",
+          "oldPrice": 224000,
+          "newPrice": 179200,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-و-لوازم-اداری/مجموعه-لوازم-اداری/قیچی-اداری/175083-قیچی-برش-لبه-کج-بارک.html"
+        },
+        {
+          "name": "قیچی حیوانات بارک",
+          "oldPrice": 225000,
+          "newPrice": 180000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/لوازم-تحریر-و-اداری/ابزار-و-لوازم-اداری/مجموعه-لوازم-اداری/قیچی-اداری/175084-قیچی-حیوانات-بارک.html"
         }
       ],
-      "count": 221,
+      "count": 223,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:16:11.750914+00:00",
+      "updatedAt": "2026-12-05T22:16:18.315183+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -8863,9 +8895,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 221,
-      "pages": 48,
-      "updatedAt": "2026-12-05T22:16:11.750914+00:00",
+      "count": 223,
+      "pages": 49,
+      "updatedAt": "2026-12-05T22:16:18.315183+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
