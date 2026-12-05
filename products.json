@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:11:40.495865+00:00",
+  "updatedAt": "2026-12-05T22:11:44.400113+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1961,6 +1961,78 @@
       "discount": 4,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+    },
+    {
+      "name": "مایع ظرفشویی با رایحه لیمو سبز و سرکه 1000 گرمی تاژ",
+      "oldPrice": 220496,
+      "newPrice": 176397,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%A7%DB%8C%D8%AD%D9%87-%D9%84%DB%8C%D9%85%D9%88-%D8%B3%D8%A8%D8%B2-%D9%88-%D8%B3%D8%B1%DA%A9%D9%87-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
+    },
+    {
+      "name": "مایع لباسشویی یونیورسال با پاکیزگی عمیق 2700 گرمی پرسیل",
+      "oldPrice": 1003780,
+      "newPrice": 823097,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%DB%8C%D9%88%D9%86%DB%8C%D9%88%D8%B1%D8%B3%D8%A7%D9%84-%D8%A8%D8%A7-%D9%BE%D8%A7%DA%A9%DB%8C%D8%B2%DA%AF%DB%8C-%D8%B9%D9%85%DB%8C%D9%82-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع لباسشویی لاوندر با پاکیزگی عمیق 2700 گرمی پرسیل",
+      "oldPrice": 1003780,
+      "newPrice": 823097,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DA%A9%DB%8C%D8%B2%DA%AF%DB%8C-%D8%B9%D9%85%DB%8C%D9%82-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع ظرفشویی لیمویی فعال در اب سرد 3750 گرمی پریل",
+      "oldPrice": 955922,
+      "newPrice": 783856,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع ظرفشویی لاوندر فعال در اب سرد 3750 گرمی پریل",
+      "oldPrice": 955922,
+      "newPrice": 783856,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع ظرفشویی پرتقال گریپ فروت فعال در اب سرد 3750 گرمی پریل",
+      "oldPrice": 955922,
+      "newPrice": 783856,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع ظرفشویی لیمویی فعال در اب سرد 1000 گرمی پریل",
+      "oldPrice": 280124,
+      "newPrice": 229701,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع ظرفشویی لاوندر فعال در آب سرد 1000 گرمی پریل",
+      "oldPrice": 280124,
+      "newPrice": 229701,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع ظرفشویی پرتقال گریپ فروت فعال در آب سرد 1000 گرمی پریل",
+      "oldPrice": 280124,
+      "newPrice": 229701,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
     }
   ],
   "stores": {
@@ -1969,7 +2041,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 24,
+      "pages": 25,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3930,12 +4002,84 @@
           "discount": 4,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%A8%D8%B1%D9%86%D8%AC-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D9%85%D8%B9%D8%B7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%B3%D8%A7%D8%AD%D9%84-%DA%A9%D9%86%D8%A7%D8%B1"
+        },
+        {
+          "name": "مایع ظرفشویی با رایحه لیمو سبز و سرکه 1000 گرمی تاژ",
+          "oldPrice": 220496,
+          "newPrice": 176397,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%A7%DB%8C%D8%AD%D9%87-%D9%84%DB%8C%D9%85%D9%88-%D8%B3%D8%A8%D8%B2-%D9%88-%D8%B3%D8%B1%DA%A9%D9%87-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
+        },
+        {
+          "name": "مایع لباسشویی یونیورسال با پاکیزگی عمیق 2700 گرمی پرسیل",
+          "oldPrice": 1003780,
+          "newPrice": 823097,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%DB%8C%D9%88%D9%86%DB%8C%D9%88%D8%B1%D8%B3%D8%A7%D9%84-%D8%A8%D8%A7-%D9%BE%D8%A7%DA%A9%DB%8C%D8%B2%DA%AF%DB%8C-%D8%B9%D9%85%DB%8C%D9%82-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع لباسشویی لاوندر با پاکیزگی عمیق 2700 گرمی پرسیل",
+          "oldPrice": 1003780,
+          "newPrice": 823097,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DA%A9%DB%8C%D8%B2%DA%AF%DB%8C-%D8%B9%D9%85%DB%8C%D9%82-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع ظرفشویی لیمویی فعال در اب سرد 3750 گرمی پریل",
+          "oldPrice": 955922,
+          "newPrice": 783856,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع ظرفشویی لاوندر فعال در اب سرد 3750 گرمی پریل",
+          "oldPrice": 955922,
+          "newPrice": 783856,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع ظرفشویی پرتقال گریپ فروت فعال در اب سرد 3750 گرمی پریل",
+          "oldPrice": 955922,
+          "newPrice": 783856,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع ظرفشویی لیمویی فعال در اب سرد 1000 گرمی پریل",
+          "oldPrice": 280124,
+          "newPrice": 229701,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع ظرفشویی لاوندر فعال در آب سرد 1000 گرمی پریل",
+          "oldPrice": 280124,
+          "newPrice": 229701,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع ظرفشویی پرتقال گریپ فروت فعال در آب سرد 1000 گرمی پریل",
+          "oldPrice": 280124,
+          "newPrice": 229701,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
         }
       ],
-      "count": 245,
+      "count": 254,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:11:40.495826+00:00",
+      "updatedAt": "2026-12-05T22:11:44.400072+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -3943,9 +4087,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 245,
-      "pages": 24,
-      "updatedAt": "2026-12-05T22:11:40.495826+00:00",
+      "count": 254,
+      "pages": 25,
+      "updatedAt": "2026-12-05T22:11:44.400072+00:00",
       "error": ""
     },
     "shahrvand": {
