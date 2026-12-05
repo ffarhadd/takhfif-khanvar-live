@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:21:37.058344+00:00",
+  "updatedAt": "2026-12-05T22:21:41.009084+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -7697,6 +7697,38 @@
       "discount": 11,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53913-پودر-سوخاری-پولکی-(پانکو-طلایی)-200-گرمی-تردک.html"
+    },
+    {
+      "name": "نان خشک کاک حاوی میوه خشک انجیر 310 گرمی اورنگ",
+      "oldPrice": 215000,
+      "newPrice": 172000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/177229-نان-خشک-کاک-حاوی-میوه-خشک-انجیر-310-گرمی-اورنگ.html"
+    },
+    {
+      "name": "نان سوخاری حاوی 7 غله 300 گرمی نان دکتر تلاش",
+      "oldPrice": 255000,
+      "newPrice": 219300,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/174720-نان-سوخاری-حاوی-7-غله-300-گرمی-نان-دکتر-تلاش.html"
+    },
+    {
+      "name": "نان سوخاری حاوی آرد جو، شوید و زیره 300 گرمی نان دکتر تلاش",
+      "oldPrice": 255000,
+      "newPrice": 219300,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/174721-نان-سوخاری-حاوی-آرد-جو،-شوید-و-زیره-300-گرمی-نان-دکتر-تلاش.html"
+    },
+    {
+      "name": "نان سوخاری حاوی شیره انگور 400 گرمی نان تلاش",
+      "oldPrice": 285000,
+      "newPrice": 245100,
+      "discount": 14,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/42718-نان-سوخاری-حاوی-شیره-انگور-400-گرمی-نان-تلاش.html"
     }
   ],
   "stores": {
@@ -10359,7 +10391,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 123,
+      "pages": 124,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -15416,15 +15448,47 @@
           "discount": 11,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/آرد،-خمیر،-غلات/53913-پودر-سوخاری-پولکی-(پانکو-طلایی)-200-گرمی-تردک.html"
+        },
+        {
+          "name": "نان خشک کاک حاوی میوه خشک انجیر 310 گرمی اورنگ",
+          "oldPrice": 215000,
+          "newPrice": 172000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/177229-نان-خشک-کاک-حاوی-میوه-خشک-انجیر-310-گرمی-اورنگ.html"
+        },
+        {
+          "name": "نان سوخاری حاوی 7 غله 300 گرمی نان دکتر تلاش",
+          "oldPrice": 255000,
+          "newPrice": 219300,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/174720-نان-سوخاری-حاوی-7-غله-300-گرمی-نان-دکتر-تلاش.html"
+        },
+        {
+          "name": "نان سوخاری حاوی آرد جو، شوید و زیره 300 گرمی نان دکتر تلاش",
+          "oldPrice": 255000,
+          "newPrice": 219300,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/174721-نان-سوخاری-حاوی-آرد-جو،-شوید-و-زیره-300-گرمی-نان-دکتر-تلاش.html"
+        },
+        {
+          "name": "نان سوخاری حاوی شیره انگور 400 گرمی نان تلاش",
+          "oldPrice": 285000,
+          "newPrice": 245100,
+          "discount": 14,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/نان-و-غلات/نان/42718-نان-سوخاری-حاوی-شیره-انگور-400-گرمی-نان-تلاش.html"
         }
       ],
-      "count": 632,
+      "count": 636,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:21:37.058256+00:00",
+      "updatedAt": "2026-12-05T22:21:41.008990+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -15440,9 +15504,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 632,
-      "pages": 123,
-      "updatedAt": "2026-12-05T22:21:37.058256+00:00",
+      "count": 636,
+      "pages": 124,
+      "updatedAt": "2026-12-05T22:21:41.008990+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
