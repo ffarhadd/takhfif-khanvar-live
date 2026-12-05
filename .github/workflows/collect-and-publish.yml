@@ -53,6 +53,7 @@ jobs:
         with:
           name: github-pages-ofogh
           path: '.'
+          include-hidden-files: true
       - name: انتشار پس از افق کوروش
         uses: actions/deploy-pages@v4
         with:
@@ -67,6 +68,7 @@ jobs:
         with:
           name: github-pages-shahrvand
           path: '.'
+          include-hidden-files: true
       - name: انتشار پس از شهروند
         uses: actions/deploy-pages@v4
         with:
@@ -81,6 +83,7 @@ jobs:
         with:
           name: github-pages-okala
           path: '.'
+          include-hidden-files: true
       - name: انتشار پس از اکالا
         uses: actions/deploy-pages@v4
         with:
@@ -95,6 +98,7 @@ jobs:
         with:
           name: github-pages-etka
           path: '.'
+          include-hidden-files: true
       - name: انتشار پس از اتکا
         uses: actions/deploy-pages@v4
         with:
