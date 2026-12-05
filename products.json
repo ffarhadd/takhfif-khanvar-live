@@ -1,8 +1,312 @@
 {
   "schemaVersion": 1,
-  "updatedAt": null,
-  "products": [],
-  "stores": {},
-  "summary": {},
-  "note": "دریافت اولیه هنوز اجرا نشده است. از بخش Actions گزینهٔ اجرای دستی را انتخاب کنید."
+  "updatedAt": "2026-12-05T22:08:53.993758+00:00",
+  "products": [
+    {
+      "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
+      "oldPrice": 1570000,
+      "newPrice": 1334500,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%A7%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D8%B3-3-1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-32-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D8%B3%DA%A9%D8%A7%D9%81%D9%87"
+    },
+    {
+      "name": "نواربهداشتی کلاسیک بنفش پنبه ای بزرگ 10 عددی مای لیدی",
+      "oldPrice": 154500,
+      "newPrice": 126690,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-%D8%A8%D9%86%D9%81%D8%B4-%D9%BE%D9%86%D8%A8%D9%87-%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-10-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D9%84%DB%8C%D8%AF%DB%8C"
+    },
+    {
+      "name": "چای سیاه لوز معطر 450 گرمی بلوط",
+      "oldPrice": 1304900,
+      "newPrice": 978675,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%86%D8%A7%DB%8C-%D8%B3%DB%8C%D8%A7%D9%87-%D9%84%D9%88%D8%B2-%D9%85%D8%B9%D8%B7%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%84%D9%88%D8%B7"
+    },
+    {
+      "name": "خامه شکلاتی 100 گرمی پاکبان",
+      "oldPrice": 72000,
+      "newPrice": 59031,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AE%D8%A7%D9%85%D9%87-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88%DB%8C%DB%8C-100-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%A7%DA%A9%D8%A8%D8%A7%D9%86"
+    },
+    {
+      "name": "چای کله مورچه معطر 450 گرمی بلوط",
+      "oldPrice": 999900,
+      "newPrice": 749925,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%86%D8%A7%DB%8C-%DA%A9%D9%84%D9%87-%D9%85%D9%88%D8%B1%DA%86%D9%87-%D9%85%D8%B9%D8%B7%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%84%D9%88%D8%B7"
+    },
+    {
+      "name": "پوشک بچه لوشن آبی سایز 5 خیلی بزرگ 28 عددی مای بیبی",
+      "oldPrice": 950000,
+      "newPrice": 836000,
+      "discount": 12,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D9%84%D9%88%D8%B4%D9%86-%D8%A2%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D8%B25-%D8%AE%DB%8C%D9%84%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-28%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C%D8%A8%DB%8C"
+    },
+    {
+      "name": "زیتون بی هسته ممتاز 620 گرمی فامیلا",
+      "oldPrice": 319000,
+      "newPrice": 255081,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B2%DB%8C%D8%AA%D9%88%D9%86-%D8%A8%DB%8C-%D9%87%D8%B3%D8%AA%D9%87-%D9%85%D8%B9%D9%85%D9%88%D9%84%DB%8C-650-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "همبرگر گوشت 30 درصد 5 عددی 500 گرمی مهیا پروتئین",
+      "oldPrice": 203000,
+      "newPrice": 142100,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%87%D9%85%D8%A8%D8%B1%DA%AF%D8%B1-30-%DA%AF%D9%88%D8%B4%D8%AA-500-%DA%AF%D8%B1%D9%85%DB%8C-5-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D9%87%DB%8C%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86"
+    },
+    {
+      "name": "چای آسام هندوستان قرمز طلاکوب 500 گرمی شهرزاد",
+      "oldPrice": 1449900,
+      "newPrice": 1246910,
+      "discount": 14,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%86%D8%A7%DB%8C-%D8%B4%D9%87%D8%B1%D8%B2%D8%A7%D8%AF-%D9%82%D8%B1%D9%85%D8%B2-%D8%A2%D8%B3%D8%A7%D9%85-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D9%84%D8%A7%DA%A9%D9%88%D8%A8"
+    },
+    {
+      "name": "پوشک بچه سایز4 بزرگ 34 عددی مای بی بی",
+      "oldPrice": 950000,
+      "newPrice": 836000,
+      "discount": 12,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B24-%D8%A8%D8%B2%D8%B1%DA%AF-34-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
+    },
+    {
+      "name": "بیسکویت پرتقالی 900 گرمی کوپا",
+      "oldPrice": 595000,
+      "newPrice": 499740,
+      "discount": 16,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D9%88%D9%BE%D8%A7-%DA%AF%D9%86%D8%AF%D9%85-900-%DA%AF%D8%B1%D9%85"
+    },
+    {
+      "name": "سس مایونز با چربی کاهش یافته 485 گرمی بهروز",
+      "oldPrice": 379000,
+      "newPrice": 314570,
+      "discount": 17,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B3%D8%B3-%D9%85%D8%A7%DB%8C%D9%88%D9%86%D8%B2-%D8%A8%D8%A7-%DA%86%D8%B1%D8%A8%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-485-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%B1%D9%88%D8%B2"
+    },
+    {
+      "name": "نوار بهداشتی شب مشبک خیلی خیلی بزرگ 7 عددی مای لیدی",
+      "oldPrice": 228500,
+      "newPrice": 187370,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%D9%85%D8%B4%D8%A8%DA%A9-%D8%A8%D9%87-%D9%86%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%B2-xxl-%D8%B4%D8%A8-%D9%85%D8%A7%DB%8C-%D9%84%DB%8C%D8%AF%DB%8C"
+    },
+    {
+      "name": "سوپر شیر تتراپک کم چرب 1 لیتری روزانه",
+      "oldPrice": 229000,
+      "newPrice": 160300,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B3%D9%88%D9%BE%D8%B1-%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87"
+    },
+    {
+      "name": "سس هزار جزیره 440 گرمی بهروز",
+      "oldPrice": 325000,
+      "newPrice": 269750,
+      "discount": 17,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B3%D8%B3-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AC%D8%B2%DB%8C%D8%B1%D9%87-440-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%B1%D9%88%D8%B2"
+    },
+    {
+      "name": "سوپر شیر تتراپک پرچرب 1 لیتری روزانه",
+      "oldPrice": 229000,
+      "newPrice": 160300,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B3%D9%88%D9%BE%D8%B1-%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87"
+    }
+  ],
+  "stores": {
+    "ofogh": {
+      "ok": false,
+      "partial": true,
+      "store": "ofogh",
+      "storeName": "افق کوروش",
+      "pages": 1,
+      "products": [
+        {
+          "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
+          "oldPrice": 1570000,
+          "newPrice": 1334500,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%A7%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D8%B3-3-1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-32-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D8%B3%DA%A9%D8%A7%D9%81%D9%87"
+        },
+        {
+          "name": "نواربهداشتی کلاسیک بنفش پنبه ای بزرگ 10 عددی مای لیدی",
+          "oldPrice": 154500,
+          "newPrice": 126690,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-%D8%A8%D9%86%D9%81%D8%B4-%D9%BE%D9%86%D8%A8%D9%87-%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-10-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D9%84%DB%8C%D8%AF%DB%8C"
+        },
+        {
+          "name": "چای سیاه لوز معطر 450 گرمی بلوط",
+          "oldPrice": 1304900,
+          "newPrice": 978675,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%86%D8%A7%DB%8C-%D8%B3%DB%8C%D8%A7%D9%87-%D9%84%D9%88%D8%B2-%D9%85%D8%B9%D8%B7%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%84%D9%88%D8%B7"
+        },
+        {
+          "name": "خامه شکلاتی 100 گرمی پاکبان",
+          "oldPrice": 72000,
+          "newPrice": 59031,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AE%D8%A7%D9%85%D9%87-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88%DB%8C%DB%8C-100-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%A7%DA%A9%D8%A8%D8%A7%D9%86"
+        },
+        {
+          "name": "چای کله مورچه معطر 450 گرمی بلوط",
+          "oldPrice": 999900,
+          "newPrice": 749925,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%86%D8%A7%DB%8C-%DA%A9%D9%84%D9%87-%D9%85%D9%88%D8%B1%DA%86%D9%87-%D9%85%D8%B9%D8%B7%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%84%D9%88%D8%B7"
+        },
+        {
+          "name": "پوشک بچه لوشن آبی سایز 5 خیلی بزرگ 28 عددی مای بیبی",
+          "oldPrice": 950000,
+          "newPrice": 836000,
+          "discount": 12,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D9%84%D9%88%D8%B4%D9%86-%D8%A2%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D8%B25-%D8%AE%DB%8C%D9%84%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-28%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C%D8%A8%DB%8C"
+        },
+        {
+          "name": "زیتون بی هسته ممتاز 620 گرمی فامیلا",
+          "oldPrice": 319000,
+          "newPrice": 255081,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B2%DB%8C%D8%AA%D9%88%D9%86-%D8%A8%DB%8C-%D9%87%D8%B3%D8%AA%D9%87-%D9%85%D8%B9%D9%85%D9%88%D9%84%DB%8C-650-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "همبرگر گوشت 30 درصد 5 عددی 500 گرمی مهیا پروتئین",
+          "oldPrice": 203000,
+          "newPrice": 142100,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%87%D9%85%D8%A8%D8%B1%DA%AF%D8%B1-30-%DA%AF%D9%88%D8%B4%D8%AA-500-%DA%AF%D8%B1%D9%85%DB%8C-5-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D9%87%DB%8C%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%D8%A6%DB%8C%D9%86"
+        },
+        {
+          "name": "چای آسام هندوستان قرمز طلاکوب 500 گرمی شهرزاد",
+          "oldPrice": 1449900,
+          "newPrice": 1246910,
+          "discount": 14,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%86%D8%A7%DB%8C-%D8%B4%D9%87%D8%B1%D8%B2%D8%A7%D8%AF-%D9%82%D8%B1%D9%85%D8%B2-%D8%A2%D8%B3%D8%A7%D9%85-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D9%84%D8%A7%DA%A9%D9%88%D8%A8"
+        },
+        {
+          "name": "پوشک بچه سایز4 بزرگ 34 عددی مای بی بی",
+          "oldPrice": 950000,
+          "newPrice": 836000,
+          "discount": 12,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B24-%D8%A8%D8%B2%D8%B1%DA%AF-34-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
+        },
+        {
+          "name": "بیسکویت پرتقالی 900 گرمی کوپا",
+          "oldPrice": 595000,
+          "newPrice": 499740,
+          "discount": 16,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D9%88%D9%BE%D8%A7-%DA%AF%D9%86%D8%AF%D9%85-900-%DA%AF%D8%B1%D9%85"
+        },
+        {
+          "name": "سس مایونز با چربی کاهش یافته 485 گرمی بهروز",
+          "oldPrice": 379000,
+          "newPrice": 314570,
+          "discount": 17,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B3%D8%B3-%D9%85%D8%A7%DB%8C%D9%88%D9%86%D8%B2-%D8%A8%D8%A7-%DA%86%D8%B1%D8%A8%DB%8C-%DA%A9%D8%A7%D9%87%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-485-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%B1%D9%88%D8%B2"
+        },
+        {
+          "name": "نوار بهداشتی شب مشبک خیلی خیلی بزرگ 7 عددی مای لیدی",
+          "oldPrice": 228500,
+          "newPrice": 187370,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%D9%85%D8%B4%D8%A8%DA%A9-%D8%A8%D9%87-%D9%86%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%B2-xxl-%D8%B4%D8%A8-%D9%85%D8%A7%DB%8C-%D9%84%DB%8C%D8%AF%DB%8C"
+        },
+        {
+          "name": "سوپر شیر تتراپک کم چرب 1 لیتری روزانه",
+          "oldPrice": 229000,
+          "newPrice": 160300,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B3%D9%88%D9%BE%D8%B1-%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87"
+        },
+        {
+          "name": "سس هزار جزیره 440 گرمی بهروز",
+          "oldPrice": 325000,
+          "newPrice": 269750,
+          "discount": 17,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B3%D8%B3-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AC%D8%B2%DB%8C%D8%B1%D9%87-440-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%B1%D9%88%D8%B2"
+        },
+        {
+          "name": "سوپر شیر تتراپک پرچرب 1 لیتری روزانه",
+          "oldPrice": 229000,
+          "newPrice": 160300,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B3%D9%88%D9%BE%D8%B1-%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87"
+        }
+      ],
+      "count": 16,
+      "errors": [],
+      "error": "",
+      "updatedAt": "2026-12-05T22:08:53.993733+00:00",
+      "startedAt": "2026-12-05T22:08:50.839052+00:00"
+    }
+  },
+  "summary": {
+    "ofogh": {
+      "ok": false,
+      "partial": true,
+      "count": 16,
+      "pages": 1,
+      "updatedAt": "2026-12-05T22:08:53.993733+00:00",
+      "error": ""
+    },
+    "shahrvand": {
+      "ok": false,
+      "partial": false,
+      "count": 0,
+      "pages": 0,
+      "updatedAt": null,
+      "error": ""
+    },
+    "okala": {
+      "ok": false,
+      "partial": false,
+      "count": 0,
+      "pages": 0,
+      "updatedAt": null,
+      "error": ""
+    },
+    "etka": {
+      "ok": false,
+      "partial": false,
+      "count": 0,
+      "pages": 0,
+      "updatedAt": null,
+      "error": ""
+    }
+  }
 }
