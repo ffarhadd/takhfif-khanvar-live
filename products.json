@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:28:20.737001+00:00",
+  "updatedAt": "2026-12-05T22:28:24.801286+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2481,6 +2481,70 @@
       "discount": 25,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%85%D8%A7%D8%B3%D8%AA-%D9%85%D9%88%D8%B3%DB%8C%D8%B1-105-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A2%D8%B0%D9%88%D9%82%D9%87"
+    },
+    {
+      "name": "کروسان فندقی مکس 50 گرمی پچ پچ",
+      "oldPrice": 60000,
+      "newPrice": 45092,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%D9%81%D9%86%D8%AF%D9%82%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
+    },
+    {
+      "name": "اسپری چند منظوره سطوح آشپزخانه فوم 750 گرمی سیف",
+      "oldPrice": 461000,
+      "newPrice": 360225,
+      "discount": 22,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%B1%DB%8C-%DA%86%D9%86%D8%AF-%D9%85%D9%86%D8%B8%D9%88%D8%B1%D9%87-%D8%B3%D8%B7%D9%88%D8%AD-%D8%A2%D8%B4%D9%BE%D8%B2%D8%AE%D8%A7%D9%86%D9%87-%D9%81%D9%88%D9%85-750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%DB%8C%D9%81"
+    },
+    {
+      "name": "خمیر دندان کامل دورنگ ژله ای نعنایی 130 گرمی مریدنت",
+      "oldPrice": 208970,
+      "newPrice": 163481,
+      "discount": 22,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D8%B1%D9%86%DA%AF-%DA%98%D9%84%D9%87-%D8%A7%DB%8C-%D9%86%D8%B9%D9%86%D8%A7%D8%A6%DB%8C-100%D9%85%DB%8C%D9%84-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
+    },
+    {
+      "name": "پنیر سفید یو اف غنی شده با ویتامین 400 گرمی پگاه",
+      "oldPrice": 203000,
+      "newPrice": 162400,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%DB%8C%D9%88%D8%A7%D9%81-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-400-%DA%AF%D8%B1%D9%85-%D9%BE%DA%AF%D8%A7%D9%87"
+    },
+    {
+      "name": "ماست دبه پر چرب غنی شده 2000 گرمی پگاه",
+      "oldPrice": 278600,
+      "newPrice": 222880,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%AF%D8%A8%D9%87-%D8%A7%DB%8C-2000%DA%AF%D8%B1%D9%85-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D9%BE%DA%AF%D8%A7%D9%87"
+    },
+    {
+      "name": "کروسان کاکائویی مکس 50 گرمی پچ پچ",
+      "oldPrice": 60000,
+      "newPrice": 48000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88%DB%8C%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
+    },
+    {
+      "name": "کره 50 گرمی کاله",
+      "oldPrice": 68000,
+      "newPrice": 55590,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%87-50-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "شیر نایلونی کم چرب 800 گرمی پگاه",
+      "oldPrice": 88200,
+      "newPrice": 72324,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D9%86%D8%A7%DB%8C%D9%84%D9%88%D9%86%DB%8C-800-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%AF%D8%A7%D9%87"
     },
     {
       "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -8017,7 +8081,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 32,
+      "pages": 33,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -10498,13 +10562,77 @@
           "discount": 25,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%85%D8%A7%D8%B3%D8%AA-%D9%85%D9%88%D8%B3%DB%8C%D8%B1-105-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A2%D8%B0%D9%88%D9%82%D9%87"
+        },
+        {
+          "name": "کروسان فندقی مکس 50 گرمی پچ پچ",
+          "oldPrice": 60000,
+          "newPrice": 45092,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%D9%81%D9%86%D8%AF%D9%82%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
+        },
+        {
+          "name": "اسپری چند منظوره سطوح آشپزخانه فوم 750 گرمی سیف",
+          "oldPrice": 461000,
+          "newPrice": 360225,
+          "discount": 22,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%B1%DB%8C-%DA%86%D9%86%D8%AF-%D9%85%D9%86%D8%B8%D9%88%D8%B1%D9%87-%D8%B3%D8%B7%D9%88%D8%AD-%D8%A2%D8%B4%D9%BE%D8%B2%D8%AE%D8%A7%D9%86%D9%87-%D9%81%D9%88%D9%85-750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%DB%8C%D9%81"
+        },
+        {
+          "name": "خمیر دندان کامل دورنگ ژله ای نعنایی 130 گرمی مریدنت",
+          "oldPrice": 208970,
+          "newPrice": 163481,
+          "discount": 22,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D8%B1%D9%86%DA%AF-%DA%98%D9%84%D9%87-%D8%A7%DB%8C-%D9%86%D8%B9%D9%86%D8%A7%D8%A6%DB%8C-100%D9%85%DB%8C%D9%84-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
+        },
+        {
+          "name": "پنیر سفید یو اف غنی شده با ویتامین 400 گرمی پگاه",
+          "oldPrice": 203000,
+          "newPrice": 162400,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%DB%8C%D9%88%D8%A7%D9%81-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-400-%DA%AF%D8%B1%D9%85-%D9%BE%DA%AF%D8%A7%D9%87"
+        },
+        {
+          "name": "ماست دبه پر چرب غنی شده 2000 گرمی پگاه",
+          "oldPrice": 278600,
+          "newPrice": 222880,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%AF%D8%A8%D9%87-%D8%A7%DB%8C-2000%DA%AF%D8%B1%D9%85-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D9%BE%DA%AF%D8%A7%D9%87"
+        },
+        {
+          "name": "کروسان کاکائویی مکس 50 گرمی پچ پچ",
+          "oldPrice": 60000,
+          "newPrice": 48000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88%DB%8C%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
+        },
+        {
+          "name": "کره 50 گرمی کاله",
+          "oldPrice": 68000,
+          "newPrice": 55590,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%87-50-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "شیر نایلونی کم چرب 800 گرمی پگاه",
+          "oldPrice": 88200,
+          "newPrice": 72324,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D9%86%D8%A7%DB%8C%D9%84%D9%88%D9%86%DB%8C-800-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%AF%D8%A7%D9%87"
         }
       ],
-      "count": 310,
-      "refreshCount": 310,
+      "count": 318,
+      "refreshCount": 318,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:28:20.736963+00:00",
+      "updatedAt": "2026-12-05T22:28:24.801246+00:00",
       "startedAt": "2026-12-05T22:26:19.631435+00:00"
     },
     "shahrvand": {
@@ -16057,9 +16185,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 310,
-      "pages": 32,
-      "updatedAt": "2026-12-05T22:28:20.736963+00:00",
+      "count": 318,
+      "pages": 33,
+      "updatedAt": "2026-12-05T22:28:24.801246+00:00",
       "error": ""
     },
     "shahrvand": {
