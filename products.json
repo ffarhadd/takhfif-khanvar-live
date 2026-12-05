@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:09:11.577942+00:00",
+  "updatedAt": "2026-12-05T22:09:16.048299+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -641,6 +641,46 @@
       "discount": 23,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D9%85%D9%88%DB%8C-%D8%B3%D8%B1-%D8%A2%D9%82%D8%A7%DB%8C%D8%A7%D9%86-%D9%86%D8%B9%D9%86%D8%A7%DB%8C%DB%8C-400-%D9%85%DB%8C%D9%84-%DA%A9%D9%84%DB%8C%DB%8C%D8%B1"
+    },
+    {
+      "name": "خمیر دندان با اثر طولانی مدت 130 گرمی مریدنت",
+      "oldPrice": 221630,
+      "newPrice": 173385,
+      "discount": 22,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%A7%D8%AB%D8%B1-%D8%B7%D9%88%D9%84%D8%A7%D9%86%DB%8C-%D9%85%D8%AF%D8%AA-100%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
+    },
+    {
+      "name": "شامپو موی سر آقایان کنترل چربی 400 میل کلییر",
+      "oldPrice": 698500,
+      "newPrice": 601819,
+      "discount": 14,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D9%85%D9%88%DB%8C-%D8%B3%D8%B1-%D8%A2%D9%82%D8%A7%DB%8C%D8%A7%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%DA%86%D8%B1%D8%A8%DB%8C-400-%D9%85%DB%8C%D9%84-%DA%A9%D9%84%DB%8C%DB%8C%D8%B1"
+    },
+    {
+      "name": "مایع ظرفشویی 1 * 8 پرتقال با آبکشی آسان 3750 گرمی هوم پلاس",
+      "oldPrice": 941980,
+      "newPrice": 753584,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-1-8-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D8%A8%D8%A7-%D8%A2%D8%A8%DA%A9%D8%B4%DB%8C-%D8%A2%D8%B3%D8%A7%D9%86-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%87%D9%88%D9%85-%D9%BE%D9%84%D8%A7%D8%B3"
+    },
+    {
+      "name": "نودل لیوانی قارچ و پنیر 65 گرمی شف هو",
+      "oldPrice": 155000,
+      "newPrice": 153450,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%84%DB%8C%D9%88%D8%A7%D9%86%DB%8C-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D9%BE%D9%86%DB%8C%D8%B1-65-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B4%D9%81-%D9%87%D9%88"
+    },
+    {
+      "name": "شامپو رزماری 450 گرمی پرژک",
+      "oldPrice": 291480,
+      "newPrice": 247758,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
     }
   ],
   "stores": {
@@ -649,7 +689,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 5,
+      "pages": 6,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1290,12 +1330,52 @@
           "discount": 23,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D9%85%D9%88%DB%8C-%D8%B3%D8%B1-%D8%A2%D9%82%D8%A7%DB%8C%D8%A7%D9%86-%D9%86%D8%B9%D9%86%D8%A7%DB%8C%DB%8C-400-%D9%85%DB%8C%D9%84-%DA%A9%D9%84%DB%8C%DB%8C%D8%B1"
+        },
+        {
+          "name": "خمیر دندان با اثر طولانی مدت 130 گرمی مریدنت",
+          "oldPrice": 221630,
+          "newPrice": 173385,
+          "discount": 22,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%A7%D8%AB%D8%B1-%D8%B7%D9%88%D9%84%D8%A7%D9%86%DB%8C-%D9%85%D8%AF%D8%AA-100%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
+        },
+        {
+          "name": "شامپو موی سر آقایان کنترل چربی 400 میل کلییر",
+          "oldPrice": 698500,
+          "newPrice": 601819,
+          "discount": 14,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D9%85%D9%88%DB%8C-%D8%B3%D8%B1-%D8%A2%D9%82%D8%A7%DB%8C%D8%A7%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%DA%86%D8%B1%D8%A8%DB%8C-400-%D9%85%DB%8C%D9%84-%DA%A9%D9%84%DB%8C%DB%8C%D8%B1"
+        },
+        {
+          "name": "مایع ظرفشویی 1 * 8 پرتقال با آبکشی آسان 3750 گرمی هوم پلاس",
+          "oldPrice": 941980,
+          "newPrice": 753584,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-1-8-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D8%A8%D8%A7-%D8%A2%D8%A8%DA%A9%D8%B4%DB%8C-%D8%A2%D8%B3%D8%A7%D9%86-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D9%87%D9%88%D9%85-%D9%BE%D9%84%D8%A7%D8%B3"
+        },
+        {
+          "name": "نودل لیوانی قارچ و پنیر 65 گرمی شف هو",
+          "oldPrice": 155000,
+          "newPrice": 153450,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%84%DB%8C%D9%88%D8%A7%D9%86%DB%8C-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D9%BE%D9%86%DB%8C%D8%B1-65-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B4%D9%81-%D9%87%D9%88"
+        },
+        {
+          "name": "شامپو رزماری 450 گرمی پرژک",
+          "oldPrice": 291480,
+          "newPrice": 247758,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
         }
       ],
-      "count": 80,
+      "count": 85,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:09:11.577916+00:00",
+      "updatedAt": "2026-12-05T22:09:16.048272+00:00",
       "startedAt": "2026-12-05T22:08:50.839052+00:00"
     }
   },
@@ -1303,9 +1383,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 80,
-      "pages": 5,
-      "updatedAt": "2026-12-05T22:09:11.577916+00:00",
+      "count": 85,
+      "pages": 6,
+      "updatedAt": "2026-12-05T22:09:16.048272+00:00",
       "error": ""
     },
     "shahrvand": {
