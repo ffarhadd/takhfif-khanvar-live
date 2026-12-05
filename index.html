@@ -375,7 +375,8 @@ input[type=checkbox] {
       <div id="pageCount">تعداد صفحات بررسی‌شده: ۰</div>
       <div id="productCount">تعداد کالاهای نمایش‌داده‌شده: ۰</div>
     </div>
-    <div class="status" id="status">آماده؛ برای دریافت اطلاعات، فروشگاه را انتخاب کنید.</div>
+    <div class="status" id="status">ابتدا یک یا چند فروشگاه را انتخاب کنید.</div>
+    <div class="status" id="storeUpdateTimes">زمان به‌روزرسانی فروشگاه‌ها پس از انتخاب نمایش داده می‌شود.</div>
   </div>
 
   <!-- نتایج -->
@@ -833,64 +834,66 @@ function loadPublishedProducts(){
   }
   return PRODUCTS_FILE_PROMISE;
 }
-function ensureStoreSearch(k){
-  var t = storeTasks[k];
-  if(t && t.status === "running") return;
-  var label = STORE_LABELS[k];
-  var ctrl = new AbortController();
-  storeTasks[k] = { abort: ctrl, status: "running", usedFallback: false, polls: 0, lastPages: 0 };
-  state.running = true;
-  state.everRan = true;
-  setFetchUI("running");
-  el("status").textContent = "در انتظار نخستین صفحهٔ اطلاعات " + label + "…";
-  function poll(){
-    var cur = storeTasks[k];
-    if(!cur || cur.abort !== ctrl || ctrl.signal.aborted) return;
-    cur.polls++;
-    PRODUCTS_FILE_PROMISE = null;
-    loadPublishedProducts().then(function(data){
-      var active = storeTasks[k];
-      if(!active || active.abort !== ctrl || ctrl.signal.aborted) return;
-      var result = data && data.stores ? data.stores[k] : null;
-      if(result && Array.isArray(result.products)){
-        var pages = Number(result.pages || 0);
-        state.pagesChecked += Math.max(0, pages - active.lastPages);
-        active.lastPages = Math.max(active.lastPages, pages);
-        updateProgress();
-        if(result.products.length) addItems(result.products, label, false);
-        var count = (result.products || []).length;
-        if(result.ok === true){
-          active.status = "done";
-          var stamp = result.updatedAt ? new Date(result.updatedAt).toLocaleString("fa-IR") : "نامشخص";
-          el("status").textContent = label + ": دریافت کامل " + fa(count) + " کالا از " + fa(pages) + " صفحه؛ آخرین به‌روزرسانی: " + stamp;
-          finalizeIfNeeded();
-          return;
-        }
-        el("status").textContent = label + ": دریافت تدریجی؛ " + fa(count) + " کالا از " + fa(pages) + " صفحه تا این لحظه. در حال ادامه…";
-      } else {
-        el("status").textContent = "در انتظار شروع دریافت " + label + "…";
-      }
-      if(active.polls >= 110){
-        active.status = "failed";
-        el("status").textContent = label + ": زمان انتظار برای دریافت اطلاعات به پایان رسید؛ اطلاعات دریافت‌شده تا این لحظه حفظ شده است.";
-        finalizeIfNeeded();
-        return;
-      }
-      setTimeout(poll, 8000);
-    }).catch(function(err){
-      var active = storeTasks[k];
-      if(!active || active.abort !== ctrl) return;
-      if(err && err.name === "AbortError"){ active.status="idle"; finalizeIfNeeded(); return; }
-      if(active.polls >= 110){
-        active.status = "failed";
-        el("status").textContent = "خواندن اطلاعات " + label + " ممکن نشد؛ " + (err && err.message ? err.message : "");
-        finalizeIfNeeded();
-      } else {
-        setTimeout(poll, 8000);
+function formatStoreTime(value){
+  if(!value) return "ثبت نشده";
+  var d = new Date(value);
+  if(isNaN(d.getTime())) return "ثبت نشده";
+  return d.toLocaleString("fa-IR");
+}
+function showStoreTimes(data, keys){
+  var lines = keys.map(function(k){
+    var s = data && data.stores ? data.stores[k] : null;
+    return STORE_LABELS[k] + ": " + formatStoreTime(s && s.updatedAt);
+  });
+  el("storeUpdateTimes").textContent = lines.length
+    ? "آخرین به‌روزرسانی — " + lines.join(" | ")
+    : "زمان به‌روزرسانی فروشگاه‌ها پس از انتخاب نمایش داده می‌شود.";
+}
+function clearDisplayedProducts(){
+  state.products = [];
+  state.shown = [];
+  state.page = 1;
+  state.pagesChecked = 0;
+  seenKeys = {};
+  renderList();
+  updateProgress();
+}
+function loadSelectedStores(showLoading){
+  var keys = ["ofogh","okala","shahrvand","etka"].filter(function(k){
+    return el("st-"+k).checked;
+  });
+  if(!keys.length){
+    clearDisplayedProducts();
+    el("storeUpdateTimes").textContent = "زمان به‌روزرسانی فروشگاه‌ها پس از انتخاب نمایش داده می‌شود.";
+    el("status").textContent = "ابتدا یک یا چند فروشگاه را انتخاب کنید.";
+    return Promise.resolve();
+  }
+  if(showLoading) el("status").textContent = "در حال دریافت آخرین اطلاعات منتشرشدهٔ فروشگاه‌های انتخاب‌شده…";
+  el("fetchBtn").disabled = true;
+  return loadPublishedProducts().then(function(data){
+    clearDisplayedProducts();
+    var total = 0;
+    keys.forEach(function(k){
+      var s = data && data.stores ? data.stores[k] : null;
+      var items = s && Array.isArray(s.products) ? s.products : [];
+      if(items.length){
+        addItems(items, STORE_LABELS[k], true);
+        total += items.length;
       }
     });
-  }
-  poll();
+    showStoreTimes(data, keys);
+    el("status").textContent = total
+      ? fa(total) + " کالا از " + fa(keys.length) + " فروشگاه انتخاب‌شده نمایش داده شد."
+      : "برای فروشگاه‌های انتخاب‌شده هنوز کالایی در آخرین اطلاعات منتشرشده وجود ندارد.";
+  }).catch(function(err){
+    clearDisplayedProducts();
+    el("status").textContent = "دریافت اطلاعات ممکن نشد: " + (err && err.message ? err.message : "خطای ارتباط");
+  }).finally(function(){
+    el("fetchBtn").disabled = false;
+  });
+}
+function ensureStoreSearch(k){
+  return loadSelectedStores(true);
 }
 function abortStore(k){
   var t = storeTasks[k];
@@ -948,31 +951,15 @@ function updateProgress(){
   el("productCount").textContent = "تعداد کالاهای نمایش‌داده‌شده: " + fa(total);
 }
 function startFetch(){
-  if(anyStoreRunning()){
-    if(!state.paused){
-      state.paused = true;
-      setFetchUI("paused");
-      el("status").textContent = "دریافت متوقف شد؛ برای ادامه دکمه را بزنید.";
-    } else {
-      state.paused = false;
-      setFetchUI("running");
-      el("status").textContent = "دریافت ادامه یافت…";
-    }
+  if(anyStoreRunning()) return;
+  var chosen = ["ofogh","okala","shahrvand","etka"].filter(function(k){
+    return el("st-"+k).checked;
+  });
+  if(!chosen.length){
+    el("status").textContent = "ابتدا حداقل یک فروشگاه را انتخاب کنید.";
     return;
   }
-  var chosen = [];
-  ["ofogh","okala","shahrvand","etka"].forEach(function(k){
-    if(el("st-"+k).checked) chosen.push(k);
-  });
-  if(chosen.length === 0){
-    el("status").textContent = "ابتدا حداقل یک فروشگاه را تیک بزنید، سپس دکمه «بررسی و دریافت اطلاعات» را بزنید.";
-    return;
-  }
-  /* فروشگاه‌های بدون کالای نمایش‌داده‌شده که قبلاً تمام شده‌اند دوباره جستجو می‌شوند */
-  chosen.forEach(function(k){
-    var t = storeTasks[k];
-    if(!t || t.status !== "running") ensureStoreSearch(k);
-  });
+  loadSelectedStores(true);
 }
 
 /* ---------- فیلتر زنده، مرتب‌سازی، صفحه‌بندی ۵۰تایی ---------- */
@@ -1074,16 +1061,12 @@ el("restartConfirm").addEventListener("click", function(){
   el("status").textContent = "برنامه ریست شد؛ حافظه از داده‌ها خالی و صفحه کاملاً پاک شد.";
 });
 
-/* تیک فروشگاه = فقط انتخاب (جستجو با دکمه «بررسی و دریافت اطلاعات» آغاز می‌شود) */
+/* با انتخاب فروشگاه، فقط اطلاعات همان فروشگاه‌ها بارگذاری می‌شود. */
 ["ofogh","okala","shahrvand","etka"].forEach(function(k){
   el("st-"+k).addEventListener("change", function(){
     state.storesSelected[k] = this.checked;
     el("areaCard").style.display = "none";
-    var sel = [];
-    ["ofogh","okala","shahrvand","etka"].forEach(function(x){ if(el("st-"+x).checked) sel.push(STORE_LABELS[x]); });
-    el("status").textContent = sel.length
-      ? "فروشگاه‌های انتخاب‌شده: " + sel.join("، ") + " — برای آغاز جستجو دکمه «بررسی و دریافت اطلاعات» را بزنید."
-      : "فروشگاهی انتخاب نشده است.";
+    loadSelectedStores(false);
   });
 });
 
@@ -1129,44 +1112,11 @@ el("queryInput").addEventListener("input", function(){
   debounceT = setTimeout(applyFilters, 180);
 });
 
-/* راه‌اندازی: ابتدا آخرین داده‌های ذخیره‌شده نمایش داده می‌شوند؛ دریافت تازه آن‌ها را جایگزین می‌کند. */
+/* راه‌اندازی: صفحه در ابتدا خالی می‌ماند؛ داده‌ها فقط پس از انتخاب فروشگاه بارگذاری می‌شوند. */
 (function init(){
-  renderList();
-  updateProgress();
-  el("status").textContent = "در حال بارگذاری آخرین اطلاعات ذخیره‌شده…";
-  loadPublishedProducts().then(function(data){
-    var keys = ["ofogh","okala","shahrvand","etka"];
-    var loaded = 0;
-    keys.forEach(function(k){
-      var store = data && data.stores ? data.stores[k] : null;
-      if(store && Array.isArray(store.products) && store.products.length){
-        addItems(store.products, STORE_LABELS[k], true);
-        loaded += store.products.length;
-      }
-    });
-    if(!loaded && data && Array.isArray(data.products) && data.products.length){
-      addItems(data.products, "فروشگاه‌ها", true);
-      loaded = data.products.length;
-    }
-    el("status").textContent = loaded
-      ? "آخرین اطلاعات ذخیره‌شده نمایش داده شد؛ برای دریافت تازه، فروشگاه‌ها را انتخاب کنید."
-      : "هنوز اطلاعات ذخیره‌شده‌ای برای نمایش وجود ندارد؛ فروشگاه‌ها را انتخاب کنید و دریافت را آغاز کنید.";
-  }).catch(function(){
-    el("status").textContent = "خواندن اطلاعات ذخیره‌شده ممکن نشد؛ اتصال اینترنت را بررسی کنید.";
-  });
-
-  // Keep an already-open page synchronized with published checkpoints.
-  setInterval(function(){
-    PRODUCTS_FILE_PROMISE = null;
-    loadPublishedProducts().then(function(data){
-      ["ofogh","okala","shahrvand","etka"].forEach(function(k){
-        var store = data && data.stores ? data.stores[k] : null;
-        if(store && Array.isArray(store.products) && store.products.length){
-          addItems(store.products, STORE_LABELS[k], true);
-        }
-      });
-    }).catch(function(){});
-  }, 60000);
+  clearDisplayedProducts();
+  el("status").textContent = "ابتدا یک یا چند فروشگاه را انتخاب کنید.";
+  el("storeUpdateTimes").textContent = "زمان به‌روزرسانی فروشگاه‌ها پس از انتخاب نمایش داده می‌شود.";
 })();
 </script>
 </body>
