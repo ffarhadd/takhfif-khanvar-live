@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:10:42.485821+00:00",
+  "updatedAt": "2026-12-05T22:10:47.415040+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1057,6 +1057,102 @@
       "discount": 11,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%84%D8%A7%DB%8C%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "نوشابه انرژی زا 500 سی سی لایف استار",
+      "oldPrice": 180000,
+      "newPrice": 159750,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-500-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%84%D8%A7%DB%8C%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "نوشیدنی انرژی زا 250 سی سی تی رکس",
+      "oldPrice": 150000,
+      "newPrice": 133125,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-250-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1-%D8%AA%DB%8C-%D8%B1%DA%A9%D8%B3"
+    },
+    {
+      "name": "نوشیدنی لیموناد 280 سی سی شیشه بهنوش",
+      "oldPrice": 78700,
+      "newPrice": 69846,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "ماءالشعیر استوایی 1 لیتری عالیس",
+      "oldPrice": 135000,
+      "newPrice": 119894,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C%D8%B3"
+    },
+    {
+      "name": "آبمیوه کوکتل با تکه های میوه 240 سی سی رانی",
+      "oldPrice": 120000,
+      "newPrice": 108000,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%A9%D9%88%DA%A9%D8%AA%D9%84-%D8%A8%D8%A7-%D8%AA%DA%A9%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%DB%8C%D9%88%D9%87-240-%D8%B1%D8%A7%D9%86%DB%8C"
+    },
+    {
+      "name": "آبمیوه هلو 200 سی سی سان استار",
+      "oldPrice": 65000,
+      "newPrice": 59898,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%87%D9%84%D9%88-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه هفت میوه 200 سی سی سان استار",
+      "oldPrice": 65000,
+      "newPrice": 59898,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%81%D8%AA-%D9%85%DB%8C%D9%88%D9%87-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه آناناس 200 سی سی سان استار",
+      "oldPrice": 65000,
+      "newPrice": 59898,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه انبه پالپ دار 240 سی سی سان استار",
+      "oldPrice": 78000,
+      "newPrice": 71900,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه پرتقال پالپ دار 1 لیتری سان استار",
+      "oldPrice": 300000,
+      "newPrice": 277260,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D9%BE%D8%A7%D9%84%D9%BE%D8%AF%D8%A7%D8%B1-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه هلو 1 لیتری سان استار",
+      "oldPrice": 300000,
+      "newPrice": 277260,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%84%D9%88-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "آبمیوه هفت میوه 1 لیتری سان استار",
+      "oldPrice": 300000,
+      "newPrice": 277260,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%81%D8%AA-%D9%85%DB%8C%D9%88%D9%87-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
     }
   ],
   "stores": {
@@ -1065,7 +1161,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 11,
+      "pages": 12,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2122,12 +2218,108 @@
           "discount": 11,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%84%D8%A7%DB%8C%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "نوشابه انرژی زا 500 سی سی لایف استار",
+          "oldPrice": 180000,
+          "newPrice": 159750,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-500-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%84%D8%A7%DB%8C%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "نوشیدنی انرژی زا 250 سی سی تی رکس",
+          "oldPrice": 150000,
+          "newPrice": 133125,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-250-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1-%D8%AA%DB%8C-%D8%B1%DA%A9%D8%B3"
+        },
+        {
+          "name": "نوشیدنی لیموناد 280 سی سی شیشه بهنوش",
+          "oldPrice": 78700,
+          "newPrice": 69846,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "ماءالشعیر استوایی 1 لیتری عالیس",
+          "oldPrice": 135000,
+          "newPrice": 119894,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C%D8%B3"
+        },
+        {
+          "name": "آبمیوه کوکتل با تکه های میوه 240 سی سی رانی",
+          "oldPrice": 120000,
+          "newPrice": 108000,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%A9%D9%88%DA%A9%D8%AA%D9%84-%D8%A8%D8%A7-%D8%AA%DA%A9%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%DB%8C%D9%88%D9%87-240-%D8%B1%D8%A7%D9%86%DB%8C"
+        },
+        {
+          "name": "آبمیوه هلو 200 سی سی سان استار",
+          "oldPrice": 65000,
+          "newPrice": 59898,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D9%87%D9%84%D9%88-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه هفت میوه 200 سی سی سان استار",
+          "oldPrice": 65000,
+          "newPrice": 59898,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%81%D8%AA-%D9%85%DB%8C%D9%88%D9%87-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه آناناس 200 سی سی سان استار",
+          "oldPrice": 65000,
+          "newPrice": 59898,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه انبه پالپ دار 240 سی سی سان استار",
+          "oldPrice": 78000,
+          "newPrice": 71900,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه پرتقال پالپ دار 1 لیتری سان استار",
+          "oldPrice": 300000,
+          "newPrice": 277260,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D9%BE%D8%A7%D9%84%D9%BE%D8%AF%D8%A7%D8%B1-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه هلو 1 لیتری سان استار",
+          "oldPrice": 300000,
+          "newPrice": 277260,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%84%D9%88-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "آبمیوه هفت میوه 1 لیتری سان استار",
+          "oldPrice": 300000,
+          "newPrice": 277260,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%81%D8%AA-%D9%85%DB%8C%D9%88%D9%87-1-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
         }
       ],
-      "count": 132,
+      "count": 144,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:10:42.485792+00:00",
+      "updatedAt": "2026-12-05T22:10:47.415010+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -2135,9 +2327,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 132,
-      "pages": 11,
-      "updatedAt": "2026-12-05T22:10:42.485792+00:00",
+      "count": 144,
+      "pages": 12,
+      "updatedAt": "2026-12-05T22:10:47.415010+00:00",
       "error": ""
     },
     "shahrvand": {
