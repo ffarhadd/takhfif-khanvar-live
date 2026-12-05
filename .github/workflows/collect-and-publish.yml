@@ -35,19 +35,14 @@ jobs:
           python-version: '3.12'
       - name: نصب وابستگی‌ها
         run: pip install -r requirements.txt
-      - name: دریافت اطلاعات فروشگاه‌ها
-        run: python collect_all.py
-      - name: ذخیرهٔ اطلاعات تازه
+      - name: تنظیم هویت ثبت تغییرات
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add products.json
-          if git diff --cached --quiet; then
-            echo "No data changes to commit"
-          else
-            git commit -m "Update discount products"
-            git push
-          fi
+      - name: دریافت و انتشار تدریجی اطلاعات فروشگاه‌ها
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python collect_all.py
 
   deploy:
     needs: collect
