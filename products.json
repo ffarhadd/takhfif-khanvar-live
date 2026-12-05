@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:17:36.363339+00:00",
+  "updatedAt": "2026-12-05T22:17:40.606238+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -5145,6 +5145,126 @@
       "discount": 10,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/167353-ابر-براق-کننده-بی-رنگ-مخزن‌دار-پمپی-بلدرچین.html"
+    },
+    {
+      "name": "سفره یکبار مصرف طرح دار رولی 25 متری آیری پلاست",
+      "oldPrice": 350000,
+      "newPrice": 297500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/33648-سفره-یکبار-مصرف-طرح-دار-رولی-25-متری-آیری-پلاست.html"
+    },
+    {
+      "name": "سفره یکبار مصرف 25 متری دارکوب",
+      "oldPrice": 454700,
+      "newPrice": 250085,
+      "discount": 45,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/178690-سفره-یکبار-مصرف-25-متری-دارکوب.html"
+    },
+    {
+      "name": "سفره مجلسی 10 متر آیری پلاست",
+      "oldPrice": 510000,
+      "newPrice": 433500,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/33650-سفره-مجلسی-10-متر-آیری-پلاست.html"
+    },
+    {
+      "name": "سفره رومیزی کاغذی 20 قطعه ای کوالا",
+      "oldPrice": 569000,
+      "newPrice": 369850,
+      "discount": 35,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177873-سفره-رومیزی-کاغذی-20-قطعه-ای-کوالا.html"
+    },
+    {
+      "name": "سفره یکبار مصرف طرح دار رولی 50 متر آیری پلاست",
+      "oldPrice": 600000,
+      "newPrice": 510000,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/33649-سفره-یکبار-مصرف-طرح-دار-رولی-50-متر-آیری-پلاست.html"
+    },
+    {
+      "name": "سفره یکبار مصرف 12 متری پینگو",
+      "oldPrice": 652500,
+      "newPrice": 489375,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/66600-سفره-یکبار-مصرف-12-متری-پینگو.html"
+    },
+    {
+      "name": "سفره لوکس 20 متری پینگو",
+      "oldPrice": 652500,
+      "newPrice": 489375,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177633-سفره-لوکس-20-متری-پینگو.html"
+    },
+    {
+      "name": "سفره خانواده پرفراژدار 100 عددی ریحانه",
+      "oldPrice": 690000,
+      "newPrice": 552000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177443-سفره-خانواده-پرفراژدار-100-عددی-ریحانه.html"
+    },
+    {
+      "name": "سفره فانتزی عرض 120 - 12 متر مربع گلبهار",
+      "oldPrice": 749000,
+      "newPrice": 561750,
+      "discount": 25,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/40911-سفره-فانتزی-عرض-120---12-متر-مربع-گلبهار.html"
+    },
+    {
+      "name": "سفره رومیزی کتان 20 قطعه ای کوالا",
+      "oldPrice": 779000,
+      "newPrice": 506350,
+      "discount": 35,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177872-سفره-رومیزی-کتان-20-قطعه-ای-کوالا.html"
+    },
+    {
+      "name": "سفره رولی 1*1 پرفراژدار 100 عددی فسیل",
+      "oldPrice": 875000,
+      "newPrice": 743750,
+      "discount": 15,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/170128-سفره-رولی-1*1-پرفراژدار-100-عددی-فسیل.html"
+    },
+    {
+      "name": "سفره یکبار مصرف عرض 100 سانتیمتر 50 قطعه ای شادیان پلاست",
+      "oldPrice": 899000,
+      "newPrice": 629300,
+      "discount": 30,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/171732-سفره-یکبار-مصرف-عرض-100-سانتیمتر-50-قطعه-ای-شادیان-پلاست.html"
+    },
+    {
+      "name": "سفره رومیزی زر آذین 12 متر مربع شادیان پلاست",
+      "oldPrice": 999000,
+      "newPrice": 699300,
+      "discount": 30,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/40916-سفره-رومیزی-زر-آذین-12-متر-مربع-شادیان-پلاست.html"
+    },
+    {
+      "name": "سفره رومیزی زرآذین عرض 100 شادیان پلاست",
+      "oldPrice": 999000,
+      "newPrice": 799200,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/40917-سفره-رومیزی-زرآذین-عرض-100-شادیان-پلاست.html"
+    },
+    {
+      "name": "سفره یکبار مصرف 50 متری پرمیس",
+      "oldPrice": 1100000,
+      "newPrice": 770000,
+      "discount": 30,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/167183-سفره-یکبار-مصرف-50-متری-پرمیس.html"
     }
   ],
   "stores": {
@@ -7807,7 +7927,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 67,
+      "pages": 68,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -10312,14 +10432,134 @@
           "discount": 10,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/167353-ابر-براق-کننده-بی-رنگ-مخزن‌دار-پمپی-بلدرچین.html"
+        },
+        {
+          "name": "سفره یکبار مصرف طرح دار رولی 25 متری آیری پلاست",
+          "oldPrice": 350000,
+          "newPrice": 297500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/33648-سفره-یکبار-مصرف-طرح-دار-رولی-25-متری-آیری-پلاست.html"
+        },
+        {
+          "name": "سفره یکبار مصرف 25 متری دارکوب",
+          "oldPrice": 454700,
+          "newPrice": 250085,
+          "discount": 45,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/178690-سفره-یکبار-مصرف-25-متری-دارکوب.html"
+        },
+        {
+          "name": "سفره مجلسی 10 متر آیری پلاست",
+          "oldPrice": 510000,
+          "newPrice": 433500,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/33650-سفره-مجلسی-10-متر-آیری-پلاست.html"
+        },
+        {
+          "name": "سفره رومیزی کاغذی 20 قطعه ای کوالا",
+          "oldPrice": 569000,
+          "newPrice": 369850,
+          "discount": 35,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177873-سفره-رومیزی-کاغذی-20-قطعه-ای-کوالا.html"
+        },
+        {
+          "name": "سفره یکبار مصرف طرح دار رولی 50 متر آیری پلاست",
+          "oldPrice": 600000,
+          "newPrice": 510000,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/33649-سفره-یکبار-مصرف-طرح-دار-رولی-50-متر-آیری-پلاست.html"
+        },
+        {
+          "name": "سفره یکبار مصرف 12 متری پینگو",
+          "oldPrice": 652500,
+          "newPrice": 489375,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/66600-سفره-یکبار-مصرف-12-متری-پینگو.html"
+        },
+        {
+          "name": "سفره لوکس 20 متری پینگو",
+          "oldPrice": 652500,
+          "newPrice": 489375,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177633-سفره-لوکس-20-متری-پینگو.html"
+        },
+        {
+          "name": "سفره خانواده پرفراژدار 100 عددی ریحانه",
+          "oldPrice": 690000,
+          "newPrice": 552000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177443-سفره-خانواده-پرفراژدار-100-عددی-ریحانه.html"
+        },
+        {
+          "name": "سفره فانتزی عرض 120 - 12 متر مربع گلبهار",
+          "oldPrice": 749000,
+          "newPrice": 561750,
+          "discount": 25,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/40911-سفره-فانتزی-عرض-120---12-متر-مربع-گلبهار.html"
+        },
+        {
+          "name": "سفره رومیزی کتان 20 قطعه ای کوالا",
+          "oldPrice": 779000,
+          "newPrice": 506350,
+          "discount": 35,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/177872-سفره-رومیزی-کتان-20-قطعه-ای-کوالا.html"
+        },
+        {
+          "name": "سفره رولی 1*1 پرفراژدار 100 عددی فسیل",
+          "oldPrice": 875000,
+          "newPrice": 743750,
+          "discount": 15,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/170128-سفره-رولی-1*1-پرفراژدار-100-عددی-فسیل.html"
+        },
+        {
+          "name": "سفره یکبار مصرف عرض 100 سانتیمتر 50 قطعه ای شادیان پلاست",
+          "oldPrice": 899000,
+          "newPrice": 629300,
+          "discount": 30,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/171732-سفره-یکبار-مصرف-عرض-100-سانتیمتر-50-قطعه-ای-شادیان-پلاست.html"
+        },
+        {
+          "name": "سفره رومیزی زر آذین 12 متر مربع شادیان پلاست",
+          "oldPrice": 999000,
+          "newPrice": 699300,
+          "discount": 30,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/40916-سفره-رومیزی-زر-آذین-12-متر-مربع-شادیان-پلاست.html"
+        },
+        {
+          "name": "سفره رومیزی زرآذین عرض 100 شادیان پلاست",
+          "oldPrice": 999000,
+          "newPrice": 799200,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/40917-سفره-رومیزی-زرآذین-عرض-100-شادیان-پلاست.html"
+        },
+        {
+          "name": "سفره یکبار مصرف 50 متری پرمیس",
+          "oldPrice": 1100000,
+          "newPrice": 770000,
+          "discount": 30,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/سفره-یکبار-مصرف/167183-سفره-یکبار-مصرف-50-متری-پرمیس.html"
         }
       ],
-      "count": 313,
+      "count": 328,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:17:36.363263+00:00",
+      "updatedAt": "2026-12-05T22:17:40.606169+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -10335,9 +10575,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 313,
-      "pages": 67,
-      "updatedAt": "2026-12-05T22:17:36.363263+00:00",
+      "count": 328,
+      "pages": 68,
+      "updatedAt": "2026-12-05T22:17:40.606169+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
