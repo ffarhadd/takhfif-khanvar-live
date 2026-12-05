@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:22:07.646193+00:00",
+  "updatedAt": "2026-12-05T22:22:11.737048+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -8161,6 +8161,14 @@
       "discount": 10,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64446-نودل-با-طعم-کاری-75-گرمی-الیت.html"
+    },
+    {
+      "name": "ورمیشل فیدلی 500 گرمی جهان",
+      "oldPrice": 76000,
+      "newPrice": 68400,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/مخصوص-سوپ/1661-ورمیشل-فیدلی-500-گرمی-جهان.html"
     }
   ],
   "stores": {
@@ -10823,7 +10831,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 130,
+      "pages": 131,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -16344,15 +16352,23 @@
           "discount": 10,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/نودل/64446-نودل-با-طعم-کاری-75-گرمی-الیت.html"
+        },
+        {
+          "name": "ورمیشل فیدلی 500 گرمی جهان",
+          "oldPrice": 76000,
+          "newPrice": 68400,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/مخصوص-سوپ/1661-ورمیشل-فیدلی-500-گرمی-جهان.html"
         }
       ],
-      "count": 690,
+      "count": 691,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:22:07.646102+00:00",
+      "updatedAt": "2026-12-05T22:22:11.736943+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -16368,9 +16384,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 690,
-      "pages": 130,
-      "updatedAt": "2026-12-05T22:22:07.646102+00:00",
+      "count": 691,
+      "pages": 131,
+      "updatedAt": "2026-12-05T22:22:11.736943+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
