@@ -822,41 +822,59 @@ function ensureStoreSearch(k){
   if(t && t.status === "running") return;
   var label = STORE_LABELS[k];
   var ctrl = new AbortController();
-  storeTasks[k] = { abort: ctrl, status: "running", usedFallback: false };
+  storeTasks[k] = { abort: ctrl, status: "running", usedFallback: false, polls: 0, lastPages: 0 };
   state.running = true;
   state.everRan = true;
   setFetchUI("running");
-  el("status").textContent = "در حال خواندن آخرین اطلاعات منتشرشدهٔ " + label + "…";
-  loadPublishedProducts()
-    .then(function(data){
-      var cur = storeTasks[k];
-      if(!cur || cur.abort !== ctrl || ctrl.signal.aborted) return;
+  el("status").textContent = "در انتظار نخستین صفحهٔ اطلاعات " + label + "…";
+  function poll(){
+    var cur = storeTasks[k];
+    if(!cur || cur.abort !== ctrl || ctrl.signal.aborted) return;
+    cur.polls++;
+    PRODUCTS_FILE_PROMISE = null;
+    loadPublishedProducts().then(function(data){
+      var active = storeTasks[k];
+      if(!active || active.abort !== ctrl || ctrl.signal.aborted) return;
       var result = data && data.stores ? data.stores[k] : null;
-      if(!result || result.ok !== true){
-        cur.status = "failed";
-        var reason = result && (result.error || (result.errors || []).join("؛ "));
-        el("status").textContent = label + ": هنوز دریافت موفقی برای این فروشگاه منتشر نشده است. " + (reason || "پس از اجرای دریافت زمان‌بندی‌شده دوباره تلاش کنید.");
-      } else {
-        state.pagesChecked += Number(result.pages || 0);
+      if(result && Array.isArray(result.products)){
+        var pages = Number(result.pages || 0);
+        state.pagesChecked += Math.max(0, pages - active.lastPages);
+        active.lastPages = Math.max(active.lastPages, pages);
         updateProgress();
-        if(Array.isArray(result.products) && result.products.length){
-          addItems(result.products, label, false);
+        if(result.products.length) addItems(result.products, label, false);
+        var count = (result.products || []).length;
+        if(result.ok === true){
+          active.status = "done";
+          var stamp = result.updatedAt ? new Date(result.updatedAt).toLocaleString("fa-IR") : "نامشخص";
+          el("status").textContent = label + ": دریافت کامل " + fa(count) + " کالا از " + fa(pages) + " صفحه؛ آخرین به‌روزرسانی: " + stamp;
+          finalizeIfNeeded();
+          return;
         }
-        cur.status = "done";
-        var stamp = result.updatedAt ? new Date(result.updatedAt).toLocaleString("fa-IR") : "نامشخص";
-        var staleNote = result.lastAttemptError ? " آخرین تلاش ناموفق بوده؛ این داده‌ها مربوط به دریافت موفق قبلی هستند." : "";
-        el("status").textContent = label + ": " + fa((result.products || []).length) + " کالای تخفیف‌دار از " + fa(result.pages || 0) + " صفحه؛ آخرین دریافت موفق: " + stamp + " ." + staleNote;
+        el("status").textContent = label + ": دریافت تدریجی؛ " + fa(count) + " کالا از " + fa(pages) + " صفحه تا این لحظه. در حال ادامه…";
+      } else {
+        el("status").textContent = "در انتظار شروع دریافت " + label + "…";
       }
-      finalizeIfNeeded();
-    })
-    .catch(function(err){
-      var cur = storeTasks[k];
-      if(!cur || cur.abort !== ctrl) return;
-      if(err && err.name === "AbortError"){ cur.status="idle"; finalizeIfNeeded(); return; }
-      cur.status = "failed";
-      el("status").textContent = "خواندن اطلاعات منتشرشده ممکن نشد. ممکن است دریافت اولیه هنوز اجرا نشده باشد. " + (err && err.message ? err.message : "");
-      finalizeIfNeeded();
+      if(active.polls >= 110){
+        active.status = "failed";
+        el("status").textContent = label + ": زمان انتظار برای دریافت اطلاعات به پایان رسید؛ اطلاعات دریافت‌شده تا این لحظه حفظ شده است.";
+        finalizeIfNeeded();
+        return;
+      }
+      setTimeout(poll, 8000);
+    }).catch(function(err){
+      var active = storeTasks[k];
+      if(!active || active.abort !== ctrl) return;
+      if(err && err.name === "AbortError"){ active.status="idle"; finalizeIfNeeded(); return; }
+      if(active.polls >= 110){
+        active.status = "failed";
+        el("status").textContent = "خواندن اطلاعات " + label + " ممکن نشد؛ " + (err && err.message ? err.message : "");
+        finalizeIfNeeded();
+      } else {
+        setTimeout(poll, 8000);
+      }
     });
+  }
+  poll();
 }
 function abortStore(k){
   var t = storeTasks[k];
