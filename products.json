@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:23:39.736716+00:00",
+  "updatedAt": "2026-12-05T22:23:43.612962+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1345,6 +1345,62 @@
       "discount": 1,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B1%D8%A7%D9%86%DB%8C"
+    },
+    {
+      "name": "آبمیوه پرتقال پالپ دار 240 سی سی رانی",
+      "oldPrice": 120000,
+      "newPrice": 118800,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B1%D8%A7%D9%86%DB%8C"
+    },
+    {
+      "name": "آبمیوه انبه پالپ دار 240 سی سی رانی",
+      "oldPrice": 120000,
+      "newPrice": 118800,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B1%D8%A7%D9%86%DB%8C"
+    },
+    {
+      "name": "آبمیوه گازدار انگور قرمز 1.5 لیتری تاک بهنوش",
+      "oldPrice": 175000,
+      "newPrice": 173250,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%AA%D8%A7%DA%A9-%D8%A7%D9%86%DA%AF%D9%88%D8%B1-%D9%82%D8%B1%D9%85%D8%B2-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "نوشابه انرژی زا 250 سی سی هپی لایف",
+      "oldPrice": 170000,
+      "newPrice": 168500,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-250-%D8%B3%DB%8C-%D8%B3%DB%8C-happy-life"
+    },
+    {
+      "name": "آب آشامیدنی 1.5 لیتری الایف",
+      "oldPrice": 35000,
+      "newPrice": 34699,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-1500%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A7%D9%84%D8%A7%DB%8C%D9%81"
+    },
+    {
+      "name": "آبمیوه هلو 180 سی سی رانی",
+      "oldPrice": 95000,
+      "newPrice": 94288,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%84%D9%88-180-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1-%D8%B1%D8%A7%D9%86%DB%8C"
+    },
+    {
+      "name": "آب آشامیدنی 600 سی سی لاورژی",
+      "oldPrice": 70000,
+      "newPrice": 69500,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C600-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%84%D8%A7%D9%88%D8%B1%DA%98%DB%8C"
     },
     {
       "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -6881,7 +6937,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 14,
+      "pages": 15,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -8226,12 +8282,68 @@
           "discount": 1,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B1%D8%A7%D9%86%DB%8C"
+        },
+        {
+          "name": "آبمیوه پرتقال پالپ دار 240 سی سی رانی",
+          "oldPrice": 120000,
+          "newPrice": 118800,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B1%D8%A7%D9%86%DB%8C"
+        },
+        {
+          "name": "آبمیوه انبه پالپ دار 240 سی سی رانی",
+          "oldPrice": 120000,
+          "newPrice": 118800,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D8%A7%D9%86%D8%A8%D9%87-%D9%BE%D8%A7%D9%84%D9%BE%DB%8C-240-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B1%D8%A7%D9%86%DB%8C"
+        },
+        {
+          "name": "آبمیوه گازدار انگور قرمز 1.5 لیتری تاک بهنوش",
+          "oldPrice": 175000,
+          "newPrice": 173250,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%AA%D8%A7%DA%A9-%D8%A7%D9%86%DA%AF%D9%88%D8%B1-%D9%82%D8%B1%D9%85%D8%B2-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "نوشابه انرژی زا 250 سی سی هپی لایف",
+          "oldPrice": 170000,
+          "newPrice": 168500,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-250-%D8%B3%DB%8C-%D8%B3%DB%8C-happy-life"
+        },
+        {
+          "name": "آب آشامیدنی 1.5 لیتری الایف",
+          "oldPrice": 35000,
+          "newPrice": 34699,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-1500%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A7%D9%84%D8%A7%DB%8C%D9%81"
+        },
+        {
+          "name": "آبمیوه هلو 180 سی سی رانی",
+          "oldPrice": 95000,
+          "newPrice": 94288,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%D9%87%D9%84%D9%88-180-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1-%D8%B1%D8%A7%D9%86%DB%8C"
+        },
+        {
+          "name": "آب آشامیدنی 600 سی سی لاورژی",
+          "oldPrice": 70000,
+          "newPrice": 69500,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C600-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%84%D8%A7%D9%88%D8%B1%DA%98%DB%8C"
         }
       ],
-      "count": 168,
+      "count": 175,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:23:39.736675+00:00",
+      "updatedAt": "2026-12-05T22:23:43.612920+00:00",
       "startedAt": "2026-12-05T22:22:47.210772+00:00"
     },
     "shahrvand": {
@@ -13784,9 +13896,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 168,
-      "pages": 14,
-      "updatedAt": "2026-12-05T22:23:39.736675+00:00",
+      "count": 175,
+      "pages": 15,
+      "updatedAt": "2026-12-05T22:23:43.612920+00:00",
       "error": ""
     },
     "shahrvand": {
