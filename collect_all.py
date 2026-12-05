@@ -62,8 +62,25 @@ def main():
     for index, key in enumerate(ORDER, start=1):
         print(f"[{index}/{len(ORDER)}] Starting {collector.LABELS[key]}", flush=True)
         started = now()
+        def checkpoint(products, pages, errors):
+            stores[key] = {
+                "ok": False,
+                "partial": True,
+                "store": key,
+                "storeName": collector.LABELS[key],
+                "pages": int(pages),
+                "products": products,
+                "count": len(products),
+                "errors": errors[:12],
+                "error": "؛ ".join(errors[:2]) if errors else "",
+                "updatedAt": now(),
+                "startedAt": started,
+            }
+            save(stores)
+            print(f"{key}: page {pages} saved — {len(products)} products", flush=True)
+
         try:
-            products, pages, errors = collector.COLLECTORS[key]()
+            products, pages, errors = collector.COLLECTORS[key](progress=checkpoint)
             result = {
                 "ok": not bool(errors),
                 "partial": bool(errors),
