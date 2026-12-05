@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:24:24.377710+00:00",
+  "updatedAt": "2026-12-05T22:24:28.401919+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2033,6 +2033,78 @@
       "discount": 18,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+    },
+    {
+      "name": "مایع لباسشویی پلی واش آبی 2500 گرمی اکتیو",
+      "oldPrice": 890520,
+      "newPrice": 730226,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D9%84%DB%8C-%D9%88%D8%A7%D8%B4-%D8%A2%D8%A8%DB%8C-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+    },
+    {
+      "name": "مایع لباسشویی پلی واش بنفش 2500 گرمی اکتیو",
+      "oldPrice": 890520,
+      "newPrice": 730226,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D9%84%DB%8C-%D9%88%D8%A7%D8%B4-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+    },
+    {
+      "name": "دستمال کاغذی 150 برگ 2 لایه سری فرش ترکیبی سافتلن",
+      "oldPrice": 191000,
+      "newPrice": 162350,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150%D8%A8%D8%B1%DA%AF-2%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D9%81%D8%B1%D8%B4-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "جرم گیر 1000 گرمی من",
+      "oldPrice": 110717,
+      "newPrice": 97431,
+      "discount": 12,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AC%D8%B1%D9%85%DA%AF%DB%8C%D8%B1-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%86"
+    },
+    {
+      "name": "پودر لباسشویی ماشینی پریمیوم لاوندر 600 گرمی پرسیل",
+      "oldPrice": 244802,
+      "newPrice": 215673,
+      "discount": 12,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D9%88%D9%85-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-600-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+    },
+    {
+      "name": "دستمال توالت 2 رول 4 لایه سافتلن",
+      "oldPrice": 165200,
+      "newPrice": 147839,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-4-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "دستمال توالت 4 رول 4 لایه سافتلن",
+      "oldPrice": 328300,
+      "newPrice": 293798,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D8%B1%D9%88%D9%84-4-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+    },
+    {
+      "name": "مایع ظرفشویی صورتی 1000 گرمی گلی",
+      "oldPrice": 227755,
+      "newPrice": 204911,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D9%88%D8%B1%D8%AA%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%AF%D9%84%DB%8C"
+    },
+    {
+      "name": "دستمال توالت 4 رول 4 لایه هوبار",
+      "oldPrice": 287324,
+      "newPrice": 258505,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D8%B1%D9%88%D9%84-4-%D9%84%D8%A7%DB%8C%D9%87-%D9%87%D9%88%D8%A8%D8%A7%D8%B1"
     },
     {
       "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -7569,7 +7641,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 25,
+      "pages": 26,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -9602,12 +9674,84 @@
           "discount": 18,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
+        },
+        {
+          "name": "مایع لباسشویی پلی واش آبی 2500 گرمی اکتیو",
+          "oldPrice": 890520,
+          "newPrice": 730226,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D9%84%DB%8C-%D9%88%D8%A7%D8%B4-%D8%A2%D8%A8%DB%8C-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+        },
+        {
+          "name": "مایع لباسشویی پلی واش بنفش 2500 گرمی اکتیو",
+          "oldPrice": 890520,
+          "newPrice": 730226,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D9%84%DB%8C-%D9%88%D8%A7%D8%B4-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
+        },
+        {
+          "name": "دستمال کاغذی 150 برگ 2 لایه سری فرش ترکیبی سافتلن",
+          "oldPrice": 191000,
+          "newPrice": 162350,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150%D8%A8%D8%B1%DA%AF-2%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D9%81%D8%B1%D8%B4-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "جرم گیر 1000 گرمی من",
+          "oldPrice": 110717,
+          "newPrice": 97431,
+          "discount": 12,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AC%D8%B1%D9%85%DA%AF%DB%8C%D8%B1-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%86"
+        },
+        {
+          "name": "پودر لباسشویی ماشینی پریمیوم لاوندر 600 گرمی پرسیل",
+          "oldPrice": 244802,
+          "newPrice": 215673,
+          "discount": 12,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D9%88%D9%85-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-600-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+        },
+        {
+          "name": "دستمال توالت 2 رول 4 لایه سافتلن",
+          "oldPrice": 165200,
+          "newPrice": 147839,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-4-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "دستمال توالت 4 رول 4 لایه سافتلن",
+          "oldPrice": 328300,
+          "newPrice": 293798,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D8%B1%D9%88%D9%84-4-%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
+        },
+        {
+          "name": "مایع ظرفشویی صورتی 1000 گرمی گلی",
+          "oldPrice": 227755,
+          "newPrice": 204911,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D9%88%D8%B1%D8%AA%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%AF%D9%84%DB%8C"
+        },
+        {
+          "name": "دستمال توالت 4 رول 4 لایه هوبار",
+          "oldPrice": 287324,
+          "newPrice": 258505,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D8%B1%D9%88%D9%84-4-%D9%84%D8%A7%DB%8C%D9%87-%D9%87%D9%88%D8%A8%D8%A7%D8%B1"
         }
       ],
-      "count": 254,
+      "count": 263,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:24:24.377669+00:00",
+      "updatedAt": "2026-12-05T22:24:28.401882+00:00",
       "startedAt": "2026-12-05T22:22:47.210772+00:00"
     },
     "shahrvand": {
@@ -15160,9 +15304,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 254,
-      "pages": 25,
-      "updatedAt": "2026-12-05T22:24:24.377669+00:00",
+      "count": 263,
+      "pages": 26,
+      "updatedAt": "2026-12-05T22:24:28.401882+00:00",
       "error": ""
     },
     "shahrvand": {
