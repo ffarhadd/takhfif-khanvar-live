@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""جمع‌آوری دوره‌ای تخفیف فروشگاه‌ها برای انتشار در سایت ایستا."""
-from concurrent.futures import ThreadPoolExecutor, as_completed
+"""جمع‌آوری ترتیبی تخفیف‌ها؛ نتیجهٔ هر فروشگاه بلافاصله در فایل داده ثبت می‌شود."""
 from datetime import datetime, timezone
 from pathlib import Path
 import importlib.util
@@ -13,35 +12,40 @@ SPEC = importlib.util.spec_from_file_location("collector_server", ROOT / "server
 collector = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(collector)
 OUT = ROOT / "products.json"
+ORDER = ("ofogh", "shahrvand", "okala", "etka")
 
 
 def now():
     return datetime.now(timezone.utc).isoformat()
 
 
-def run_one(key, fn):
-    started = now()
-    try:
-        products, pages, errors = fn()
-        return key, {
-            "ok": not bool(errors),
-            "store": key,
-            "storeName": collector.LABELS[key],
-            "pages": int(pages),
-            "products": products,
-            "count": len(products),
-            "errors": errors[:12],
-            "error": "؛ ".join(errors[:2]) if errors else "",
-            "updatedAt": now(),
-            "startedAt": started,
-        }
-    except Exception as exc:
-        return key, {
-            "ok": False, "store": key, "storeName": collector.LABELS[key],
-            "pages": 0, "products": [], "count": 0,
-            "errors": [str(exc), traceback.format_exc(limit=3)],
-            "error": str(exc), "updatedAt": now(), "startedAt": started,
-        }
+def save(stores):
+    products = [
+        product
+        for key in ORDER
+        for product in stores.get(key, {}).get("products", [])
+    ]
+    output = {
+        "schemaVersion": 1,
+        "updatedAt": now(),
+        "products": products,
+        "stores": stores,
+        "summary": {
+            key: {
+                "ok": bool(stores.get(key, {}).get("ok")),
+                "partial": bool(stores.get(key, {}).get("partial")),
+                "count": len(stores.get(key, {}).get("products", [])),
+                "pages": stores.get(key, {}).get("pages", 0),
+                "updatedAt": stores.get(key, {}).get("updatedAt"),
+                "error": stores.get(key, {}).get("error", ""),
+            }
+            for key in ORDER
+        },
+    }
+    temp = OUT.with_suffix(".json.tmp")
+    temp.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+    temp.replace(OUT)
+    print(f"Checkpoint saved: {len(products)} products total", flush=True)
 
 
 def main():
@@ -49,40 +53,64 @@ def main():
     if OUT.exists():
         try:
             previous = json.loads(OUT.read_text(encoding="utf-8"))
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"Could not read previous snapshot: {exc}", flush=True)
+
     stores = previous.get("stores", {})
-    jobs = {key: collector.COLLECTORS[key] for key in ("ofogh", "shahrvand", "okala", "etka")}
-    print("Starting scheduled collection for:", ", ".join(jobs))
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        futures = {pool.submit(run_one, key, fn): key for key, fn in jobs.items()}
-        for future in as_completed(futures):
-            key, result = future.result()
+    print("Sequential collection order: " + " -> ".join(ORDER), flush=True)
+
+    for index, key in enumerate(ORDER, start=1):
+        print(f"[{index}/{len(ORDER)}] Starting {collector.LABELS[key]}", flush=True)
+        started = now()
+        try:
+            products, pages, errors = collector.COLLECTORS[key]()
+            result = {
+                "ok": not bool(errors),
+                "partial": bool(errors),
+                "store": key,
+                "storeName": collector.LABELS[key],
+                "pages": int(pages),
+                "products": products,
+                "count": len(products),
+                "errors": errors[:12],
+                "error": "؛ ".join(errors[:2]) if errors else "",
+                "updatedAt": now(),
+                "startedAt": started,
+            }
             if result["ok"]:
                 stores[key] = result
-                print(f"{key}: OK — {result['count']} products / {result['pages']} pages")
+                print(f"{key}: COMPLETE — {len(products)} products / {pages} pages", flush=True)
             else:
-                print(f"{key}: FAILED — {result['error']}")
-                # Preserve the last successful snapshot, but record the failed attempt separately.
-                if key in stores and stores[key].get("ok"):
-                    stores[key]["lastAttemptAt"] = result["updatedAt"]
-                    stores[key]["lastAttemptError"] = result["error"]
+                # Keep the last complete snapshot if the current attempt was incomplete.
+                old = stores.get(key)
+                if old and old.get("ok"):
+                    old["lastAttemptAt"] = result["updatedAt"]
+                    old["lastAttemptError"] = result["error"]
+                    print(f"{key}: PARTIAL attempt; kept previous complete snapshot", flush=True)
                 else:
                     stores[key] = result
-    products = [p for item in stores.values() if item.get("ok") for p in item.get("products", [])]
-    output = {
-        "schemaVersion": 1,
-        "updatedAt": now(),
-        "products": products,
-        "stores": stores,
-        "summary": {key: {"ok": bool(stores.get(key, {}).get("ok")),
-                          "count": len(stores.get(key, {}).get("products", [])),
-                          "pages": stores.get(key, {}).get("pages", 0),
-                          "updatedAt": stores.get(key, {}).get("updatedAt")}
-                    for key in jobs},
-    }
-    OUT.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {len(products)} products to {OUT.name}")
+                    print(f"{key}: PARTIAL — {len(products)} products / {pages} pages", flush=True)
+        except Exception as exc:
+            message = str(exc)
+            old = stores.get(key)
+            if old and old.get("ok"):
+                old["lastAttemptAt"] = now()
+                old["lastAttemptError"] = message
+                print(f"{key}: FAILED; kept previous complete snapshot: {message}", flush=True)
+            else:
+                stores[key] = {
+                    "ok": False, "partial": False, "store": key,
+                    "storeName": collector.LABELS[key], "pages": 0,
+                    "products": [], "count": 0, "errors": [message],
+                    "error": message, "updatedAt": now(), "startedAt": started,
+                }
+                print(f"{key}: FAILED: {message}", flush=True)
+            print(traceback.format_exc(limit=2), flush=True)
+
+        # Save after each store so a later store failure cannot erase earlier results.
+        save(stores)
+
+    print("All store attempts finished.", flush=True)
 
 
 if __name__ == "__main__":
