@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:24:03.256192+00:00",
+  "updatedAt": "2026-12-05T22:24:07.379253+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1761,6 +1761,54 @@
       "discount": 1,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-7-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "پنیر سفید 400 گرمی پاکبان",
+      "oldPrice": 203000,
+      "newPrice": 162400,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-400-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%A7%DA%A9%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%AF%D8%A7%D8%B1-%D8%B7%D8%B1%D8%AD-%D8%AC%D8%AF%DB%8C%D8%AF-3350"
+    },
+    {
+      "name": "لوبیا قرمز ایرانی 900 گرمی فامیلا",
+      "oldPrice": 469000,
+      "newPrice": 421995,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%84%D9%88%D8%A8%DB%8C%D8%A7-%D9%82%D8%B1%D9%85%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "لوبیا چشم بلبلی 900 گرمی فامیلا",
+      "oldPrice": 679000,
+      "newPrice": 610949,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%84%D9%88%D8%A8%DB%8C%D8%A7-%DA%86%D8%B4%D9%85-%D8%A8%D9%84%D8%A8%D9%84%DB%8C-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "لوبیا سفید 900 گرمی فامیلا",
+      "oldPrice": 449000,
+      "newPrice": 404000,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%84%D9%88%D8%A8%DB%8C%D8%A7-%D8%B3%D9%81%DB%8C%D8%AF-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "نخود کرمانشاه 900 گرمی فامیلا",
+      "oldPrice": 409000,
+      "newPrice": 368009,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D8%AE%D9%88%D8%AF-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "لپه مرغوب 900 گرمی فامیلا",
+      "oldPrice": 499900,
+      "newPrice": 449798,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%84%D9%BE%D9%87-%D9%85%D8%B1%D8%BA%D9%88%D8%A8-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
     },
     {
       "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -7297,7 +7345,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 20,
+      "pages": 21,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -9058,12 +9106,60 @@
           "discount": 1,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-7-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "پنیر سفید 400 گرمی پاکبان",
+          "oldPrice": 203000,
+          "newPrice": 162400,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-400-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%A7%DA%A9%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%AF%D8%A7%D8%B1-%D8%B7%D8%B1%D8%AD-%D8%AC%D8%AF%DB%8C%D8%AF-3350"
+        },
+        {
+          "name": "لوبیا قرمز ایرانی 900 گرمی فامیلا",
+          "oldPrice": 469000,
+          "newPrice": 421995,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%84%D9%88%D8%A8%DB%8C%D8%A7-%D9%82%D8%B1%D9%85%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "لوبیا چشم بلبلی 900 گرمی فامیلا",
+          "oldPrice": 679000,
+          "newPrice": 610949,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%84%D9%88%D8%A8%DB%8C%D8%A7-%DA%86%D8%B4%D9%85-%D8%A8%D9%84%D8%A8%D9%84%DB%8C-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "لوبیا سفید 900 گرمی فامیلا",
+          "oldPrice": 449000,
+          "newPrice": 404000,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%84%D9%88%D8%A8%DB%8C%D8%A7-%D8%B3%D9%81%DB%8C%D8%AF-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "نخود کرمانشاه 900 گرمی فامیلا",
+          "oldPrice": 409000,
+          "newPrice": 368009,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D8%AE%D9%88%D8%AF-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "لپه مرغوب 900 گرمی فامیلا",
+          "oldPrice": 499900,
+          "newPrice": 449798,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%84%D9%BE%D9%87-%D9%85%D8%B1%D8%BA%D9%88%D8%A8-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
         }
       ],
-      "count": 220,
+      "count": 226,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:24:03.256148+00:00",
+      "updatedAt": "2026-12-05T22:24:07.379213+00:00",
       "startedAt": "2026-12-05T22:22:47.210772+00:00"
     },
     "shahrvand": {
@@ -14616,9 +14712,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 220,
-      "pages": 20,
-      "updatedAt": "2026-12-05T22:24:03.256148+00:00",
+      "count": 226,
+      "pages": 21,
+      "updatedAt": "2026-12-05T22:24:07.379213+00:00",
       "error": ""
     },
     "shahrvand": {
