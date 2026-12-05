@@ -827,6 +827,7 @@ function markIdle(k, ctrl){
 
 /* ---------- کنترل جستجوی هر فروشگاه ---------- */
 var PRODUCTS_FILE_PROMISE = null;
+var selectionLoadId = 0;
 function loadPublishedProducts(){
   if(!PRODUCTS_FILE_PROMISE){
     PRODUCTS_FILE_PROMISE = fetch("https://raw.githubusercontent.com/ffarhadd/takhfif-khanvar-live/main/products.json?ts=" + Date.now(), {cache:"no-store",headers:{"Accept":"application/json"}})
@@ -843,7 +844,9 @@ function formatStoreTime(value){
 function showStoreTimes(data, keys){
   var lines = keys.map(function(k){
     var s = data && data.stores ? data.stores[k] : null;
-    return STORE_LABELS[k] + ": " + formatStoreTime(s && s.updatedAt);
+    if(s && s.updatedAt) return STORE_LABELS[k] + ": آخرین دریافت موفق " + formatStoreTime(s.updatedAt);
+    if(s && s.lastAttemptAt) return STORE_LABELS[k] + ": آخرین تلاش " + formatStoreTime(s.lastAttemptAt) + " (ناموفق)";
+    return STORE_LABELS[k] + ": هنوز دریافت موفقی ثبت نشده";
   });
   el("storeUpdateTimes").textContent = lines.length
     ? "آخرین به‌روزرسانی — " + lines.join(" | ")
@@ -859,6 +862,7 @@ function clearDisplayedProducts(){
   updateProgress();
 }
 function loadSelectedStores(showLoading){
+  var requestId = ++selectionLoadId;
   var keys = ["ofogh","okala","shahrvand","etka"].filter(function(k){
     return el("st-"+k).checked;
   });
@@ -870,7 +874,9 @@ function loadSelectedStores(showLoading){
   }
   if(showLoading) el("status").textContent = "در حال دریافت آخرین اطلاعات منتشرشدهٔ فروشگاه‌های انتخاب‌شده…";
   el("fetchBtn").disabled = true;
+  PRODUCTS_FILE_PROMISE = null;
   return loadPublishedProducts().then(function(data){
+    if(requestId !== selectionLoadId) return;
     clearDisplayedProducts();
     var total = 0;
     keys.forEach(function(k){
@@ -886,10 +892,11 @@ function loadSelectedStores(showLoading){
       ? fa(total) + " کالا از " + fa(keys.length) + " فروشگاه انتخاب‌شده نمایش داده شد."
       : "برای فروشگاه‌های انتخاب‌شده هنوز کالایی در آخرین اطلاعات منتشرشده وجود ندارد.";
   }).catch(function(err){
+    if(requestId !== selectionLoadId) return;
     clearDisplayedProducts();
     el("status").textContent = "دریافت اطلاعات ممکن نشد: " + (err && err.message ? err.message : "خطای ارتباط");
   }).finally(function(){
-    el("fetchBtn").disabled = false;
+    if(requestId === selectionLoadId) el("fetchBtn").disabled = false;
   });
 }
 function ensureStoreSearch(k){
