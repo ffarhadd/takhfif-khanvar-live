@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:17:32.357825+00:00",
+  "updatedAt": "2026-12-05T22:17:36.363339+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -5073,6 +5073,78 @@
       "discount": 25,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/ظروف-یکبار-مصرف/173795-بشقاب-میوه-خوری-یکبار-مصرف-6-عددی-کوشا.html"
+    },
+    {
+      "name": "واکس خمیری بی رنگ 60 گرمی بلدرچین",
+      "oldPrice": 229414,
+      "newPrice": 206473,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37499-واکس-خمیری-بی-رنگ-60-گرمی-بلدرچین.html"
+    },
+    {
+      "name": "واکس خمیری مشکی بلدرچین",
+      "oldPrice": 229414,
+      "newPrice": 206473,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170576-واکس-خمیری-مشکی-بلدرچین.html"
+    },
+    {
+      "name": "واکس مشکی پاندا",
+      "oldPrice": 275000,
+      "newPrice": 220000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36085-واکس-مشکی-پاندا.html"
+    },
+    {
+      "name": "واکس قهوه ای پاندا",
+      "oldPrice": 275000,
+      "newPrice": 220000,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/169875-واکس-قهوه-ای-پاندا.html"
+    },
+    {
+      "name": "واکس براق کننده بی رنگ بلدرچین",
+      "oldPrice": 294159,
+      "newPrice": 264743,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37503-واکس-براق-کننده-بی-رنگ-بلدرچین.html"
+    },
+    {
+      "name": "واکس براق کننده کفش مشکی 80 میلی لیتری بلدرچین",
+      "oldPrice": 294159,
+      "newPrice": 264743,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37509-واکس-براق-کننده-کفش-مشکی-80-میلی-لیتری-بلدرچین.html"
+    },
+    {
+      "name": "واکس ‌فوری ‌مایع‌ مشکی پاندا",
+      "oldPrice": 297000,
+      "newPrice": 237600,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36083-واکس-‌فوری-‌مایع‌-مشکی-پاندا.html"
+    },
+    {
+      "name": "واکس ‌فوری ‌مایع‌ قهوه‌ای‌ پاندا",
+      "oldPrice": 297000,
+      "newPrice": 237600,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36084-واکس-‌فوری-‌مایع‌-قهوه‌ای‌-پاندا.html"
+    },
+    {
+      "name": "ابر براق کننده بی رنگ مخزن‌دار پمپی بلدرچین",
+      "oldPrice": 353949,
+      "newPrice": 318554,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/167353-ابر-براق-کننده-بی-رنگ-مخزن‌دار-پمپی-بلدرچین.html"
     }
   ],
   "stores": {
@@ -7735,7 +7807,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 66,
+      "pages": 67,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -10168,14 +10240,86 @@
           "discount": 25,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/ظروف-یکبار-مصرف/173795-بشقاب-میوه-خوری-یکبار-مصرف-6-عددی-کوشا.html"
+        },
+        {
+          "name": "واکس خمیری بی رنگ 60 گرمی بلدرچین",
+          "oldPrice": 229414,
+          "newPrice": 206473,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37499-واکس-خمیری-بی-رنگ-60-گرمی-بلدرچین.html"
+        },
+        {
+          "name": "واکس خمیری مشکی بلدرچین",
+          "oldPrice": 229414,
+          "newPrice": 206473,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170576-واکس-خمیری-مشکی-بلدرچین.html"
+        },
+        {
+          "name": "واکس مشکی پاندا",
+          "oldPrice": 275000,
+          "newPrice": 220000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36085-واکس-مشکی-پاندا.html"
+        },
+        {
+          "name": "واکس قهوه ای پاندا",
+          "oldPrice": 275000,
+          "newPrice": 220000,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/169875-واکس-قهوه-ای-پاندا.html"
+        },
+        {
+          "name": "واکس براق کننده بی رنگ بلدرچین",
+          "oldPrice": 294159,
+          "newPrice": 264743,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37503-واکس-براق-کننده-بی-رنگ-بلدرچین.html"
+        },
+        {
+          "name": "واکس براق کننده کفش مشکی 80 میلی لیتری بلدرچین",
+          "oldPrice": 294159,
+          "newPrice": 264743,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/37509-واکس-براق-کننده-کفش-مشکی-80-میلی-لیتری-بلدرچین.html"
+        },
+        {
+          "name": "واکس ‌فوری ‌مایع‌ مشکی پاندا",
+          "oldPrice": 297000,
+          "newPrice": 237600,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36083-واکس-‌فوری-‌مایع‌-مشکی-پاندا.html"
+        },
+        {
+          "name": "واکس ‌فوری ‌مایع‌ قهوه‌ای‌ پاندا",
+          "oldPrice": 297000,
+          "newPrice": 237600,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/36084-واکس-‌فوری-‌مایع‌-قهوه‌ای‌-پاندا.html"
+        },
+        {
+          "name": "ابر براق کننده بی رنگ مخزن‌دار پمپی بلدرچین",
+          "oldPrice": 353949,
+          "newPrice": 318554,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/167353-ابر-براق-کننده-بی-رنگ-مخزن‌دار-پمپی-بلدرچین.html"
         }
       ],
-      "count": 304,
+      "count": 313,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:17:32.357752+00:00",
+      "updatedAt": "2026-12-05T22:17:36.363263+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -10191,9 +10335,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 304,
-      "pages": 66,
-      "updatedAt": "2026-12-05T22:17:32.357752+00:00",
+      "count": 313,
+      "pages": 67,
+      "updatedAt": "2026-12-05T22:17:36.363263+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
