@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:10:37.783524+00:00",
+  "updatedAt": "2026-12-05T22:10:42.485821+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -961,6 +961,102 @@
       "discount": 11,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
+    },
+    {
+      "name": "ماءالشعیر لیمویی پت 1 لیتری دلستر",
+      "oldPrice": 139500,
+      "newPrice": 123806,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "ماءالشعیر هلو 1 لیتری دلستر",
+      "oldPrice": 139500,
+      "newPrice": 123806,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-1000-%D9%85%DB%8C%D9%84%DB%8C-%D9%87%D9%84%D9%88-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "ماءالشعیر استوایی 1 لیتری دلستر بهنوش",
+      "oldPrice": 139500,
+      "newPrice": 123806,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1000-%D9%85%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "دلستر استوایی 1.5 لیتری بهنوش",
+      "oldPrice": 169500,
+      "newPrice": 150431,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "ماءالشعیر لیمویی 1.5 لیتری دلستر",
+      "oldPrice": 169500,
+      "newPrice": 150431,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
+      "name": "ماءالشعیر هلو 1.5 لیتری دلستر",
+      "oldPrice": 169500,
+      "newPrice": 150431,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%87%D9%84%D9%881500%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
+      "name": "آبمیوه گازدار انگور قرمز 1 لیتری تاک",
+      "oldPrice": 145000,
+      "newPrice": 128688,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%AA%D8%A7%DA%A9-1000-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A7%D9%86%DA%AF%D9%88%D8%B1-%D9%82%D8%B1%D9%85%D8%B2"
+    },
+    {
+      "name": "نوشابه گازدار با طعم بلوبری 1 لیتری هوفنبرگ",
+      "oldPrice": 154500,
+      "newPrice": 137119,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%A8%D9%84%D9%88%D8%A8%D8%B1%DB%8C-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%D9%88%D9%81%D9%86%D8%A8%D8%B1%DA%AF"
+    },
+    {
+      "name": "نوشابه گازدار با طعم کاکتوس 1 لیتری هوفنبرگ",
+      "oldPrice": 154500,
+      "newPrice": 137119,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%DA%A9%D8%A7%DA%A9%D8%AA%D9%88%D8%B3-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%D9%88%D9%81%D9%86%D8%A8%D8%B1%DA%AF"
+    },
+    {
+      "name": "نوشابه انرژی زا مخلوط بری 250 سی سی نایت کینگ",
+      "oldPrice": 135000,
+      "newPrice": 119812,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-%D9%82%D9%88%D8%B7%DB%8C-%D8%A7%DB%8C%D9%86%D9%81%DB%8C%D9%86%DB%8C%D8%AA%DB%8C-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%86%D8%A7%DB%8C%D8%AA-%DA%A9%DB%8C%D9%86%DA%AF"
+    },
+    {
+      "name": "نوشابه انرژی زا 250 سی سی TNT",
+      "oldPrice": 150000,
+      "newPrice": 133125,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-250-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1-tnt"
+    },
+    {
+      "name": "نوشابه انرژی زا گازدار 250 سی سی لایف استار",
+      "oldPrice": 120000,
+      "newPrice": 106500,
+      "discount": 11,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%84%D8%A7%DB%8C%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
     }
   ],
   "stores": {
@@ -969,7 +1065,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 10,
+      "pages": 11,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1930,12 +2026,108 @@
           "discount": 11,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
+        },
+        {
+          "name": "ماءالشعیر لیمویی پت 1 لیتری دلستر",
+          "oldPrice": 139500,
+          "newPrice": 123806,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "ماءالشعیر هلو 1 لیتری دلستر",
+          "oldPrice": 139500,
+          "newPrice": 123806,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-1000-%D9%85%DB%8C%D9%84%DB%8C-%D9%87%D9%84%D9%88-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "ماءالشعیر استوایی 1 لیتری دلستر بهنوش",
+          "oldPrice": 139500,
+          "newPrice": 123806,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1000-%D9%85%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "دلستر استوایی 1.5 لیتری بهنوش",
+          "oldPrice": 169500,
+          "newPrice": 150431,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "ماءالشعیر لیمویی 1.5 لیتری دلستر",
+          "oldPrice": 169500,
+          "newPrice": 150431,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
+          "name": "ماءالشعیر هلو 1.5 لیتری دلستر",
+          "oldPrice": 169500,
+          "newPrice": 150431,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%87%D9%84%D9%881500%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
+          "name": "آبمیوه گازدار انگور قرمز 1 لیتری تاک",
+          "oldPrice": 145000,
+          "newPrice": 128688,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8%D9%85%DB%8C%D9%88%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%AA%D8%A7%DA%A9-1000-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A7%D9%86%DA%AF%D9%88%D8%B1-%D9%82%D8%B1%D9%85%D8%B2"
+        },
+        {
+          "name": "نوشابه گازدار با طعم بلوبری 1 لیتری هوفنبرگ",
+          "oldPrice": 154500,
+          "newPrice": 137119,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D8%A8%D9%84%D9%88%D8%A8%D8%B1%DB%8C-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%D9%88%D9%81%D9%86%D8%A8%D8%B1%DA%AF"
+        },
+        {
+          "name": "نوشابه گازدار با طعم کاکتوس 1 لیتری هوفنبرگ",
+          "oldPrice": 154500,
+          "newPrice": 137119,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%DA%A9%D8%A7%DA%A9%D8%AA%D9%88%D8%B3-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%D9%88%D9%81%D9%86%D8%A8%D8%B1%DA%AF"
+        },
+        {
+          "name": "نوشابه انرژی زا مخلوط بری 250 سی سی نایت کینگ",
+          "oldPrice": 135000,
+          "newPrice": 119812,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-%D9%82%D9%88%D8%B7%DB%8C-%D8%A7%DB%8C%D9%86%D9%81%DB%8C%D9%86%DB%8C%D8%AA%DB%8C-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%86%D8%A7%DB%8C%D8%AA-%DA%A9%DB%8C%D9%86%DA%AF"
+        },
+        {
+          "name": "نوشابه انرژی زا 250 سی سی TNT",
+          "oldPrice": 150000,
+          "newPrice": 133125,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-250-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1-tnt"
+        },
+        {
+          "name": "نوشابه انرژی زا گازدار 250 سی سی لایف استار",
+          "oldPrice": 120000,
+          "newPrice": 106500,
+          "discount": 11,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B2%D8%A7-%DA%AF%D8%A7%D8%B2%D8%AF%D8%A7%D8%B1-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%84%D8%A7%DB%8C%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
         }
       ],
-      "count": 120,
+      "count": 132,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:10:37.783493+00:00",
+      "updatedAt": "2026-12-05T22:10:42.485792+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -1943,9 +2135,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 120,
-      "pages": 10,
-      "updatedAt": "2026-12-05T22:10:37.783493+00:00",
+      "count": 132,
+      "pages": 11,
+      "updatedAt": "2026-12-05T22:10:42.485792+00:00",
       "error": ""
     },
     "shahrvand": {
