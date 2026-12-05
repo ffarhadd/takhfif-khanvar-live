@@ -723,28 +723,44 @@ function fetchEtkaLive(signal){
 /* ---------- افزودن تدریجی کالاها (بلافاصله در صفحه ظاهر می‌شوند) ---------- */
 function addItems(items, label, isFallback){
   var q = el("queryInput").value.trim();
-  var added = 0;
+  var changed = false;
   items.forEach(function(p){
     var key = p.source + "|" + p.name;
-    if(seenKeys[key]) return;
+    if(seenKeys[key]){
+      var index = -1;
+      for(var i=0;i<state.products.length;i++){
+        if(state.products[i].source + "|" + state.products[i].name === key){ index=i; break; }
+      }
+      if(index >= 0){
+        state.products[index] = p;
+        for(var j=0;j<state.shown.length;j++){
+          if(state.shown[j].source + "|" + state.shown[j].name === key){
+            state.shown[j] = p;
+            break;
+          }
+        }
+        changed = true;
+      }
+      return;
+    }
     seenKeys[key] = 1;
     state.products.push(p);
     if(!q || p.name.indexOf(q) !== -1) state.shown.push(p);
-    added++;
+    changed = true;
   });
-  if(added > 0){
+  if(changed){
     var sortMode = state.sortMode;
-    state.shown.sort(function(a,b){        /* ترتیب مرتب‌سازی برای موارد تازه حفظ شود */
+    state.shown.sort(function(a,b){
       if(sortMode===0) return (b.discount||0)-(a.discount||0);
       if(sortMode===1) return ((a.oldPrice||0)-(a.newPrice||0))<((b.oldPrice||0)-(b.newPrice||0))?1:-1;
       if(sortMode===2) return (a.newPrice||0)-(b.newPrice||0);
       if(sortMode===3) return (b.newPrice||0)-(a.newPrice||0);
       return a.name.localeCompare(b.name,"fa");
     });
-    renderList();                          /* بلافاصله روی صفحه ظاهر می‌شود */
+    renderList();
     el("status").textContent = (isFallback
-      ? "نمایش تدریجی کالاهای برداشت‌شده‌ی امروز (" + SNAPSHOT_AT + ") از " + label + "… "
-      : "در حال جستجوی تمام صفحات " + label + "… ") + fa(state.products.length) + " کالا";
+      ? "نمایش اطلاعات ذخیره‌شده از " + label + "… "
+      : "در حال دریافت و به‌روزرسانی اطلاعات " + label + "… ") + fa(state.products.length) + " کالا";
   }
   updateProgress();
 }
@@ -1113,15 +1129,31 @@ el("queryInput").addEventListener("input", function(){
   debounceT = setTimeout(applyFilters, 180);
 });
 
-/* راه‌اندازی: صفحه کاملاً پاک — کالا فقط از راه جستجو ظاهر می‌شود */
+/* راه‌اندازی: ابتدا آخرین داده‌های ذخیره‌شده نمایش داده می‌شوند؛ دریافت تازه آن‌ها را جایگزین می‌کند. */
 (function init(){
-  ["takhfif-khanvar-v1","takhfif-khanvar-v2"].forEach(function(key){
-    try{ localStorage.removeItem(key); }catch(e){}
-  });
-  state.shown = [];
   renderList();
   updateProgress();
-  el("status").textContent = "آماده؛ ابتدا فروشگاه‌های موردنظر را تیک بزنید، سپس دکمه «بررسی و دریافت اطلاعات» را بزنید تا جستجو آغاز شود.";
+  el("status").textContent = "در حال بارگذاری آخرین اطلاعات ذخیره‌شده…";
+  loadPublishedProducts().then(function(data){
+    var keys = ["ofogh","okala","shahrvand","etka"];
+    var loaded = 0;
+    keys.forEach(function(k){
+      var store = data && data.stores ? data.stores[k] : null;
+      if(store && Array.isArray(store.products) && store.products.length){
+        addItems(store.products, STORE_LABELS[k], true);
+        loaded += store.products.length;
+      }
+    });
+    if(!loaded && data && Array.isArray(data.products) && data.products.length){
+      addItems(data.products, "فروشگاه‌ها", true);
+      loaded = data.products.length;
+    }
+    el("status").textContent = loaded
+      ? "آخرین اطلاعات ذخیره‌شده نمایش داده شد؛ برای دریافت تازه، فروشگاه‌ها را انتخاب کنید."
+      : "هنوز اطلاعات ذخیره‌شده‌ای برای نمایش وجود ندارد؛ فروشگاه‌ها را انتخاب کنید و دریافت را آغاز کنید.";
+  }).catch(function(){
+    el("status").textContent = "خواندن اطلاعات ذخیره‌شده ممکن نشد؛ اتصال اینترنت را بررسی کنید.";
+  });
 })();
 </script>
 </body>
