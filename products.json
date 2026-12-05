@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:11:04.972083+00:00",
+  "updatedAt": "2026-12-05T22:11:09.601208+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1473,6 +1473,102 @@
       "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "نودل مرغ 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77695,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "نودل گوشت 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77695,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%DA%AF%D9%88%D8%B4%D8%AA-%D8%A7%D9%84%DB%8C%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "اسپاگتی 1.2 رشته ای 700 گرمی جهان",
+      "oldPrice": 159500,
+      "newPrice": 151366,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
+    },
+    {
+      "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
+      "oldPrice": 2112790,
+      "newPrice": 2007150,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
+      "oldPrice": 2112790,
+      "newPrice": 2007150,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "نودل مرغ 75 گرمی جهان",
+      "oldPrice": 60000,
+      "newPrice": 57702,
+      "discount": 4,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B7%D8%B9%D9%85-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
+    },
+    {
+      "name": "روغن جامد امگا 5 کیلوگرمی لادن",
+      "oldPrice": 2112790,
+      "newPrice": 2049500,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%A7%D9%85%DA%AF%D8%A7-%D8%A2%D8%A8%DB%8C-5000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+    },
+    {
+      "name": "روغن سرخ کردنی کم جذب 1350 گرمی بهار",
+      "oldPrice": 546062,
+      "newPrice": 529700,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%DA%A9%D9%85-%D8%AC%D8%B0%D8%A8-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%A7%D8%B1"
+    },
+    {
+      "name": "روغن سرخ کردنی 1350 گرمی الماس بهار",
+      "oldPrice": 604516,
+      "newPrice": 586500,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%D9%85%D8%A7%D8%B3-%D8%A8%D9%87%D8%A7%D8%B1"
+    },
+    {
+      "name": "روغن سرخ‌کردنی شفاف لایت 1350 گرمی طبیعت",
+      "oldPrice": 604516,
+      "newPrice": 586500,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B2%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%B4%D9%81%D8%A7%D9%81-%D9%84%D8%A7%DB%8C%D8%AA-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
+      "oldPrice": 334986,
+      "newPrice": 328286,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
+      "oldPrice": 543089,
+      "newPrice": 532227,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
     }
   ],
   "stores": {
@@ -1481,7 +1577,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 16,
+      "pages": 17,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2954,12 +3050,108 @@
           "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "نودل مرغ 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77695,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "نودل گوشت 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77695,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%DA%AF%D9%88%D8%B4%D8%AA-%D8%A7%D9%84%DB%8C%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "اسپاگتی 1.2 رشته ای 700 گرمی جهان",
+          "oldPrice": 159500,
+          "newPrice": 151366,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
+        },
+        {
+          "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
+          "oldPrice": 2112790,
+          "newPrice": 2007150,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
+          "oldPrice": 2112790,
+          "newPrice": 2007150,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "نودل مرغ 75 گرمی جهان",
+          "oldPrice": 60000,
+          "newPrice": 57702,
+          "discount": 4,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B7%D8%B9%D9%85-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
+        },
+        {
+          "name": "روغن جامد امگا 5 کیلوگرمی لادن",
+          "oldPrice": 2112790,
+          "newPrice": 2049500,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%A7%D9%85%DA%AF%D8%A7-%D8%A2%D8%A8%DB%8C-5000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+        },
+        {
+          "name": "روغن سرخ کردنی کم جذب 1350 گرمی بهار",
+          "oldPrice": 546062,
+          "newPrice": 529700,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%DA%A9%D9%85-%D8%AC%D8%B0%D8%A8-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%A7%D8%B1"
+        },
+        {
+          "name": "روغن سرخ کردنی 1350 گرمی الماس بهار",
+          "oldPrice": 604516,
+          "newPrice": 586500,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%D9%85%D8%A7%D8%B3-%D8%A8%D9%87%D8%A7%D8%B1"
+        },
+        {
+          "name": "روغن سرخ‌کردنی شفاف لایت 1350 گرمی طبیعت",
+          "oldPrice": 604516,
+          "newPrice": 586500,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B2%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%B4%D9%81%D8%A7%D9%81-%D9%84%D8%A7%DB%8C%D8%AA-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
+          "oldPrice": 334986,
+          "newPrice": 328286,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
+          "oldPrice": 543089,
+          "newPrice": 532227,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
         }
       ],
-      "count": 184,
+      "count": 196,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:11:04.972047+00:00",
+      "updatedAt": "2026-12-05T22:11:09.601164+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -2967,9 +3159,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 184,
-      "pages": 16,
-      "updatedAt": "2026-12-05T22:11:04.972047+00:00",
+      "count": 196,
+      "pages": 17,
+      "updatedAt": "2026-12-05T22:11:09.601164+00:00",
       "error": ""
     },
     "shahrvand": {
