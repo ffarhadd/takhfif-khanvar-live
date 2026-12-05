@@ -56,8 +56,29 @@ def publish_checkpoint():
     if changed.returncode == 0:
         return
     subprocess.run(["git", "commit", "-m", "Progressive product data update"], cwd=ROOT, check=True)
-    subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=ROOT, check=True)
-    print("Checkpoint published to main branch.", flush=True)
+    # A workflow-file update can reach main while a collector is running.
+    # Rebase on the newest main before pushing to avoid losing the store snapshot.
+    last_error = None
+    for attempt in range(1, 4):
+        subprocess.run(["git", "fetch", "origin", "main"], cwd=ROOT, check=True)
+        rebased = subprocess.run(
+            ["git", "rebase", "origin/main"], cwd=ROOT,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True
+        )
+        if rebased.returncode != 0:
+            subprocess.run(["git", "rebase", "--abort"], cwd=ROOT, check=False)
+            last_error = rebased.stdout
+            break
+        pushed = subprocess.run(
+            ["git", "push", "origin", "HEAD:main"], cwd=ROOT,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True
+        )
+        if pushed.returncode == 0:
+            print("Checkpoint published to main branch.", flush=True)
+            return
+        last_error = pushed.stdout
+        print(f"Push attempt {attempt} failed; retrying against latest main.", flush=True)
+    raise RuntimeError(f"Could not publish checkpoint after rebasing: {last_error}")
 
 
 def main():
