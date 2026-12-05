@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:11:09.601208+00:00",
+  "updatedAt": "2026-12-05T22:11:14.806730+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1569,6 +1569,102 @@
       "discount": 2,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
+      "oldPrice": 724497,
+      "newPrice": 710007,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
+      "oldPrice": 334986,
+      "newPrice": 328286,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
+      "oldPrice": 543089,
+      "newPrice": 532227,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
+      "oldPrice": 649227,
+      "newPrice": 636242,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
+    },
+    {
+      "name": "ماکارونی فرمی پروانه ای ساده 500گرمی زر",
+      "oldPrice": 184900,
+      "newPrice": 182663,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-500%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "اسپاگتی 1.4 رشته ای 500 گرمی مانا",
+      "oldPrice": 114200,
+      "newPrice": 112955,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-4-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
+    },
+    {
+      "name": "ماکارونی فرمی پنه ریگاته 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 152269,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D9%87-%D8%B1%DB%8C%DA%AF%D8%A7%D8%AA%D9%87-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+    },
+    {
+      "name": "ماکارونی پیکولی 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 152269,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%BE%DB%8C%DA%A9%D9%88%D9%84%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "ماکارونی فرمی شلز 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 152269,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B4%D9%84%D8%B2-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "ماکارونی فرمی گرامینیا 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 152269,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%D9%86%DB%8C%D8%A7-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "پاستا فرمی مته ای 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 152269,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D8%A7%D8%B3%D8%AA%D8%A7-%D9%81%D8%B1%D9%85%DB%8C-%D9%85%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+    },
+    {
+      "name": "اسپاگتی 1.2 رشته ای 700 گرمی سمیرا",
+      "oldPrice": 159500,
+      "newPrice": 157873,
+      "discount": 1,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2%D8%B3%D8%A7%D8%AF%D9%87700%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%85%DB%8C%D8%B1%D8%A7"
     }
   ],
   "stores": {
@@ -1577,7 +1673,7 @@
       "partial": true,
       "store": "ofogh",
       "storeName": "افق کوروش",
-      "pages": 17,
+      "pages": 18,
       "products": [
         {
           "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3146,12 +3242,108 @@
           "discount": 2,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
+          "oldPrice": 724497,
+          "newPrice": 710007,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
+          "oldPrice": 334986,
+          "newPrice": 328286,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
+          "oldPrice": 543089,
+          "newPrice": 532227,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
+          "oldPrice": 649227,
+          "newPrice": 636242,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
+        },
+        {
+          "name": "ماکارونی فرمی پروانه ای ساده 500گرمی زر",
+          "oldPrice": 184900,
+          "newPrice": 182663,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-500%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "اسپاگتی 1.4 رشته ای 500 گرمی مانا",
+          "oldPrice": 114200,
+          "newPrice": 112955,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-4-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
+        },
+        {
+          "name": "ماکارونی فرمی پنه ریگاته 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 152269,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D9%87-%D8%B1%DB%8C%DA%AF%D8%A7%D8%AA%D9%87-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+        },
+        {
+          "name": "ماکارونی پیکولی 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 152269,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%BE%DB%8C%DA%A9%D9%88%D9%84%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "ماکارونی فرمی شلز 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 152269,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B4%D9%84%D8%B2-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "ماکارونی فرمی گرامینیا 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 152269,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%D9%86%DB%8C%D8%A7-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "پاستا فرمی مته ای 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 152269,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D8%A7%D8%B3%D8%AA%D8%A7-%D9%81%D8%B1%D9%85%DB%8C-%D9%85%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+        },
+        {
+          "name": "اسپاگتی 1.2 رشته ای 700 گرمی سمیرا",
+          "oldPrice": 159500,
+          "newPrice": 157873,
+          "discount": 1,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2%D8%B3%D8%A7%D8%AF%D9%87700%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%85%DB%8C%D8%B1%D8%A7"
         }
       ],
-      "count": 196,
+      "count": 208,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:11:09.601164+00:00",
+      "updatedAt": "2026-12-05T22:11:14.806696+00:00",
       "startedAt": "2026-12-05T22:09:55.302157+00:00"
     }
   },
@@ -3159,9 +3351,9 @@
     "ofogh": {
       "ok": false,
       "partial": true,
-      "count": 196,
-      "pages": 17,
-      "updatedAt": "2026-12-05T22:11:09.601164+00:00",
+      "count": 208,
+      "pages": 18,
+      "updatedAt": "2026-12-05T22:11:14.806696+00:00",
       "error": ""
     },
     "shahrvand": {
