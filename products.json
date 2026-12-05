@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:13:30.468304+00:00",
+  "updatedAt": "2026-12-05T22:13:34.797952+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -3033,6 +3033,22 @@
       "discount": 5,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/وسايل-برقی/حالت-دهنده-مو/175262-دستگاه-ویو-مدل-PR158AT-پرنسلی.html"
+    },
+    {
+      "name": "اتو مو موج دهنده مدل PR127 پرنسلی",
+      "oldPrice": 6468000,
+      "newPrice": 6144600,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/وسايل-برقی/اتو-مو/176831-اتو-مو-موج-دهنده-مدل-PR127-پرنسلی.html"
+    },
+    {
+      "name": "اتو مو مدل S5505 رمینگتون",
+      "oldPrice": 8970000,
+      "newPrice": 8521500,
+      "discount": 5,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/وسايل-برقی/اتو-مو/176825-اتو-مو-مدل-S5505-رمینگتون.html"
     }
   ],
   "stores": {
@@ -5695,7 +5711,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 13,
+      "pages": 14,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -6088,12 +6104,28 @@
           "discount": 5,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/وسايل-برقی/حالت-دهنده-مو/175262-دستگاه-ویو-مدل-PR158AT-پرنسلی.html"
+        },
+        {
+          "name": "اتو مو موج دهنده مدل PR127 پرنسلی",
+          "oldPrice": 6468000,
+          "newPrice": 6144600,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/وسايل-برقی/اتو-مو/176831-اتو-مو-موج-دهنده-مدل-PR127-پرنسلی.html"
+        },
+        {
+          "name": "اتو مو مدل S5505 رمینگتون",
+          "oldPrice": 8970000,
+          "newPrice": 8521500,
+          "discount": 5,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/آرایشی-بهداشتی/آرایش-و-پیرایش/وسايل-برقی/اتو-مو/176825-اتو-مو-مدل-S5505-رمینگتون.html"
         }
       ],
-      "count": 49,
+      "count": 51,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-05T22:13:30.468257+00:00",
+      "updatedAt": "2026-12-05T22:13:34.797896+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -6109,9 +6141,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 49,
-      "pages": 13,
-      "updatedAt": "2026-12-05T22:13:30.468257+00:00",
+      "count": 51,
+      "pages": 14,
+      "updatedAt": "2026-12-05T22:13:34.797896+00:00",
       "error": ""
     },
     "okala": {
