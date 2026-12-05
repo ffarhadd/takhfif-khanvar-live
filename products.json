@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:20:02.400858+00:00",
+  "updatedAt": "2026-12-05T22:20:07.452424+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -6785,6 +6785,30 @@
       "discount": 25,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/لواشک/166809-لواشک-پذیرایی-300-گرمی-برکت.html"
+    },
+    {
+      "name": "آلوچه با طعم آلو 80 گرمی ترشین",
+      "oldPrice": 135000,
+      "newPrice": 121500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/6571-آلوچه-با-طعم-آلو-80-گرمی-ترشین.html"
+    },
+    {
+      "name": "شربت تزئینی با طعم دهنده مشابه طبیعی میوه های ترش بنفش 70 گرمی کیکس مکس",
+      "oldPrice": 158000,
+      "newPrice": 126400,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/179602-شربت-تزئینی-با-طعم-دهنده-مشابه-طبیعی-میوه-های-ترش-بنفش-70-گرمی-کیکس-مکس.html"
+    },
+    {
+      "name": "شربت تزئینی با طعم دهنده مشابه طبیعی میوه های ترش آبی 70 گرمی کیکس مکس",
+      "oldPrice": 158000,
+      "newPrice": 126400,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/179603-شربت-تزئینی-با-طعم-دهنده-مشابه-طبیعی-میوه-های-ترش-آبی-70-گرمی-کیکس-مکس.html"
     }
   ],
   "stores": {
@@ -9447,7 +9471,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 99,
+      "pages": 100,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -13592,15 +13616,39 @@
           "discount": 25,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/لواشک/166809-لواشک-پذیرایی-300-گرمی-برکت.html"
+        },
+        {
+          "name": "آلوچه با طعم آلو 80 گرمی ترشین",
+          "oldPrice": 135000,
+          "newPrice": 121500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/6571-آلوچه-با-طعم-آلو-80-گرمی-ترشین.html"
+        },
+        {
+          "name": "شربت تزئینی با طعم دهنده مشابه طبیعی میوه های ترش بنفش 70 گرمی کیکس مکس",
+          "oldPrice": 158000,
+          "newPrice": 126400,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/179602-شربت-تزئینی-با-طعم-دهنده-مشابه-طبیعی-میوه-های-ترش-بنفش-70-گرمی-کیکس-مکس.html"
+        },
+        {
+          "name": "شربت تزئینی با طعم دهنده مشابه طبیعی میوه های ترش آبی 70 گرمی کیکس مکس",
+          "oldPrice": 158000,
+          "newPrice": 126400,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/179603-شربت-تزئینی-با-طعم-دهنده-مشابه-طبیعی-میوه-های-ترش-آبی-70-گرمی-کیکس-مکس.html"
         }
       ],
-      "count": 518,
+      "count": 521,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:20:02.400786+00:00",
+      "updatedAt": "2026-12-05T22:20:07.452345+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -13616,9 +13664,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 518,
-      "pages": 99,
-      "updatedAt": "2026-12-05T22:20:02.400786+00:00",
+      "count": 521,
+      "pages": 100,
+      "updatedAt": "2026-12-05T22:20:07.452345+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
