@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:20:07.452424+00:00",
+  "updatedAt": "2026-12-05T22:20:11.231248+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -6809,6 +6809,46 @@
       "discount": 20,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/179603-شربت-تزئینی-با-طعم-دهنده-مشابه-طبیعی-میوه-های-ترش-آبی-70-گرمی-کیکس-مکس.html"
+    },
+    {
+      "name": "آلبالو خشکه 80 گرمی مزمز",
+      "oldPrice": 95000,
+      "newPrice": 85500,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/171378-آلبالو-خشکه-80-گرمی-مزمز.html"
+    },
+    {
+      "name": "آلبالو خشک 100 گرمی برتر",
+      "oldPrice": 221760,
+      "newPrice": 195149,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/1274-آلبالو-خشک-100-گرمی-برتر.html"
+    },
+    {
+      "name": "آلبالو خشک 170 گرمی برکت",
+      "oldPrice": 269900,
+      "newPrice": 242910,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/168551-آلبالو-خشک-170-گرمی-برکت.html"
+    },
+    {
+      "name": "آلبالو 250 گرمی برکت",
+      "oldPrice": 339900,
+      "newPrice": 271920,
+      "discount": 20,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/168411-آلبالو-250-گرمی-برکت.html"
+    },
+    {
+      "name": "آلبالو خشک دودی 250 گرمی برتر",
+      "oldPrice": 542080,
+      "newPrice": 477030,
+      "discount": 12,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/1277-آلبالو-خشک-دودی-250-گرمی-برتر.html"
     }
   ],
   "stores": {
@@ -9471,7 +9511,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 100,
+      "pages": 101,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -13640,15 +13680,55 @@
           "discount": 20,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلوچه/179603-شربت-تزئینی-با-طعم-دهنده-مشابه-طبیعی-میوه-های-ترش-آبی-70-گرمی-کیکس-مکس.html"
+        },
+        {
+          "name": "آلبالو خشکه 80 گرمی مزمز",
+          "oldPrice": 95000,
+          "newPrice": 85500,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/171378-آلبالو-خشکه-80-گرمی-مزمز.html"
+        },
+        {
+          "name": "آلبالو خشک 100 گرمی برتر",
+          "oldPrice": 221760,
+          "newPrice": 195149,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/1274-آلبالو-خشک-100-گرمی-برتر.html"
+        },
+        {
+          "name": "آلبالو خشک 170 گرمی برکت",
+          "oldPrice": 269900,
+          "newPrice": 242910,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/168551-آلبالو-خشک-170-گرمی-برکت.html"
+        },
+        {
+          "name": "آلبالو 250 گرمی برکت",
+          "oldPrice": 339900,
+          "newPrice": 271920,
+          "discount": 20,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/168411-آلبالو-250-گرمی-برکت.html"
+        },
+        {
+          "name": "آلبالو خشک دودی 250 گرمی برتر",
+          "oldPrice": 542080,
+          "newPrice": 477030,
+          "discount": 12,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/تنقلات/تنقلات-ترش/آلبالو-و-زغال-اخته/1277-آلبالو-خشک-دودی-250-گرمی-برتر.html"
         }
       ],
-      "count": 521,
+      "count": 526,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
         "https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:20:07.452345+00:00",
+      "updatedAt": "2026-12-05T22:20:11.231172+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -13664,9 +13744,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 521,
-      "pages": 100,
-      "updatedAt": "2026-12-05T22:20:07.452345+00:00",
+      "count": 526,
+      "pages": 101,
+      "updatedAt": "2026-12-05T22:20:11.231172+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)؛ https://www.shahrvand.ir/fa/product/cat/%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D9%BE%D9%88%D8%B3%D8%AA/%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA/194-%DA%A9%D8%B1%D9%85-%D9%88-%D9%84%D9%88%D8%B3%DB%8C%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
