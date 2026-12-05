@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:16:41.352650+00:00",
+  "updatedAt": "2026-12-05T22:16:45.161059+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -4553,6 +4553,62 @@
       "discount": 10,
       "source": "شهروند",
       "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170578-واکس-ابری-مگا-قهوه-ای-بلدرچین.html"
+    },
+    {
+      "name": "لامپ آفتابی 7 وات سیدکو",
+      "oldPrice": 178200,
+      "newPrice": 160380,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173451-لامپ-آفتابی-7-وات-سیدکو.html"
+    },
+    {
+      "name": "لامپ آفتابی 9 وات سیدکو",
+      "oldPrice": 185900,
+      "newPrice": 167310,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173452-لامپ-آفتابی-9-وات-سیدکو.html"
+    },
+    {
+      "name": "لامپ حبابی مهتابی 9 وات سیدکو",
+      "oldPrice": 185900,
+      "newPrice": 167310,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/177084-لامپ-حبابی-مهتابی-9-وات-سیدکو.html"
+    },
+    {
+      "name": "لامپ مهتابی 12 وات سیدکو",
+      "oldPrice": 232000,
+      "newPrice": 208800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173454-لامپ-مهتابی-12-وات-سیدکو.html"
+    },
+    {
+      "name": "لامپ حبابی آفتابی 12 وات سیدکو",
+      "oldPrice": 232000,
+      "newPrice": 208800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/177085-لامپ-حبابی-آفتابی-12-وات-سیدکو.html"
+    },
+    {
+      "name": "لامپ مهتابی 15 وات سیدکو",
+      "oldPrice": 299000,
+      "newPrice": 269100,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173455-لامپ-مهتابی-15-وات-سیدکو.html"
+    },
+    {
+      "name": "لامپ مهتابی 18 وات سیدکو",
+      "oldPrice": 412000,
+      "newPrice": 370800,
+      "discount": 10,
+      "source": "شهروند",
+      "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173458-لامپ-مهتابی-18-وات-سیدکو.html"
     }
   ],
   "stores": {
@@ -7215,7 +7271,7 @@
       "partial": true,
       "store": "shahrvand",
       "storeName": "شهروند",
-      "pages": 55,
+      "pages": 56,
       "products": [
         {
           "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -9128,14 +9184,70 @@
           "discount": 10,
           "source": "شهروند",
           "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/ملزومات-مصرفی-منزل/واکس-و-براق-کننده/170578-واکس-ابری-مگا-قهوه-ای-بلدرچین.html"
+        },
+        {
+          "name": "لامپ آفتابی 7 وات سیدکو",
+          "oldPrice": 178200,
+          "newPrice": 160380,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173451-لامپ-آفتابی-7-وات-سیدکو.html"
+        },
+        {
+          "name": "لامپ آفتابی 9 وات سیدکو",
+          "oldPrice": 185900,
+          "newPrice": 167310,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173452-لامپ-آفتابی-9-وات-سیدکو.html"
+        },
+        {
+          "name": "لامپ حبابی مهتابی 9 وات سیدکو",
+          "oldPrice": 185900,
+          "newPrice": 167310,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/177084-لامپ-حبابی-مهتابی-9-وات-سیدکو.html"
+        },
+        {
+          "name": "لامپ مهتابی 12 وات سیدکو",
+          "oldPrice": 232000,
+          "newPrice": 208800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173454-لامپ-مهتابی-12-وات-سیدکو.html"
+        },
+        {
+          "name": "لامپ حبابی آفتابی 12 وات سیدکو",
+          "oldPrice": 232000,
+          "newPrice": 208800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/177085-لامپ-حبابی-آفتابی-12-وات-سیدکو.html"
+        },
+        {
+          "name": "لامپ مهتابی 15 وات سیدکو",
+          "oldPrice": 299000,
+          "newPrice": 269100,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173455-لامپ-مهتابی-15-وات-سیدکو.html"
+        },
+        {
+          "name": "لامپ مهتابی 18 وات سیدکو",
+          "oldPrice": 412000,
+          "newPrice": 370800,
+          "discount": 10,
+          "source": "شهروند",
+          "productUrl": "https://www.shahrvand.ir/fa/product/ابزار-و-ملزومات/الکتریکی-و-روشنایی/لامپ/173458-لامپ-مهتابی-18-وات-سیدکو.html"
         }
       ],
-      "count": 239,
+      "count": 246,
       "errors": [
         "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
       ],
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)",
-      "updatedAt": "2026-12-05T22:16:41.352595+00:00",
+      "updatedAt": "2026-12-05T22:16:45.160997+00:00",
       "startedAt": "2026-12-05T22:12:37.138777+00:00"
     }
   },
@@ -9151,9 +9263,9 @@
     "shahrvand": {
       "ok": false,
       "partial": true,
-      "count": 239,
-      "pages": 55,
-      "updatedAt": "2026-12-05T22:16:41.352595+00:00",
+      "count": 246,
+      "pages": 56,
+      "updatedAt": "2026-12-05T22:16:45.160997+00:00",
       "error": "https://www.shahrvand.ir/fa/product/cat/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D9%BE%DB%8C%D8%B1%D8%A7%DB%8C%D8%B4/298-%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D8%AE%D9%86.html صفحه 1: HTTPSConnectionPool(host='www.shahrvand.ir', port=443): Read timed out. (read timeout=12)"
     },
     "okala": {
