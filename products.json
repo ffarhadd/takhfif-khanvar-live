@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T02:01:41.548081+00:00",
+  "updatedAt": "2026-12-06T09:20:48.066096+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -683,6 +683,62 @@
       "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
     },
     {
+      "name": "ماءالشعیر کلاسیک 1 لیتری دلستر",
+      "oldPrice": 145000,
+      "newPrice": 101500,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
+    },
+    {
+      "name": "ماءالشعیر لیمویی پت 1 لیتری دلستر",
+      "oldPrice": 139500,
+      "newPrice": 97650,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "ماءالشعیر هلو 1 لیتری دلستر",
+      "oldPrice": 139500,
+      "newPrice": 97650,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-1000-%D9%85%DB%8C%D9%84%DB%8C-%D9%87%D9%84%D9%88-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "ماءالشعیر استوایی 1 لیتری دلستر بهنوش",
+      "oldPrice": 139500,
+      "newPrice": 97650,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1000-%D9%85%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "دلستر استوایی 1.5 لیتری بهنوش",
+      "oldPrice": 169500,
+      "newPrice": 118650,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+    },
+    {
+      "name": "ماءالشعیر لیمویی 1.5 لیتری دلستر",
+      "oldPrice": 169500,
+      "newPrice": 118650,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
+      "name": "ماءالشعیر هلو 1.5 لیتری دلستر",
+      "oldPrice": 169500,
+      "newPrice": 118650,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%87%D9%84%D9%881500%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
       "name": "نوشابه لیموناد شیشه 280 سی سی زمزم",
       "oldPrice": 71500,
       "newPrice": 53625,
@@ -699,22 +755,6 @@
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B2%D9%85%D8%B2%D9%85"
     },
     {
-      "name": "شربت آلبالو 1800گرمی موریس سان استار",
-      "oldPrice": 820000,
-      "newPrice": 615000,
-      "discount": 25,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-    },
-    {
-      "name": "شربت آناناس 1800گرمی موریس سان استار",
-      "oldPrice": 920000,
-      "newPrice": 690000,
-      "discount": 25,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-    },
-    {
       "name": "نکتار آناناس 200 سی سی ساندیس",
       "oldPrice": 40000,
       "newPrice": 31900,
@@ -723,12 +763,28 @@
       "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
     },
     {
+      "name": "نوشابه 1.5 لیتری کوکاکولا",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+    },
+    {
       "name": "نوشابه پرتقالی 1.5 لیتری فانتا",
       "oldPrice": 140400,
       "newPrice": 112320,
       "discount": 20,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+    },
+    {
+      "name": "نوشابه خانواده 2250 سی سی کوکاکولا",
+      "oldPrice": 189800,
+      "newPrice": 151840,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-2250-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
     },
     {
       "name": "نوشابه 1.5 لیتری اسپرایت",
@@ -779,6 +835,14 @@
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D9%84%DB%8C%D9%85%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
     },
     {
+      "name": "نوشابه 1.5 لیتری کوکاکولا زیرو",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88"
+    },
+    {
       "name": "ماالشعیر استوایی 1 لیتری هی دی",
       "oldPrice": 143900,
       "newPrice": 115120,
@@ -811,12 +875,36 @@
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A7%DB%8C"
     },
     {
+      "name": "شربت پرتقال 1800گرمی موریس سان استار",
+      "oldPrice": 820000,
+      "newPrice": 656000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%841800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "شربت آلبالو 1800گرمی موریس سان استار",
+      "oldPrice": 820000,
+      "newPrice": 656000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
       "name": "آبمیوه انبه 200 سی سی سان استار",
       "oldPrice": 65000,
       "newPrice": 52000,
       "discount": 20,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A7%D9%86%D8%A8%D9%87-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+    },
+    {
+      "name": "شربت آناناس 1800گرمی موریس سان استار",
+      "oldPrice": 920000,
+      "newPrice": 736000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
     },
     {
       "name": "آبمیوه آلبالو 1 لیتری سان استار",
@@ -867,22 +955,6 @@
       "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
     },
     {
-      "name": "نوشابه 1.5 لیتری کوکاکولا",
-      "oldPrice": 140400,
-      "newPrice": 119340,
-      "discount": 15,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
-    },
-    {
-      "name": "نوشابه خانواده 2250 سی سی کوکاکولا",
-      "oldPrice": 189800,
-      "newPrice": 161330,
-      "discount": 15,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-2250-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
-    },
-    {
       "name": "نوشابه کولا 300 سی سی پت کوکاکولا",
       "oldPrice": 63250,
       "newPrice": 53763,
@@ -907,14 +979,6 @@
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88-300-%D9%BE%D8%AA-%DA%A9%D9%88%DA%A9%D8%A7-%DA%A9%D9%88%D9%84%D8%A7"
     },
     {
-      "name": "نوشابه 1.5 لیتری کوکاکولا زیرو",
-      "oldPrice": 140400,
-      "newPrice": 119340,
-      "discount": 15,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88"
-    },
-    {
       "name": "نوشابه 330 سی سی قوطی کوکاکولا زیرو",
       "oldPrice": 107000,
       "newPrice": 90950,
@@ -931,14 +995,6 @@
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
     },
     {
-      "name": "شربت پرتقال 1800گرمی موریس سان استار",
-      "oldPrice": 820000,
-      "newPrice": 697000,
-      "discount": 15,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%841800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-    },
-    {
       "name": "شربت شیشه آلبالو 780 گرمی موریس سان استار",
       "oldPrice": 420000,
       "newPrice": 357000,
@@ -953,62 +1009,6 @@
       "discount": 15,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%B4%DB%8C%D8%B4%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-780-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-    },
-    {
-      "name": "ماءالشعیر کلاسیک 1 لیتری دلستر",
-      "oldPrice": 145000,
-      "newPrice": 128688,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
-    },
-    {
-      "name": "ماءالشعیر لیمویی پت 1 لیتری دلستر",
-      "oldPrice": 139500,
-      "newPrice": 123806,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-    },
-    {
-      "name": "ماءالشعیر هلو 1 لیتری دلستر",
-      "oldPrice": 139500,
-      "newPrice": 123806,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-1000-%D9%85%DB%8C%D9%84%DB%8C-%D9%87%D9%84%D9%88-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-    },
-    {
-      "name": "ماءالشعیر استوایی 1 لیتری دلستر بهنوش",
-      "oldPrice": 139500,
-      "newPrice": 123806,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1000-%D9%85%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-    },
-    {
-      "name": "دلستر استوایی 1.5 لیتری بهنوش",
-      "oldPrice": 169500,
-      "newPrice": 150431,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-    },
-    {
-      "name": "ماءالشعیر لیمویی 1.5 لیتری دلستر",
-      "oldPrice": 169500,
-      "newPrice": 150431,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C"
-    },
-    {
-      "name": "ماءالشعیر هلو 1.5 لیتری دلستر",
-      "oldPrice": 169500,
-      "newPrice": 150431,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%87%D9%84%D9%881500%D8%B3%DB%8C-%D8%B3%DB%8C"
     },
     {
       "name": "آبمیوه گازدار انگور قرمز 1 لیتری تاک",
@@ -1403,6 +1403,78 @@
       "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C600-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%84%D8%A7%D9%88%D8%B1%DA%98%DB%8C"
     },
     {
+      "name": "اسپاگتی 1.5 رشته ای 700 گرمی زر",
+      "oldPrice": 159500,
+      "newPrice": 135575,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-5-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "اسپاگتی 1.7 رشته ای 700 گرمی زر",
+      "oldPrice": 159500,
+      "newPrice": 135575,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-7-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "ماکارونی فرمی پنه ریگاته 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 130815,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D9%87-%D8%B1%DB%8C%DA%AF%D8%A7%D8%AA%D9%87-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+    },
+    {
+      "name": "ماکارونی پیکولی 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 130815,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%BE%DB%8C%DA%A9%D9%88%D9%84%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "ماکارونی فرمی شلز 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 130815,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B4%D9%84%D8%B2-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "ماکارونی فرمی پروانه ای ساده 500گرمی زر",
+      "oldPrice": 184900,
+      "newPrice": 157165,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-500%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "اسپاگتی 1.2 رشته ای 500 گرمی زر",
+      "oldPrice": 116300,
+      "newPrice": 98855,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "اسپاگتی 1.2 رشته ای 700 گرمی زر",
+      "oldPrice": 159500,
+      "newPrice": 135575,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+    },
+    {
+      "name": "پاستا فرمی مته ای 500 گرمی زر",
+      "oldPrice": 153900,
+      "newPrice": 130815,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D8%A7%D8%B3%D8%AA%D8%A7-%D9%81%D8%B1%D9%85%DB%8C-%D9%85%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+    },
+    {
       "name": "قند 5 کیلوگرمی فردوس",
       "oldPrice": 1000000,
       "newPrice": 867900,
@@ -1435,6 +1507,38 @@
       "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B3%D9%84%D9%81%D9%88%D9%86%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
     },
     {
+      "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
+      "oldPrice": 361273,
+      "newPrice": 332371,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
+      "oldPrice": 361273,
+      "newPrice": 332371,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
+      "oldPrice": 2112790,
+      "newPrice": 1943770,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
+      "oldPrice": 2112790,
+      "newPrice": 1943770,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
       "name": "نودل قارچ و پنیر 75 گرمی الیت",
       "oldPrice": 82000,
       "newPrice": 75850,
@@ -1449,22 +1553,6 @@
       "discount": 7,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-    },
-    {
-      "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
-      "oldPrice": 361273,
-      "newPrice": 339597,
-      "discount": 6,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
-      "oldPrice": 361273,
-      "newPrice": 339597,
-      "discount": 6,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
     },
     {
       "name": "نودل سبزیجات 75 گرمی الیت",
@@ -1499,20 +1587,52 @@
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
     },
     {
-      "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
-      "oldPrice": 2112790,
-      "newPrice": 2007150,
+      "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
+      "oldPrice": 334986,
+      "newPrice": 318237,
       "discount": 5,
       "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
     },
     {
-      "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
-      "oldPrice": 2112790,
-      "newPrice": 2007150,
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
+      "oldPrice": 543089,
+      "newPrice": 515935,
       "discount": 5,
       "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
+      "oldPrice": 724497,
+      "newPrice": 688272,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
+      "oldPrice": 334986,
+      "newPrice": 318237,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
+      "oldPrice": 543089,
+      "newPrice": 515935,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
+      "oldPrice": 649227,
+      "newPrice": 616766,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
     },
     {
       "name": "نودل مرغ 75 گرمی جهان",
@@ -1555,62 +1675,6 @@
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B2%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%B4%D9%81%D8%A7%D9%81-%D9%84%D8%A7%DB%8C%D8%AA-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA"
     },
     {
-      "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
-      "oldPrice": 334986,
-      "newPrice": 328286,
-      "discount": 2,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
-      "oldPrice": 543089,
-      "newPrice": 532227,
-      "discount": 2,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
-      "oldPrice": 724497,
-      "newPrice": 710007,
-      "discount": 2,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
-      "oldPrice": 334986,
-      "newPrice": 328286,
-      "discount": 2,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
-      "oldPrice": 543089,
-      "newPrice": 532227,
-      "discount": 2,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
-      "oldPrice": 649227,
-      "newPrice": 636242,
-      "discount": 2,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
-    },
-    {
-      "name": "ماکارونی فرمی پروانه ای ساده 500گرمی زر",
-      "oldPrice": 184900,
-      "newPrice": 182663,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-500%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-    },
-    {
       "name": "اسپاگتی 1.4 رشته ای 500 گرمی مانا",
       "oldPrice": 114200,
       "newPrice": 112955,
@@ -1619,44 +1683,12 @@
       "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-4-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
     },
     {
-      "name": "ماکارونی فرمی پنه ریگاته 500 گرمی زر",
-      "oldPrice": 153900,
-      "newPrice": 152269,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D9%87-%D8%B1%DB%8C%DA%AF%D8%A7%D8%AA%D9%87-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
-    },
-    {
-      "name": "ماکارونی پیکولی 500 گرمی زر",
-      "oldPrice": 153900,
-      "newPrice": 152269,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%BE%DB%8C%DA%A9%D9%88%D9%84%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-    },
-    {
-      "name": "ماکارونی فرمی شلز 500 گرمی زر",
-      "oldPrice": 153900,
-      "newPrice": 152269,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B4%D9%84%D8%B2-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-    },
-    {
       "name": "ماکارونی فرمی گرامینیا 500 گرمی زر",
       "oldPrice": 153900,
       "newPrice": 152269,
       "discount": 1,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%D9%86%DB%8C%D8%A7-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-    },
-    {
-      "name": "پاستا فرمی مته ای 500 گرمی زر",
-      "oldPrice": 153900,
-      "newPrice": 152269,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%BE%D8%A7%D8%B3%D8%AA%D8%A7-%D9%81%D8%B1%D9%85%DB%8C-%D9%85%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
     },
     {
       "name": "اسپاگتی 1.2 رشته ای 700 گرمی سمیرا",
@@ -1681,22 +1713,6 @@
       "discount": 1,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
-    },
-    {
-      "name": "اسپاگتی 1.5 رشته ای 700 گرمی زر",
-      "oldPrice": 159500,
-      "newPrice": 157873,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-5-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-    },
-    {
-      "name": "اسپاگتی 1.2 رشته ای 700 گرمی زر",
-      "oldPrice": 159500,
-      "newPrice": 157873,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
     },
     {
       "name": "اسپاگتی 1.2 رشته ای 700 گرمی تک",
@@ -1731,14 +1747,6 @@
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B3%DB%8C%D9%85-%D8%AA%D9%84%D9%81%D9%86%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
     },
     {
-      "name": "اسپاگتی 1.2 رشته ای 500 گرمی زر",
-      "oldPrice": 116300,
-      "newPrice": 115137,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-    },
-    {
       "name": "رشته آشی 500 گرمی زر",
       "oldPrice": 183000,
       "newPrice": 181170,
@@ -1755,20 +1763,36 @@
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B7%D8%B9%D9%85-%DA%AF%D9%88%D8%B4%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
     },
     {
-      "name": "اسپاگتی 1.7 رشته ای 700 گرمی زر",
-      "oldPrice": 159500,
-      "newPrice": 158700,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-7-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-    },
-    {
       "name": "پنیر سفید 400 گرمی پاکبان",
       "oldPrice": 203000,
       "newPrice": 162400,
       "discount": 20,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-400-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%A7%DA%A9%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%AF%D8%A7%D8%B1-%D8%B7%D8%B1%D8%AD-%D8%AC%D8%AF%DB%8C%D8%AF-3350"
+    },
+    {
+      "name": "ماست همزده پر چرب 1800 گرمی سون کاله",
+      "oldPrice": 468000,
+      "newPrice": 374400,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%B3%D9%88%D9%86-%D9%87%D9%85%D8%B2%D8%AF%D9%87-%D9%BE%D8%B1-%DA%86%D8%B1%D8%A8-1800-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "ماست پرچرب 900 گرمی سون کاله",
+      "oldPrice": 239000,
+      "newPrice": 191200,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%B3%D9%88%D9%86-900-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "ماست پرچرب 4 درصد چربی 2700 گرمی سون کاله",
+      "oldPrice": 598000,
+      "newPrice": 478400,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
     },
     {
       "name": "لوبیا قرمز ایرانی 900 گرمی فامیلا",
@@ -1811,124 +1835,100 @@
       "productUrl": "https://shop.okcs.com/products/%D9%84%D9%BE%D9%87-%D9%85%D8%B1%D8%BA%D9%88%D8%A8-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
     },
     {
-      "name": "ماست همزده پر چرب 1800 گرمی سون کاله",
-      "oldPrice": 468000,
-      "newPrice": 424349,
-      "discount": 9,
+      "name": "روغن نیمه جامد حاوی روغن ذرت 5 کیلوگرمی قو",
+      "oldPrice": 2574260,
+      "newPrice": 2316840,
+      "discount": 10,
       "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%B3%D9%88%D9%86-%D9%87%D9%85%D8%B2%D8%AF%D9%87-%D9%BE%D8%B1-%DA%86%D8%B1%D8%A8-1800-%DA%A9%D8%A7%D9%84%D9%87"
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
     },
     {
       "name": "تخم مرغ 30 عددی نوبار",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
     },
     {
       "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
     },
     {
       "name": "تخم مرغ 30 عددی کیارنگ",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
     },
     {
       "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
     },
     {
       "name": "تخم مرغ 30 عددی یامور",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
     },
     {
       "name": "تخم مرغ 30 عددی شقایق سرخه سار",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
     },
     {
       "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
     },
     {
       "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
     },
     {
       "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
     },
     {
       "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
+      "oldPrice": 638000,
+      "newPrice": 605000,
+      "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
     },
     {
       "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
-      "oldPrice": 665000,
-      "newPrice": 609000,
-      "discount": 8,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
-    },
-    {
-      "name": "ماست پرچرب 900 گرمی سون کاله",
-      "oldPrice": 239000,
-      "newPrice": 221292,
-      "discount": 7,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%B3%D9%88%D9%86-900-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-    },
-    {
-      "name": "ماست پرچرب 4 درصد چربی 2700 گرمی سون کاله",
-      "oldPrice": 598000,
-      "newPrice": 561112,
-      "discount": 6,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
-    },
-    {
-      "name": "روغن نیمه جامد حاوی روغن ذرت 5 کیلوگرمی قو",
-      "oldPrice": 2574260,
-      "newPrice": 2445550,
+      "oldPrice": 638000,
+      "newPrice": 605000,
       "discount": 5,
       "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
     },
     {
       "name": "برنج طارم معطر اعلاء 10 کیلوگرمی ساحل کنار",
@@ -2419,28 +2419,60 @@
       "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%A8%D8%B1-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
     },
     {
-      "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
-      "oldPrice": 660000,
-      "newPrice": 429000,
-      "discount": 35,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
-    },
-    {
       "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
       "oldPrice": 620000,
-      "newPrice": 434000,
-      "discount": 30,
+      "newPrice": 372000,
+      "discount": 40,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
     },
     {
+      "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
+      "oldPrice": 660000,
+      "newPrice": 396000,
+      "discount": 40,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
+    },
+    {
       "name": "ناگت مرغ 70 درصد نیمه آماده 1000 گرمی کیمبال",
       "oldPrice": 900000,
-      "newPrice": 630000,
-      "discount": 30,
+      "newPrice": 585000,
+      "discount": 35,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D8%A7%DA%AF%D8%AA-70-%DA%AF%D9%88%D8%B4%D8%AA-%D9%85%D8%B1%D8%BA-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%D9%86%D8%AC%D9%85%D8%AF-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
+    },
+    {
+      "name": "بیسکویت جو طرح خوشه 200 گرمی جمانه",
+      "oldPrice": 125000,
+      "newPrice": 87500,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D8%AC%D9%88-%D8%AE%D9%88%D8%B4%D9%87-200-%DA%AF%D8%B1%D9%85-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+    },
+    {
+      "name": "بیسکویت جو نارگیلی حاوی دانه چیا 165 گرمی جمانه",
+      "oldPrice": 117000,
+      "newPrice": 81900,
+      "discount": 30,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%D8%A6%DB%8C%D8%AA-%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%DB%8C-%D8%AD%D8%A7%D9%88%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%86%DB%8C%D8%A7-165-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+    },
+    {
+      "name": "خمیر دندان کامل دورنگ ژله ای نعنایی 130 گرمی مریدنت",
+      "oldPrice": 208970,
+      "newPrice": 156728,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D8%B1%D9%86%DA%AF-%DA%98%D9%84%D9%87-%D8%A7%DB%8C-%D9%86%D8%B9%D9%86%D8%A7%D8%A6%DB%8C-100%D9%85%DB%8C%D9%84-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
+    },
+    {
+      "name": "کره 50 گرمی کاله",
+      "oldPrice": 68000,
+      "newPrice": 51000,
+      "discount": 25,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%87-50-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
     },
     {
       "name": "تخمه آفتابگردان نمکی رست شده 105 گرمی وی نات",
@@ -2483,28 +2515,12 @@
       "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%85%D8%A7%D8%B3%D8%AA-%D9%85%D9%88%D8%B3%DB%8C%D8%B1-105-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A2%D8%B0%D9%88%D9%82%D9%87"
     },
     {
-      "name": "کروسان فندقی مکس 50 گرمی پچ پچ",
-      "oldPrice": 60000,
-      "newPrice": 45092,
-      "discount": 25,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%D9%81%D9%86%D8%AF%D9%82%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
-    },
-    {
       "name": "اسپری چند منظوره سطوح آشپزخانه فوم 750 گرمی سیف",
       "oldPrice": 461000,
       "newPrice": 360225,
       "discount": 22,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%B1%DB%8C-%DA%86%D9%86%D8%AF-%D9%85%D9%86%D8%B8%D9%88%D8%B1%D9%87-%D8%B3%D8%B7%D9%88%D8%AD-%D8%A2%D8%B4%D9%BE%D8%B2%D8%AE%D8%A7%D9%86%D9%87-%D9%81%D9%88%D9%85-750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%DB%8C%D9%81"
-    },
-    {
-      "name": "خمیر دندان کامل دورنگ ژله ای نعنایی 130 گرمی مریدنت",
-      "oldPrice": 208970,
-      "newPrice": 163481,
-      "discount": 22,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D8%B1%D9%86%DA%AF-%DA%98%D9%84%D9%87-%D8%A7%DB%8C-%D9%86%D8%B9%D9%86%D8%A7%D8%A6%DB%8C-100%D9%85%DB%8C%D9%84-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
     },
     {
       "name": "پنیر سفید یو اف غنی شده با ویتامین 400 گرمی پگاه",
@@ -2523,6 +2539,30 @@
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%AF%D8%A8%D9%87-%D8%A7%DB%8C-2000%DA%AF%D8%B1%D9%85-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D9%BE%DA%AF%D8%A7%D9%87"
     },
     {
+      "name": "شیر بطری پرچرب 1000گرمی کاله",
+      "oldPrice": 179900,
+      "newPrice": 143920,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "شیر بطری کم چرب 1000گرمی کاله",
+      "oldPrice": 179900,
+      "newPrice": 143920,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
+      "name": "کروسان فندقی مکس 50 گرمی پچ پچ",
+      "oldPrice": 60000,
+      "newPrice": 48000,
+      "discount": 20,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%D9%81%D9%86%D8%AF%D9%82%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
+    },
+    {
       "name": "کروسان کاکائویی مکس 50 گرمی پچ پچ",
       "oldPrice": 60000,
       "newPrice": 48000,
@@ -2531,20 +2571,20 @@
       "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88%DB%8C%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
     },
     {
-      "name": "کره 50 گرمی کاله",
-      "oldPrice": 68000,
-      "newPrice": 55590,
-      "discount": 18,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%87-50-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-    },
-    {
       "name": "شیر نایلونی کم چرب 800 گرمی پگاه",
       "oldPrice": 88200,
       "newPrice": 72324,
       "discount": 18,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D9%86%D8%A7%DB%8C%D9%84%D9%88%D9%86%DB%8C-800-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%AF%D8%A7%D9%87"
+    },
+    {
+      "name": "مایع دستشویی صدفی سفید عصاره آلوئه ورا 3750 گرمی اوه",
+      "oldPrice": 856740,
+      "newPrice": 702527,
+      "discount": 18,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D8%AF%D9%81%DB%8C-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%A2%D9%84%D9%88%D8%A6%D9%87-%D9%88%D8%B1%D8%A7-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%D9%87"
     },
     {
       "name": "شامپو بدن کرمی هلو و بادام 400 گرمی اکتیو",
@@ -2563,12 +2603,12 @@
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B1%D9%88%DB%8C%D8%A7%DB%8C-%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85%DB%8C-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
     },
     {
-      "name": "مایع دستشویی صدفی سفید عصاره آلوئه ورا 3750 گرمی اوه",
-      "oldPrice": 856740,
-      "newPrice": 728229,
-      "discount": 15,
+      "name": "دستمال توالت 2 رول 4 لایه فول تایم",
+      "oldPrice": 136700,
+      "newPrice": 112094,
+      "discount": 18,
       "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D8%AF%D9%81%DB%8C-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%A2%D9%84%D9%88%D8%A6%D9%87-%D9%88%D8%B1%D8%A7-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%D9%87"
+      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%81%D9%88%D9%84-%D8%AA%D8%A7%DB%8C%D9%85"
     },
     {
       "name": "پنیر خامه ای بیضی 350 گرمی ویلی کاله",
@@ -2579,6 +2619,14 @@
       "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D8%AE%D8%A7%D9%85%D9%87-%D8%A7%DB%8C-%D9%88%DB%8C%D9%84%DB%8C-350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%DB%8C%D8%B6%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
     },
     {
+      "name": "پنیر لبنه 350 گرمی کاله",
+      "oldPrice": 246000,
+      "newPrice": 209100,
+      "discount": 15,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%84%D8%A8%D9%86%D9%87-350-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+    },
+    {
       "name": "شامپو سیر 450 گرمی پرژک",
       "oldPrice": 235340,
       "newPrice": 200039,
@@ -2587,60 +2635,12 @@
       "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B3%DB%8C%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
     },
     {
-      "name": "پنیر لبنه 350 گرمی کاله",
-      "oldPrice": 246000,
-      "newPrice": 211816,
-      "discount": 14,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%84%D8%A8%D9%86%D9%87-350-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-    },
-    {
       "name": "پوشک بچه سایز 3 متوسط 38 عددی مای بی بی",
       "oldPrice": 950000,
       "newPrice": 836000,
       "discount": 12,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B23-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-38%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
-    },
-    {
-      "name": "بیسکویت جو طرح خوشه 200 گرمی جمانه",
-      "oldPrice": 125000,
-      "newPrice": 110938,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D8%AC%D9%88-%D8%AE%D9%88%D8%B4%D9%87-200-%DA%AF%D8%B1%D9%85-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
-    },
-    {
-      "name": "بیسکویت جو نارگیلی حاوی دانه چیا 165 گرمی جمانه",
-      "oldPrice": 117000,
-      "newPrice": 103838,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%D8%A6%DB%8C%D8%AA-%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%DB%8C-%D8%AD%D8%A7%D9%88%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%86%DB%8C%D8%A7-165-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
-    },
-    {
-      "name": "دستمال توالت 2 رول 4 لایه فول تایم",
-      "oldPrice": 136700,
-      "newPrice": 123030,
-      "discount": 10,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%81%D9%88%D9%84-%D8%AA%D8%A7%DB%8C%D9%85"
-    },
-    {
-      "name": "شیر بطری کم چرب 1000گرمی کاله",
-      "oldPrice": 179900,
-      "newPrice": 169547,
-      "discount": 6,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-    },
-    {
-      "name": "شیر بطری پرچرب 1000گرمی کاله",
-      "oldPrice": 179900,
-      "newPrice": 178101,
-      "discount": 1,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
     },
     {
       "name": "دستمال مرطوب پاک کننده آرایش 20 عددی لوسین",
@@ -11316,6 +11316,62 @@
           "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B1%D8%B2%D9%85%D8%A7%D8%B1%DB%8C-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
         },
         {
+          "name": "ماءالشعیر کلاسیک 1 لیتری دلستر",
+          "oldPrice": 145000,
+          "newPrice": 101500,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
+        },
+        {
+          "name": "ماءالشعیر لیمویی پت 1 لیتری دلستر",
+          "oldPrice": 139500,
+          "newPrice": 97650,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "ماءالشعیر هلو 1 لیتری دلستر",
+          "oldPrice": 139500,
+          "newPrice": 97650,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-1000-%D9%85%DB%8C%D9%84%DB%8C-%D9%87%D9%84%D9%88-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "ماءالشعیر استوایی 1 لیتری دلستر بهنوش",
+          "oldPrice": 139500,
+          "newPrice": 97650,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1000-%D9%85%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "دلستر استوایی 1.5 لیتری بهنوش",
+          "oldPrice": 169500,
+          "newPrice": 118650,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
+        },
+        {
+          "name": "ماءالشعیر لیمویی 1.5 لیتری دلستر",
+          "oldPrice": 169500,
+          "newPrice": 118650,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
+          "name": "ماءالشعیر هلو 1.5 لیتری دلستر",
+          "oldPrice": 169500,
+          "newPrice": 118650,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%87%D9%84%D9%881500%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
           "name": "نوشابه لیموناد شیشه 280 سی سی زمزم",
           "oldPrice": 71500,
           "newPrice": 53625,
@@ -11332,22 +11388,6 @@
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D9%84%DB%8C%D9%85%D9%88%D9%86%D8%A7%D8%AF-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B2%D9%85%D8%B2%D9%85"
         },
         {
-          "name": "شربت آلبالو 1800گرمی موریس سان استار",
-          "oldPrice": 820000,
-          "newPrice": 615000,
-          "discount": 25,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-        },
-        {
-          "name": "شربت آناناس 1800گرمی موریس سان استار",
-          "oldPrice": 920000,
-          "newPrice": 690000,
-          "discount": 25,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-        },
-        {
           "name": "نکتار آناناس 200 سی سی ساندیس",
           "oldPrice": 40000,
           "newPrice": 31900,
@@ -11356,12 +11396,28 @@
           "productUrl": "https://shop.okcs.com/products/%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3"
         },
         {
+          "name": "نوشابه 1.5 لیتری کوکاکولا",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
+        },
+        {
           "name": "نوشابه پرتقالی 1.5 لیتری فانتا",
           "oldPrice": 140400,
           "newPrice": 112320,
           "discount": 20,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84%DB%8C-%D9%81%D8%A7%D9%86%D8%AA%D8%A7"
+        },
+        {
+          "name": "نوشابه خانواده 2250 سی سی کوکاکولا",
+          "oldPrice": 189800,
+          "newPrice": 151840,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-2250-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
         },
         {
           "name": "نوشابه 1.5 لیتری اسپرایت",
@@ -11412,6 +11468,14 @@
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%D9%84%DB%8C%D9%85%D9%88-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%87%DB%8C-%D8%AF%DB%8C"
         },
         {
+          "name": "نوشابه 1.5 لیتری کوکاکولا زیرو",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88"
+        },
+        {
           "name": "ماالشعیر استوایی 1 لیتری هی دی",
           "oldPrice": 143900,
           "newPrice": 115120,
@@ -11444,12 +11508,36 @@
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D8%A7%D9%86%D8%A7%D8%AF%D8%A7-%D8%AF%D8%B1%D8%A7%DB%8C"
         },
         {
+          "name": "شربت پرتقال 1800گرمی موریس سان استار",
+          "oldPrice": 820000,
+          "newPrice": 656000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%841800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "شربت آلبالو 1800گرمی موریس سان استار",
+          "oldPrice": 820000,
+          "newPrice": 656000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%84%D8%A8%D8%A7%D9%84%D9%88-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
           "name": "آبمیوه انبه 200 سی سی سان استار",
           "oldPrice": 65000,
           "newPrice": 52000,
           "discount": 20,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-%D8%A7%D9%86%D8%A8%D9%87-200-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
+        },
+        {
+          "name": "شربت آناناس 1800گرمی موریس سان استار",
+          "oldPrice": 920000,
+          "newPrice": 736000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%A2%D9%86%D8%A7%D9%86%D8%A7%D8%B3-1800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
         },
         {
           "name": "آبمیوه آلبالو 1 لیتری سان استار",
@@ -11500,22 +11588,6 @@
           "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C-%D8%AF%D8%B3%D8%A7%D9%86%DB%8C-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
         },
         {
-          "name": "نوشابه 1.5 لیتری کوکاکولا",
-          "oldPrice": 140400,
-          "newPrice": 119340,
-          "discount": 15,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-1500-%D8%B3%DB%8C-%D8%B3%DB%8C"
-        },
-        {
-          "name": "نوشابه خانواده 2250 سی سی کوکاکولا",
-          "oldPrice": 189800,
-          "newPrice": 161330,
-          "discount": 15,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-2250-%D8%B3%DB%8C-%D8%B3%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
-        },
-        {
           "name": "نوشابه کولا 300 سی سی پت کوکاکولا",
           "oldPrice": 63250,
           "newPrice": 53763,
@@ -11540,14 +11612,6 @@
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-%DA%A9%D9%88%DA%A9%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88-300-%D9%BE%D8%AA-%DA%A9%D9%88%DA%A9%D8%A7-%DA%A9%D9%88%D9%84%D8%A7"
         },
         {
-          "name": "نوشابه 1.5 لیتری کوکاکولا زیرو",
-          "oldPrice": 140400,
-          "newPrice": 119340,
-          "discount": 15,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-1-5-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7-%D8%B2%DB%8C%D8%B1%D9%88"
-        },
-        {
           "name": "نوشابه 330 سی سی قوطی کوکاکولا زیرو",
           "oldPrice": 107000,
           "newPrice": 90950,
@@ -11564,14 +11628,6 @@
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%B4%D8%A7%D8%A8%D9%87-250-%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C-%DA%A9%D9%88%DA%A9%D8%A7%DA%A9%D9%88%D9%84%D8%A7"
         },
         {
-          "name": "شربت پرتقال 1800گرمی موریس سان استار",
-          "oldPrice": 820000,
-          "newPrice": 697000,
-          "discount": 15,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%841800%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-        },
-        {
           "name": "شربت شیشه آلبالو 780 گرمی موریس سان استار",
           "oldPrice": 420000,
           "newPrice": 357000,
@@ -11586,62 +11642,6 @@
           "discount": 15,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%B1%D8%A8%D8%AA-%D8%B4%DB%8C%D8%B4%D9%87-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-780-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%88%D8%B1%DB%8C%D8%B3-%D8%B3%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1"
-        },
-        {
-          "name": "ماءالشعیر کلاسیک 1 لیتری دلستر",
-          "oldPrice": 145000,
-          "newPrice": 128688,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-cc-%D9%85%D8%A7%D8%A1%D8%A7%D9%84%D8%B4%D8%B9%DB%8C%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-1000"
-        },
-        {
-          "name": "ماءالشعیر لیمویی پت 1 لیتری دلستر",
-          "oldPrice": 139500,
-          "newPrice": 123806,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-%D9%BE%D8%AA-%DB%8C%DA%A9-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-        },
-        {
-          "name": "ماءالشعیر هلو 1 لیتری دلستر",
-          "oldPrice": 139500,
-          "newPrice": 123806,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-1000-%D9%85%DB%8C%D9%84%DB%8C-%D9%87%D9%84%D9%88-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-        },
-        {
-          "name": "ماءالشعیر استوایی 1 لیتری دلستر بهنوش",
-          "oldPrice": 139500,
-          "newPrice": 123806,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1000-%D9%85%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-        },
-        {
-          "name": "دلستر استوایی 1.5 لیتری بهنوش",
-          "oldPrice": 169500,
-          "newPrice": 150431,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA%D9%88%D8%A7%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C-%D8%A8%D9%87%D9%86%D9%88%D8%B4"
-        },
-        {
-          "name": "ماءالشعیر لیمویی 1.5 لیتری دلستر",
-          "oldPrice": 169500,
-          "newPrice": 150431,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%84%DB%8C%D9%85%D9%88%DB%8C%DB%8C-1500%D8%B3%DB%8C-%D8%B3%DB%8C"
-        },
-        {
-          "name": "ماءالشعیر هلو 1.5 لیتری دلستر",
-          "oldPrice": 169500,
-          "newPrice": 150431,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D9%84%D8%B3%D8%AA%D8%B1-%D9%87%D9%84%D9%881500%D8%B3%DB%8C-%D8%B3%DB%8C"
         },
         {
           "name": "آبمیوه گازدار انگور قرمز 1 لیتری تاک",
@@ -12036,6 +12036,78 @@
           "productUrl": "https://shop.okcs.com/products/%D8%A2%D8%A8-%D8%A2%D8%B4%D8%A7%D9%85%DB%8C%D8%AF%D9%86%DB%8C600-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D9%84%D8%A7%D9%88%D8%B1%DA%98%DB%8C"
         },
         {
+          "name": "اسپاگتی 1.5 رشته ای 700 گرمی زر",
+          "oldPrice": 159500,
+          "newPrice": 135575,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-5-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "اسپاگتی 1.7 رشته ای 700 گرمی زر",
+          "oldPrice": 159500,
+          "newPrice": 135575,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-7-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "ماکارونی فرمی پنه ریگاته 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 130815,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D9%87-%D8%B1%DB%8C%DA%AF%D8%A7%D8%AA%D9%87-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+        },
+        {
+          "name": "ماکارونی پیکولی 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 130815,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%BE%DB%8C%DA%A9%D9%88%D9%84%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "ماکارونی فرمی شلز 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 130815,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B4%D9%84%D8%B2-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "ماکارونی فرمی پروانه ای ساده 500گرمی زر",
+          "oldPrice": 184900,
+          "newPrice": 157165,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-500%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "اسپاگتی 1.2 رشته ای 500 گرمی زر",
+          "oldPrice": 116300,
+          "newPrice": 98855,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "اسپاگتی 1.2 رشته ای 700 گرمی زر",
+          "oldPrice": 159500,
+          "newPrice": 135575,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
+        },
+        {
+          "name": "پاستا فرمی مته ای 500 گرمی زر",
+          "oldPrice": 153900,
+          "newPrice": 130815,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D8%A7%D8%B3%D8%AA%D8%A7-%D9%81%D8%B1%D9%85%DB%8C-%D9%85%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
+        },
+        {
           "name": "قند 5 کیلوگرمی فردوس",
           "oldPrice": 1000000,
           "newPrice": 867900,
@@ -12068,6 +12140,38 @@
           "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B3%D9%84%D9%81%D9%88%D9%86%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
         },
         {
+          "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
+          "oldPrice": 361273,
+          "newPrice": 332371,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
+          "oldPrice": 361273,
+          "newPrice": 332371,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
+          "oldPrice": 2112790,
+          "newPrice": 1943770,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
+          "oldPrice": 2112790,
+          "newPrice": 1943770,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
           "name": "نودل قارچ و پنیر 75 گرمی الیت",
           "oldPrice": 82000,
           "newPrice": 75850,
@@ -12082,22 +12186,6 @@
           "discount": 7,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-        },
-        {
-          "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
-          "oldPrice": 361273,
-          "newPrice": 339597,
-          "discount": 6,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
-          "oldPrice": 361273,
-          "newPrice": 339597,
-          "discount": 6,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
         },
         {
           "name": "نودل سبزیجات 75 گرمی الیت",
@@ -12132,20 +12220,52 @@
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
         },
         {
-          "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
-          "oldPrice": 2112790,
-          "newPrice": 2007150,
+          "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
+          "oldPrice": 334986,
+          "newPrice": 318237,
           "discount": 5,
           "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
         },
         {
-          "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
-          "oldPrice": 2112790,
-          "newPrice": 2007150,
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
+          "oldPrice": 543089,
+          "newPrice": 515935,
           "discount": 5,
           "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
+          "oldPrice": 724497,
+          "newPrice": 688272,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
+          "oldPrice": 334986,
+          "newPrice": 318237,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
+          "oldPrice": 543089,
+          "newPrice": 515935,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
+          "oldPrice": 649227,
+          "newPrice": 616766,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
         },
         {
           "name": "نودل مرغ 75 گرمی جهان",
@@ -12188,62 +12308,6 @@
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B2%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%B4%D9%81%D8%A7%D9%81-%D9%84%D8%A7%DB%8C%D8%AA-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA"
         },
         {
-          "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
-          "oldPrice": 334986,
-          "newPrice": 328286,
-          "discount": 2,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
-          "oldPrice": 543089,
-          "newPrice": 532227,
-          "discount": 2,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
-          "oldPrice": 724497,
-          "newPrice": 710007,
-          "discount": 2,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
-          "oldPrice": 334986,
-          "newPrice": 328286,
-          "discount": 2,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
-          "oldPrice": 543089,
-          "newPrice": 532227,
-          "discount": 2,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
-          "oldPrice": 649227,
-          "newPrice": 636242,
-          "discount": 2,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
-        },
-        {
-          "name": "ماکارونی فرمی پروانه ای ساده 500گرمی زر",
-          "oldPrice": 184900,
-          "newPrice": 182663,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-500%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-        },
-        {
           "name": "اسپاگتی 1.4 رشته ای 500 گرمی مانا",
           "oldPrice": 114200,
           "newPrice": 112955,
@@ -12252,44 +12316,12 @@
           "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-4-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
         },
         {
-          "name": "ماکارونی فرمی پنه ریگاته 500 گرمی زر",
-          "oldPrice": 153900,
-          "newPrice": 152269,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D9%BE%D9%86%D9%87-%D8%B1%DB%8C%DA%AF%D8%A7%D8%AA%D9%87-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
-        },
-        {
-          "name": "ماکارونی پیکولی 500 گرمی زر",
-          "oldPrice": 153900,
-          "newPrice": 152269,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%BE%DB%8C%DA%A9%D9%88%D9%84%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-        },
-        {
-          "name": "ماکارونی فرمی شلز 500 گرمی زر",
-          "oldPrice": 153900,
-          "newPrice": 152269,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B4%D9%84%D8%B2-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-        },
-        {
           "name": "ماکارونی فرمی گرامینیا 500 گرمی زر",
           "oldPrice": 153900,
           "newPrice": 152269,
           "discount": 1,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%D9%86%DB%8C%D8%A7-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-        },
-        {
-          "name": "پاستا فرمی مته ای 500 گرمی زر",
-          "oldPrice": 153900,
-          "newPrice": 152269,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%BE%D8%A7%D8%B3%D8%AA%D8%A7-%D9%81%D8%B1%D9%85%DB%8C-%D9%85%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86"
         },
         {
           "name": "اسپاگتی 1.2 رشته ای 700 گرمی سمیرا",
@@ -12314,22 +12346,6 @@
           "discount": 1,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
-        },
-        {
-          "name": "اسپاگتی 1.5 رشته ای 700 گرمی زر",
-          "oldPrice": 159500,
-          "newPrice": 157873,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-5-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-        },
-        {
-          "name": "اسپاگتی 1.2 رشته ای 700 گرمی زر",
-          "oldPrice": 159500,
-          "newPrice": 157873,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
         },
         {
           "name": "اسپاگتی 1.2 رشته ای 700 گرمی تک",
@@ -12364,14 +12380,6 @@
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DA%A9%D8%A7%D8%B1%D9%88%D9%86%DB%8C-%D9%81%D8%B1%D9%85%DB%8C-%D8%B3%DB%8C%D9%85-%D8%AA%D9%84%D9%81%D9%86%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%A7"
         },
         {
-          "name": "اسپاگتی 1.2 رشته ای 500 گرمی زر",
-          "oldPrice": 116300,
-          "newPrice": 115137,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-2-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-        },
-        {
           "name": "رشته آشی 500 گرمی زر",
           "oldPrice": 183000,
           "newPrice": 181170,
@@ -12388,20 +12396,36 @@
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B7%D8%B9%D9%85-%DA%AF%D9%88%D8%B4%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
         },
         {
-          "name": "اسپاگتی 1.7 رشته ای 700 گرمی زر",
-          "oldPrice": 159500,
-          "newPrice": 158700,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%A7%DA%AF%D8%AA%DB%8C-1-7-%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B2%D8%B1"
-        },
-        {
           "name": "پنیر سفید 400 گرمی پاکبان",
           "oldPrice": 203000,
           "newPrice": 162400,
           "discount": 20,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-400-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%A7%DA%A9%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%AF%D8%A7%D8%B1-%D8%B7%D8%B1%D8%AD-%D8%AC%D8%AF%DB%8C%D8%AF-3350"
+        },
+        {
+          "name": "ماست همزده پر چرب 1800 گرمی سون کاله",
+          "oldPrice": 468000,
+          "newPrice": 374400,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%B3%D9%88%D9%86-%D9%87%D9%85%D8%B2%D8%AF%D9%87-%D9%BE%D8%B1-%DA%86%D8%B1%D8%A8-1800-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "ماست پرچرب 900 گرمی سون کاله",
+          "oldPrice": 239000,
+          "newPrice": 191200,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%B3%D9%88%D9%86-900-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "ماست پرچرب 4 درصد چربی 2700 گرمی سون کاله",
+          "oldPrice": 598000,
+          "newPrice": 478400,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
         },
         {
           "name": "لوبیا قرمز ایرانی 900 گرمی فامیلا",
@@ -12444,124 +12468,100 @@
           "productUrl": "https://shop.okcs.com/products/%D9%84%D9%BE%D9%87-%D9%85%D8%B1%D8%BA%D9%88%D8%A8-900-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
         },
         {
-          "name": "ماست همزده پر چرب 1800 گرمی سون کاله",
-          "oldPrice": 468000,
-          "newPrice": 424349,
-          "discount": 9,
+          "name": "روغن نیمه جامد حاوی روغن ذرت 5 کیلوگرمی قو",
+          "oldPrice": 2574260,
+          "newPrice": 2316840,
+          "discount": 10,
           "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%B3%D9%88%D9%86-%D9%87%D9%85%D8%B2%D8%AF%D9%87-%D9%BE%D8%B1-%DA%86%D8%B1%D8%A8-1800-%DA%A9%D8%A7%D9%84%D9%87"
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
         },
         {
           "name": "تخم مرغ 30 عددی نوبار",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
         },
         {
           "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
         },
         {
           "name": "تخم مرغ 30 عددی کیارنگ",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
         },
         {
           "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
         },
         {
           "name": "تخم مرغ 30 عددی یامور",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
         },
         {
           "name": "تخم مرغ 30 عددی شقایق سرخه سار",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
         },
         {
           "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
         },
         {
           "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
         },
         {
           "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
         },
         {
           "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
+          "oldPrice": 638000,
+          "newPrice": 605000,
+          "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
         },
         {
           "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
-          "oldPrice": 665000,
-          "newPrice": 609000,
-          "discount": 8,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
-        },
-        {
-          "name": "ماست پرچرب 900 گرمی سون کاله",
-          "oldPrice": 239000,
-          "newPrice": 221292,
-          "discount": 7,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%B3%D9%88%D9%86-900-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-        },
-        {
-          "name": "ماست پرچرب 4 درصد چربی 2700 گرمی سون کاله",
-          "oldPrice": 598000,
-          "newPrice": 561112,
-          "discount": 6,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
-        },
-        {
-          "name": "روغن نیمه جامد حاوی روغن ذرت 5 کیلوگرمی قو",
-          "oldPrice": 2574260,
-          "newPrice": 2445550,
+          "oldPrice": 638000,
+          "newPrice": 605000,
           "discount": 5,
           "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
         },
         {
           "name": "برنج طارم معطر اعلاء 10 کیلوگرمی ساحل کنار",
@@ -13052,28 +13052,60 @@
           "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-2-%D8%B1%D9%88%D9%84-3-%D9%84%D8%A7%DB%8C%D9%87-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%A8%D8%B1-%DA%A9%D9%84%DB%8C%D9%86-%D8%A2%D9%BE"
         },
         {
-          "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
-          "oldPrice": 660000,
-          "newPrice": 429000,
-          "discount": 35,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
-        },
-        {
           "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
           "oldPrice": 620000,
-          "newPrice": 434000,
-          "discount": 30,
+          "newPrice": 372000,
+          "discount": 40,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
         },
         {
+          "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
+          "oldPrice": 660000,
+          "newPrice": 396000,
+          "discount": 40,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
+        },
+        {
           "name": "ناگت مرغ 70 درصد نیمه آماده 1000 گرمی کیمبال",
           "oldPrice": 900000,
-          "newPrice": 630000,
-          "discount": 30,
+          "newPrice": 585000,
+          "discount": 35,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D8%A7%DA%AF%D8%AA-70-%DA%AF%D9%88%D8%B4%D8%AA-%D9%85%D8%B1%D8%BA-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%D9%86%D8%AC%D9%85%D8%AF-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
+        },
+        {
+          "name": "بیسکویت جو طرح خوشه 200 گرمی جمانه",
+          "oldPrice": 125000,
+          "newPrice": 87500,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D8%AC%D9%88-%D8%AE%D9%88%D8%B4%D9%87-200-%DA%AF%D8%B1%D9%85-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+        },
+        {
+          "name": "بیسکویت جو نارگیلی حاوی دانه چیا 165 گرمی جمانه",
+          "oldPrice": 117000,
+          "newPrice": 81900,
+          "discount": 30,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%D8%A6%DB%8C%D8%AA-%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%DB%8C-%D8%AD%D8%A7%D9%88%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%86%DB%8C%D8%A7-165-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
+        },
+        {
+          "name": "خمیر دندان کامل دورنگ ژله ای نعنایی 130 گرمی مریدنت",
+          "oldPrice": 208970,
+          "newPrice": 156728,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D8%B1%D9%86%DA%AF-%DA%98%D9%84%D9%87-%D8%A7%DB%8C-%D9%86%D8%B9%D9%86%D8%A7%D8%A6%DB%8C-100%D9%85%DB%8C%D9%84-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
+        },
+        {
+          "name": "کره 50 گرمی کاله",
+          "oldPrice": 68000,
+          "newPrice": 51000,
+          "discount": 25,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%87-50-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
         },
         {
           "name": "تخمه آفتابگردان نمکی رست شده 105 گرمی وی نات",
@@ -13116,28 +13148,12 @@
           "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B7%D8%B9%D9%85-%D9%85%D8%A7%D8%B3%D8%AA-%D9%85%D9%88%D8%B3%DB%8C%D8%B1-105-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A2%D8%B0%D9%88%D9%82%D9%87"
         },
         {
-          "name": "کروسان فندقی مکس 50 گرمی پچ پچ",
-          "oldPrice": 60000,
-          "newPrice": 45092,
-          "discount": 25,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%D9%81%D9%86%D8%AF%D9%82%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
-        },
-        {
           "name": "اسپری چند منظوره سطوح آشپزخانه فوم 750 گرمی سیف",
           "oldPrice": 461000,
           "newPrice": 360225,
           "discount": 22,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%A7%D8%B3%D9%BE%D8%B1%DB%8C-%DA%86%D9%86%D8%AF-%D9%85%D9%86%D8%B8%D9%88%D8%B1%D9%87-%D8%B3%D8%B7%D9%88%D8%AD-%D8%A2%D8%B4%D9%BE%D8%B2%D8%AE%D8%A7%D9%86%D9%87-%D9%81%D9%88%D9%85-750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%DB%8C%D9%81"
-        },
-        {
-          "name": "خمیر دندان کامل دورنگ ژله ای نعنایی 130 گرمی مریدنت",
-          "oldPrice": 208970,
-          "newPrice": 163481,
-          "discount": 22,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AE%D9%85%DB%8C%D8%B1-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D8%B1%D9%86%DA%AF-%DA%98%D9%84%D9%87-%D8%A7%DB%8C-%D9%86%D8%B9%D9%86%D8%A7%D8%A6%DB%8C-100%D9%85%DB%8C%D9%84-%D9%85%D8%B1%DB%8C%D8%AF%D9%86%D8%AA"
         },
         {
           "name": "پنیر سفید یو اف غنی شده با ویتامین 400 گرمی پگاه",
@@ -13156,6 +13172,30 @@
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-%D8%AF%D8%A8%D9%87-%D8%A7%DB%8C-2000%DA%AF%D8%B1%D9%85-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D9%BE%DA%AF%D8%A7%D9%87"
         },
         {
+          "name": "شیر بطری پرچرب 1000گرمی کاله",
+          "oldPrice": 179900,
+          "newPrice": 143920,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "شیر بطری کم چرب 1000گرمی کاله",
+          "oldPrice": 179900,
+          "newPrice": 143920,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
+          "name": "کروسان فندقی مکس 50 گرمی پچ پچ",
+          "oldPrice": 60000,
+          "newPrice": 48000,
+          "discount": 20,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%D9%81%D9%86%D8%AF%D9%82%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
+        },
+        {
           "name": "کروسان کاکائویی مکس 50 گرمی پچ پچ",
           "oldPrice": 60000,
           "newPrice": 48000,
@@ -13164,20 +13204,20 @@
           "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%86-%DA%A9%D8%A7%DA%A9%D8%A7%D8%A6%D9%88%DB%8C%DB%8C-%D9%85%DA%A9%D8%B3-50-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%86-%D9%BE%DA%86"
         },
         {
-          "name": "کره 50 گرمی کاله",
-          "oldPrice": 68000,
-          "newPrice": 55590,
-          "discount": 18,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%DA%A9%D8%B1%D9%87-50-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-        },
-        {
           "name": "شیر نایلونی کم چرب 800 گرمی پگاه",
           "oldPrice": 88200,
           "newPrice": 72324,
           "discount": 18,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D9%86%D8%A7%DB%8C%D9%84%D9%88%D9%86%DB%8C-800-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%DA%AF%D8%A7%D9%87"
+        },
+        {
+          "name": "مایع دستشویی صدفی سفید عصاره آلوئه ورا 3750 گرمی اوه",
+          "oldPrice": 856740,
+          "newPrice": 702527,
+          "discount": 18,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D8%AF%D9%81%DB%8C-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%A2%D9%84%D9%88%D8%A6%D9%87-%D9%88%D8%B1%D8%A7-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%D9%87"
         },
         {
           "name": "شامپو بدن کرمی هلو و بادام 400 گرمی اکتیو",
@@ -13196,12 +13236,12 @@
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B1%D9%88%DB%8C%D8%A7%DB%8C-%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85%DB%8C-%D8%A8%D9%86%D9%81%D8%B4-2500-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%DA%A9%D8%AA%DB%8C%D9%88"
         },
         {
-          "name": "مایع دستشویی صدفی سفید عصاره آلوئه ورا 3750 گرمی اوه",
-          "oldPrice": 856740,
-          "newPrice": 728229,
-          "discount": 15,
+          "name": "دستمال توالت 2 رول 4 لایه فول تایم",
+          "oldPrice": 136700,
+          "newPrice": 112094,
+          "discount": 18,
           "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%D8%B4%D9%88%DB%8C%DB%8C-%D8%B5%D8%AF%D9%81%DB%8C-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%A2%D9%84%D9%88%D8%A6%D9%87-%D9%88%D8%B1%D8%A7-3750-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%D9%87"
+          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%81%D9%88%D9%84-%D8%AA%D8%A7%DB%8C%D9%85"
         },
         {
           "name": "پنیر خامه ای بیضی 350 گرمی ویلی کاله",
@@ -13212,6 +13252,14 @@
           "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D8%AE%D8%A7%D9%85%D9%87-%D8%A7%DB%8C-%D9%88%DB%8C%D9%84%DB%8C-350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%DB%8C%D8%B6%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
         },
         {
+          "name": "پنیر لبنه 350 گرمی کاله",
+          "oldPrice": 246000,
+          "newPrice": 209100,
+          "discount": 15,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%84%D8%A8%D9%86%D9%87-350-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
+        },
+        {
           "name": "شامپو سیر 450 گرمی پرژک",
           "oldPrice": 235340,
           "newPrice": 200039,
@@ -13220,67 +13268,19 @@
           "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B3%DB%8C%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
         },
         {
-          "name": "پنیر لبنه 350 گرمی کاله",
-          "oldPrice": 246000,
-          "newPrice": 211816,
-          "discount": 14,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%84%D8%A8%D9%86%D9%87-350-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-        },
-        {
           "name": "پوشک بچه سایز 3 متوسط 38 عددی مای بی بی",
           "oldPrice": 950000,
           "newPrice": 836000,
           "discount": 12,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%B4%DA%A9-%D8%A8%DA%86%D9%87-%D8%B3%D8%A7%DB%8C%D8%B23-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-38%D8%B9%D8%AF%D8%AF%DB%8C-%D9%85%D8%A7%DB%8C-%D8%A8%DB%8C-%D8%A8%DB%8C"
-        },
-        {
-          "name": "بیسکویت جو طرح خوشه 200 گرمی جمانه",
-          "oldPrice": 125000,
-          "newPrice": 110938,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%DB%8C%D8%AA-%D8%AC%D9%88-%D8%AE%D9%88%D8%B4%D9%87-200-%DA%AF%D8%B1%D9%85-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
-        },
-        {
-          "name": "بیسکویت جو نارگیلی حاوی دانه چیا 165 گرمی جمانه",
-          "oldPrice": 117000,
-          "newPrice": 103838,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%A8%DB%8C%D8%B3%DA%A9%D9%88%D8%A6%DB%8C%D8%AA-%D9%86%D8%A7%D8%B1%DA%AF%DB%8C%D9%84%DB%8C-%D8%AD%D8%A7%D9%88%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%86%DB%8C%D8%A7-165-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%85%D8%A7%D9%86%D9%87"
-        },
-        {
-          "name": "دستمال توالت 2 رول 4 لایه فول تایم",
-          "oldPrice": 136700,
-          "newPrice": 123030,
-          "discount": 10,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%84%D8%AA-4-%D9%84%D8%A7%DB%8C%D9%87-2-%D8%B1%D9%88%D9%84-%D9%81%D9%88%D9%84-%D8%AA%D8%A7%DB%8C%D9%85"
-        },
-        {
-          "name": "شیر بطری کم چرب 1000گرمی کاله",
-          "oldPrice": 179900,
-          "newPrice": 169547,
-          "discount": 6,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%DA%A9%D9%85-%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
-        },
-        {
-          "name": "شیر بطری پرچرب 1000گرمی کاله",
-          "oldPrice": 179900,
-          "newPrice": 178101,
-          "discount": 1,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D8%B1%D8%A8-%D8%A8%D8%B7%D8%B1%DB%8C-1000-%DA%AF%D8%B1%D9%85%DB%8C-%DA%A9%D8%A7%D9%84%D9%87"
         }
       ],
       "count": 330,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-06T01:41:01.171211+00:00",
-      "startedAt": "2026-12-06T01:39:16.726081+00:00"
+      "updatedAt": "2026-12-06T09:20:47.743900+00:00",
+      "startedAt": "2026-12-06T09:18:45.444763+00:00"
     },
     "shahrvand": {
       "ok": false,
@@ -21321,7 +21321,7 @@
       "partial": false,
       "count": 330,
       "pages": 37,
-      "updatedAt": "2026-12-06T01:41:01.171211+00:00",
+      "updatedAt": "2026-12-06T09:20:47.743900+00:00",
       "error": ""
     },
     "shahrvand": {
