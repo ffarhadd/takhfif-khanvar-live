@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:03:05.077551+00:00",
+  "updatedAt": "2026-12-06T00:03:40.381409+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -21298,6 +21298,21 @@
       "error": "",
       "updatedAt": "2026-12-06T00:03:04.799290+00:00",
       "startedAt": "2026-12-06T00:02:39.507676+00:00"
+    },
+    "etka": {
+      "ok": false,
+      "partial": true,
+      "store": "etka",
+      "storeName": "اتکا",
+      "pages": 0,
+      "products": [],
+      "count": 0,
+      "errors": [
+        "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7000c5882090>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))"
+      ],
+      "error": "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7000c5882090>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))",
+      "updatedAt": "2026-12-06T00:03:40.089167+00:00",
+      "startedAt": "2026-12-06T00:03:14.679132+00:00"
     }
   },
   "summary": {
@@ -21327,11 +21342,11 @@
     },
     "etka": {
       "ok": false,
-      "partial": false,
+      "partial": true,
       "count": 0,
       "pages": 0,
-      "updatedAt": null,
-      "error": ""
+      "updatedAt": "2026-12-06T00:03:40.089167+00:00",
+      "error": "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7000c5882090>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))"
     }
   }
 }
