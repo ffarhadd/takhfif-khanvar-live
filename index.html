@@ -960,7 +960,7 @@ function updateProgress(){
   el("pageCount").textContent = "تعداد صفحات بررسی‌شده: " + fa(state.pagesChecked);
   el("productCount").textContent = "تعداد کالاهای نمایش‌داده‌شده: " + fa(total);
 }
-var COLLECTION_WORKER_URL = "YOUR_CLOUDFLARE_WORKER_URL/run";
+var COLLECTION_WORKER_URL = "https://takhfif-khanvar-trigger.ffarhadd.workers.dev/run";
 var turnstileToken = "";
 window.onTurnstileSuccess = function(token){ turnstileToken = token || ""; };
 window.onTurnstileExpired = function(){ turnstileToken = ""; };
