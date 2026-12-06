@@ -62,7 +62,22 @@ jobs:
         with:
           name: github-pages-ofogh
           path: '.'
-          include-hidden-files: true
+      - name: بررسی آماده‌شدن نسخه افق کوروش
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'ofogh') }}
+        env:
+          EXPECTED_ARTIFACT: github-pages-ofogh
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[].name' | grep -Fxq "${EXPECTED_ARTIFACT}"; then
+              echo "Artifact ${EXPECTED_ARTIFACT} is visible to the GitHub API."
+              exit 0
+            fi
+            echo "Waiting for ${EXPECTED_ARTIFACT} to become visible (attempt ${attempt}/12)..."
+            sleep 5
+          done
+          echo "::error::Artifact ${EXPECTED_ARTIFACT} did not become visible in the GitHub API within 60 seconds."
+          exit 1
       - name: انتشار پس از افق کوروش
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'ofogh') }}
         uses: actions/deploy-pages@v4
@@ -80,7 +95,22 @@ jobs:
         with:
           name: github-pages-shahrvand
           path: '.'
-          include-hidden-files: true
+      - name: بررسی آماده‌شدن نسخه شهروند
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'shahrvand') }}
+        env:
+          EXPECTED_ARTIFACT: github-pages-shahrvand
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[].name' | grep -Fxq "${EXPECTED_ARTIFACT}"; then
+              echo "Artifact ${EXPECTED_ARTIFACT} is visible to the GitHub API."
+              exit 0
+            fi
+            echo "Waiting for ${EXPECTED_ARTIFACT} to become visible (attempt ${attempt}/12)..."
+            sleep 5
+          done
+          echo "::error::Artifact ${EXPECTED_ARTIFACT} did not become visible in the GitHub API within 60 seconds."
+          exit 1
       - name: انتشار پس از شهروند
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'shahrvand') }}
         uses: actions/deploy-pages@v4
@@ -99,7 +129,22 @@ jobs:
         with:
           name: github-pages-okala
           path: '.'
-          include-hidden-files: true
+      - name: بررسی آماده‌شدن نسخه اکالا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'okala') }}
+        env:
+          EXPECTED_ARTIFACT: github-pages-okala
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[].name' | grep -Fxq "${EXPECTED_ARTIFACT}"; then
+              echo "Artifact ${EXPECTED_ARTIFACT} is visible to the GitHub API."
+              exit 0
+            fi
+            echo "Waiting for ${EXPECTED_ARTIFACT} to become visible (attempt ${attempt}/12)..."
+            sleep 5
+          done
+          echo "::error::Artifact ${EXPECTED_ARTIFACT} did not become visible in the GitHub API within 60 seconds."
+          exit 1
       - name: انتشار پس از اکالا
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'okala') }}
         uses: actions/deploy-pages@v4
@@ -117,7 +162,22 @@ jobs:
         with:
           name: github-pages-etka
           path: '.'
-          include-hidden-files: true
+      - name: بررسی آماده‌شدن نسخه اتکا
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'etka') }}
+        env:
+          EXPECTED_ARTIFACT: github-pages-etka
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[].name' | grep -Fxq "${EXPECTED_ARTIFACT}"; then
+              echo "Artifact ${EXPECTED_ARTIFACT} is visible to the GitHub API."
+              exit 0
+            fi
+            echo "Waiting for ${EXPECTED_ARTIFACT} to become visible (attempt ${attempt}/12)..."
+            sleep 5
+          done
+          echo "::error::Artifact ${EXPECTED_ARTIFACT} did not become visible in the GitHub API within 60 seconds."
+          exit 1
       - name: انتشار پس از اتکا
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.stores == 'all' || contains(inputs.stores, 'etka') }}
         uses: actions/deploy-pages@v4
