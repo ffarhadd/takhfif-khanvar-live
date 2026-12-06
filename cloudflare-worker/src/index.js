@@ -57,7 +57,14 @@ export default {
     });
     const verification = await verifyResponse.json();
     if (!verification.success || (verification.hostname && verification.hostname !== "ffarhadd.github.io")) {
-      return json({ ok: false, error: "captcha_failed" }, 403, headers);
+      return json({
+        ok: false,
+        error: "captcha_failed",
+        details: {
+          codes: verification["error-codes"] || [],
+          hostname: verification.hostname || null
+        }
+      }, 403, headers);
     }
 
     const response = await fetch(
