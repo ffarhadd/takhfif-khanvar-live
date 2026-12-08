@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T10:45:01.437042+00:00",
+  "updatedAt": "2026-12-08T12:15:17.809380+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1507,38 +1507,6 @@
       "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B3%D9%84%D9%81%D9%88%D9%86%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
     },
     {
-      "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
-      "oldPrice": 361273,
-      "newPrice": 332371,
-      "discount": 8,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
-      "oldPrice": 361273,
-      "newPrice": 332371,
-      "discount": 8,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
-      "oldPrice": 2112790,
-      "newPrice": 1943770,
-      "discount": 8,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
-      "oldPrice": 2112790,
-      "newPrice": 1943770,
-      "discount": 8,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-    },
-    {
       "name": "نودل قارچ و پنیر 75 گرمی الیت",
       "oldPrice": 82000,
       "newPrice": 75850,
@@ -1553,6 +1521,22 @@
       "discount": 7,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
+      "oldPrice": 361273,
+      "newPrice": 339597,
+      "discount": 6,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
+      "oldPrice": 361273,
+      "newPrice": 339597,
+      "discount": 6,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
     },
     {
       "name": "نودل سبزیجات 75 گرمی الیت",
@@ -1619,52 +1603,20 @@
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
     },
     {
-      "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
-      "oldPrice": 334986,
-      "newPrice": 318237,
+      "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
+      "oldPrice": 2112790,
+      "newPrice": 2007150,
       "discount": 5,
       "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
     },
     {
-      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
-      "oldPrice": 543089,
-      "newPrice": 515935,
+      "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
+      "oldPrice": 2112790,
+      "newPrice": 2007150,
       "discount": 5,
       "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
-      "oldPrice": 724497,
-      "newPrice": 688272,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
-      "oldPrice": 334986,
-      "newPrice": 318237,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
-      "oldPrice": 543089,
-      "newPrice": 515935,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-    },
-    {
-      "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
-      "oldPrice": 649227,
-      "newPrice": 616766,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
     },
     {
       "name": "نودل مرغ 75 گرمی جهان",
@@ -1681,6 +1633,54 @@
       "discount": 3,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B2%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%B4%D9%81%D8%A7%D9%81-%D9%84%D8%A7%DB%8C%D8%AA-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
+      "oldPrice": 334986,
+      "newPrice": 328286,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
+      "oldPrice": 543089,
+      "newPrice": 532227,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
+      "oldPrice": 724497,
+      "newPrice": 710007,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
+      "oldPrice": 334986,
+      "newPrice": 328286,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
+      "oldPrice": 543089,
+      "newPrice": 532227,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+    },
+    {
+      "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
+      "oldPrice": 649227,
+      "newPrice": 636242,
+      "discount": 2,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
     },
     {
       "name": "اسپاگتی 1.4 رشته ای 500 گرمی مانا",
@@ -10820,38 +10820,6 @@
           "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B3%D9%84%D9%81%D9%88%D9%86%DB%8C-700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
         },
         {
-          "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
-          "oldPrice": 361273,
-          "newPrice": 332371,
-          "discount": 8,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
-          "oldPrice": 361273,
-          "newPrice": 332371,
-          "discount": 8,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
-          "oldPrice": 2112790,
-          "newPrice": 1943770,
-          "discount": 8,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
-          "oldPrice": 2112790,
-          "newPrice": 1943770,
-          "discount": 8,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-        },
-        {
           "name": "نودل قارچ و پنیر 75 گرمی الیت",
           "oldPrice": 82000,
           "newPrice": 75850,
@@ -10866,6 +10834,22 @@
           "discount": 7,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
+          "oldPrice": 361273,
+          "newPrice": 339597,
+          "discount": 6,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن سرخ کردنی بدون پالم 810 گرمی فامیلا",
+          "oldPrice": 361273,
+          "newPrice": 339597,
+          "discount": 6,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%AE%D8%B5%D9%88%D8%B5-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%A7%D9%84%D9%85-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
         },
         {
           "name": "نودل سبزیجات 75 گرمی الیت",
@@ -10932,52 +10916,20 @@
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
         },
         {
-          "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
-          "oldPrice": 334986,
-          "newPrice": 318237,
+          "name": "روغن نیمه جامد 5 کیلوگرمی اویلا",
+          "oldPrice": 2112790,
+          "newPrice": 2007150,
           "discount": 5,
           "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
         },
         {
-          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
-          "oldPrice": 543089,
-          "newPrice": 515935,
+          "name": "روغن نیمه جامد 5 کیلوگرمی فامیلا",
+          "oldPrice": 2112790,
+          "newPrice": 2007150,
           "discount": 5,
           "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
-          "oldPrice": 724497,
-          "newPrice": 688272,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
-          "oldPrice": 334986,
-          "newPrice": 318237,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
-          "oldPrice": 543089,
-          "newPrice": 515935,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
-        },
-        {
-          "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
-          "oldPrice": 649227,
-          "newPrice": 616766,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
         },
         {
           "name": "نودل مرغ 75 گرمی جهان",
@@ -10994,6 +10946,54 @@
           "discount": 3,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B2%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D8%B4%D9%81%D8%A7%D9%81-%D9%84%D8%A7%DB%8C%D8%AA-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
+          "oldPrice": 334986,
+          "newPrice": 328286,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی اویلا",
+          "oldPrice": 543089,
+          "newPrice": 532227,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AF%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 1800 گرمی اویلا",
+          "oldPrice": 724497,
+          "newPrice": 710007,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-1800-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%88%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده 810 گرمی فامیلا",
+          "oldPrice": 334986,
+          "newPrice": 328286,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-810-%DA%AF%D8%B1%D9%85%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1350 گرمی فامیلا",
+          "oldPrice": 543089,
+          "newPrice": 532227,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-a-d3-1350-%DA%AF%D8%B1%D9%85%DB%8C"
+        },
+        {
+          "name": "روغن آفتابگردان غنی شده ویتامینه 1620 گرمی فامیلا",
+          "oldPrice": 649227,
+          "newPrice": 636242,
+          "discount": 2,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%BA%D9%86%DB%8C-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A2-%D9%88-%D8%AF%DB%8C"
         },
         {
           "name": "اسپاگتی 1.4 رشته ای 500 گرمی مانا",
@@ -11967,8 +11967,8 @@
       "count": 331,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-07T10:23:20.949680+00:00",
-      "startedAt": "2026-12-07T10:21:19.706061+00:00"
+      "updatedAt": "2026-12-08T12:15:17.485945+00:00",
+      "startedAt": "2026-12-08T12:13:06.719061+00:00"
     },
     "shahrvand": {
       "ok": false,
@@ -18681,7 +18681,7 @@
       "partial": false,
       "count": 331,
       "pages": 38,
-      "updatedAt": "2026-12-07T10:23:20.949680+00:00",
+      "updatedAt": "2026-12-08T12:15:17.485945+00:00",
       "error": ""
     },
     "shahrvand": {
