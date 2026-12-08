@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T12:39:22.849557+00:00",
+  "updatedAt": "2026-12-08T12:39:58.327950+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -18796,11 +18796,11 @@
       "products": [],
       "count": 0,
       "errors": [
-        "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7f0b3656aae0>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))"
+        "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7425331899a0>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))"
       ],
-      "error": "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7f0b3656aae0>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))",
-      "updatedAt": "2026-12-07T10:45:01.210636+00:00",
-      "startedAt": "2026-12-07T10:44:35.668695+00:00"
+      "error": "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7425331899a0>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))",
+      "updatedAt": "2026-12-08T12:39:58.021533+00:00",
+      "startedAt": "2026-12-08T12:39:32.664584+00:00"
     }
   },
   "summary": {
@@ -18833,8 +18833,8 @@
       "partial": true,
       "count": 0,
       "pages": 0,
-      "updatedAt": "2026-12-07T10:45:01.210636+00:00",
-      "error": "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7f0b3656aae0>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))"
+      "updatedAt": "2026-12-08T12:39:58.021533+00:00",
+      "error": "HTTPSConnectionPool(host='etkaline.ir', port=443): Max retries exceeded with url: /search/product-collection%20/760?sortType=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='etkaline.ir', port=443) at 0x7425331899a0>, 'Connection to etkaline.ir timed out. (connect timeout=25)'))"
     }
   }
 }
