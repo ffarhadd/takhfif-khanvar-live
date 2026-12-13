@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T16:20:43.970561+00:00",
+  "updatedAt": "2026-12-13T14:56:31.511625+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -12080,7 +12080,9 @@
       "errors": [],
       "error": "",
       "updatedAt": "2026-12-12T15:59:52.557896+00:00",
-      "startedAt": "2026-12-12T15:57:10.534096+00:00"
+      "startedAt": "2026-12-12T15:57:10.534096+00:00",
+      "lastAttemptAt": "2026-12-13T14:56:31.190079+00:00",
+      "lastAttemptError": "https://shop.okcs.com/group/grocery1401 صفحه 3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "shahrvand": {
       "ok": false,
