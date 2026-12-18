@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:43:45.483700+00:00",
+  "updatedAt": "2026-12-18T07:01:46.144592+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -236,8 +236,8 @@
     },
     {
       "name": "قند شکسته بسته سلفونی 1700 گرمی صمیم",
-      "oldPrice": 431114,
-      "newPrice": 388002,
+      "oldPrice": 483852,
+      "newPrice": 435467,
       "discount": 10,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B3%D9%84%D9%81%D9%88%D9%86%DB%8C-1700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
@@ -501,8 +501,8 @@
     {
       "name": "نکتار انبه 200 سی سی فروت لند",
       "oldPrice": 65000,
-      "newPrice": 51903,
-      "discount": 20,
+      "newPrice": 57356,
+      "discount": 12,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/200%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AFcc-%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A7%D9%86%D8%A8%D9%87"
     },
@@ -1453,34 +1453,10 @@
     {
       "name": "قند کله شکسته 5 کیلوگرمی صمیم",
       "oldPrice": 1300000,
-      "newPrice": 1129310,
-      "discount": 13,
+      "newPrice": 1149980,
+      "discount": 12,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%DA%A9%D9%84%D9%87-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
-    },
-    {
-      "name": "نودل قارچ 75 گرمی الیت",
-      "oldPrice": 82000,
-      "newPrice": 72775,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-    },
-    {
-      "name": "نودل قارچ و پنیر 75 گرمی الیت",
-      "oldPrice": 82000,
-      "newPrice": 72775,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D9%BE%D9%86%DB%8C%D8%B1-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-    },
-    {
-      "name": "نودل باربیکیو 75 گرمی الیت",
-      "oldPrice": 82000,
-      "newPrice": 72775,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%A8%D8%A7%D8%B1%D8%A8%DB%8C%DA%A9%DB%8C%D9%88-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
     },
     {
       "name": "قند شکسته بسته سلفونی 700 گرمی صمیم",
@@ -1497,30 +1473,6 @@
       "discount": 9,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%B1%D8%AF%D9%88%D8%B3"
-    },
-    {
-      "name": "نودل سبزیجات 75 گرمی الیت",
-      "oldPrice": 82000,
-      "newPrice": 74620,
-      "discount": 9,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-    },
-    {
-      "name": "نودل مرغ 75 گرمی الیت",
-      "oldPrice": 82000,
-      "newPrice": 74620,
-      "discount": 9,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-    },
-    {
-      "name": "نودل گوشت 75 گرمی الیت",
-      "oldPrice": 82000,
-      "newPrice": 74620,
-      "discount": 9,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%DA%AF%D9%88%D8%B4%D8%AA-%D8%A7%D9%84%DB%8C%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
     },
     {
       "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
@@ -1585,6 +1537,54 @@
       "discount": 5,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+    },
+    {
+      "name": "نودل قارچ 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77900,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "نودل سبزیجات 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77900,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "نودل مرغ 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77900,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "نودل گوشت 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77900,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%DA%AF%D9%88%D8%B4%D8%AA-%D8%A7%D9%84%DB%8C%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "نودل قارچ و پنیر 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77900,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D9%BE%D9%86%DB%8C%D8%B1-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+    },
+    {
+      "name": "نودل باربیکیو 75 گرمی الیت",
+      "oldPrice": 82000,
+      "newPrice": 77900,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%A8%D8%A7%D8%B1%D8%A8%DB%8C%DA%A9%DB%8C%D9%88-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
     },
     {
       "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
@@ -1779,94 +1779,6 @@
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
     },
     {
-      "name": "تخم مرغ 30 عددی نوبار",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
-    },
-    {
-      "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
-    },
-    {
-      "name": "تخم مرغ 30 عددی کیارنگ",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
-    },
-    {
-      "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
-    },
-    {
-      "name": "تخم مرغ 30 عددی یامور",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
-    },
-    {
-      "name": "تخم مرغ 30 عددی شقایق سرخه سار",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
-    },
-    {
-      "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
-    },
-    {
-      "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
-    },
-    {
-      "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
-    },
-    {
-      "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
-    },
-    {
-      "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
-      "oldPrice": 575000,
-      "newPrice": 512000,
-      "discount": 11,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
-    },
-    {
       "name": "لوبیا قرمز ایرانی 900 گرمی فامیلا",
       "oldPrice": 469000,
       "newPrice": 422100,
@@ -1913,6 +1825,94 @@
       "discount": 10,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
+    },
+    {
+      "name": "تخم مرغ 30 عددی نوبار",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
+    },
+    {
+      "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
+    },
+    {
+      "name": "تخم مرغ 30 عددی کیارنگ",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
+    },
+    {
+      "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
+    },
+    {
+      "name": "تخم مرغ 30 عددی یامور",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
+    },
+    {
+      "name": "تخم مرغ 30 عددی شقایق سرخه سار",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
+    },
+    {
+      "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
+    },
+    {
+      "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
+    },
+    {
+      "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
+    },
+    {
+      "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
+    },
+    {
+      "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
+      "oldPrice": 575000,
+      "newPrice": 529000,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
     },
     {
       "name": "برنج طارم معطر اعلاء 10 کیلوگرمی ساحل کنار",
@@ -9677,8 +9677,8 @@
         },
         {
           "name": "قند شکسته بسته سلفونی 1700 گرمی صمیم",
-          "oldPrice": 431114,
-          "newPrice": 388002,
+          "oldPrice": 483852,
+          "newPrice": 435467,
           "discount": 10,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B3%D9%84%D9%81%D9%88%D9%86%DB%8C-1700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
@@ -9942,8 +9942,8 @@
         {
           "name": "نکتار انبه 200 سی سی فروت لند",
           "oldPrice": 65000,
-          "newPrice": 51903,
-          "discount": 20,
+          "newPrice": 57356,
+          "discount": 12,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/200%D9%81%D8%B1%D9%88%D8%AA-%D9%84%D9%86%D8%AFcc-%D9%86%DA%A9%D8%AA%D8%A7%D8%B1-%D8%A7%D9%86%D8%A8%D9%87"
         },
@@ -10894,34 +10894,10 @@
         {
           "name": "قند کله شکسته 5 کیلوگرمی صمیم",
           "oldPrice": 1300000,
-          "newPrice": 1129310,
-          "discount": 13,
+          "newPrice": 1149980,
+          "discount": 12,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-%DA%A9%D9%84%D9%87-%D8%B4%DA%A9%D8%B3%D8%AA%D9%87-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D8%B5%D9%85%DB%8C%D9%85"
-        },
-        {
-          "name": "نودل قارچ 75 گرمی الیت",
-          "oldPrice": 82000,
-          "newPrice": 72775,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-        },
-        {
-          "name": "نودل قارچ و پنیر 75 گرمی الیت",
-          "oldPrice": 82000,
-          "newPrice": 72775,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D9%BE%D9%86%DB%8C%D8%B1-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-        },
-        {
-          "name": "نودل باربیکیو 75 گرمی الیت",
-          "oldPrice": 82000,
-          "newPrice": 72775,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%A8%D8%A7%D8%B1%D8%A8%DB%8C%DA%A9%DB%8C%D9%88-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
         },
         {
           "name": "قند شکسته بسته سلفونی 700 گرمی صمیم",
@@ -10938,30 +10914,6 @@
           "discount": 9,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%82%D9%86%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%B1%D8%AF%D9%88%D8%B3"
-        },
-        {
-          "name": "نودل سبزیجات 75 گرمی الیت",
-          "oldPrice": 82000,
-          "newPrice": 74620,
-          "discount": 9,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-        },
-        {
-          "name": "نودل مرغ 75 گرمی الیت",
-          "oldPrice": 82000,
-          "newPrice": 74620,
-          "discount": 9,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
-        },
-        {
-          "name": "نودل گوشت 75 گرمی الیت",
-          "oldPrice": 82000,
-          "newPrice": 74620,
-          "discount": 9,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%DA%AF%D9%88%D8%B4%D8%AA-%D8%A7%D9%84%DB%8C%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
         },
         {
           "name": "روغن سرخ کردنی بدون پالم 810 گرمی اویلا",
@@ -11026,6 +10978,54 @@
           "discount": 5,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+        },
+        {
+          "name": "نودل قارچ 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77900,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "نودل سبزیجات 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77900,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B3%D8%A8%D8%B2%DB%8C%D8%AC%D8%A7%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "نودل مرغ 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77900,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "نودل گوشت 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77900,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%DA%AF%D9%88%D8%B4%D8%AA-%D8%A7%D9%84%DB%8C%D8%AA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "نودل قارچ و پنیر 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77900,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D9%82%D8%A7%D8%B1%DA%86-%D9%88-%D9%BE%D9%86%DB%8C%D8%B1-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
+        },
+        {
+          "name": "نودل باربیکیو 75 گرمی الیت",
+          "oldPrice": 82000,
+          "newPrice": 77900,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%A8%D8%A7%D8%B1%D8%A8%DB%8C%DA%A9%DB%8C%D9%88-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%DB%8C%D8%AA"
         },
         {
           "name": "روغن آفتابگردان غنی شده 810 گرمی اویلا",
@@ -11220,94 +11220,6 @@
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%D8%B3%D8%AA-4-%DA%86%D8%B1%D8%A8%DB%8C-2700-%DA%AF%D8%B1%D9%85%DB%8C-%D8%B3%D9%88%D9%86-%DA%A9%D8%A7%D9%84%D9%87"
         },
         {
-          "name": "تخم مرغ 30 عددی نوبار",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
-        },
-        {
-          "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
-        },
-        {
-          "name": "تخم مرغ 30 عددی کیارنگ",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
-        },
-        {
-          "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
-        },
-        {
-          "name": "تخم مرغ 30 عددی یامور",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
-        },
-        {
-          "name": "تخم مرغ 30 عددی شقایق سرخه سار",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
-        },
-        {
-          "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
-        },
-        {
-          "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
-        },
-        {
-          "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
-        },
-        {
-          "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
-        },
-        {
-          "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
-          "oldPrice": 575000,
-          "newPrice": 512000,
-          "discount": 11,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
-        },
-        {
           "name": "لوبیا قرمز ایرانی 900 گرمی فامیلا",
           "oldPrice": 469000,
           "newPrice": 422100,
@@ -11354,6 +11266,94 @@
           "discount": 10,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-%D8%AD%D8%A7%D9%88%DB%8C-%D8%B1%D9%88%D8%BA%D9%86-%D8%B0%D8%B1%D8%AA-5-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C-%D9%82%D9%88"
+        },
+        {
+          "name": "تخم مرغ 30 عددی نوبار",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%86%D9%88%D8%A8%D8%A7%D8%B1"
+        },
+        {
+          "name": "تخم مرغ 30 عددی شیرینگ پک سیمرغ",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-%D9%BE%DA%A9"
+        },
+        {
+          "name": "تخم مرغ 30 عددی کیارنگ",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D8%A7%D8%B1%D9%86%DA%AF"
+        },
+        {
+          "name": "تخم مرغ شرینگ 30 عددی بهارآوران",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C"
+        },
+        {
+          "name": "تخم مرغ 30 عددی یامور",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DB%8C%D8%A7%D9%85%D9%88%D8%B1"
+        },
+        {
+          "name": "تخم مرغ 30 عددی شقایق سرخه سار",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D9%82%D8%A7%DB%8C%D9%82-%D8%B3%D8%B1%D8%AE%D9%87-%D8%B3%D8%A7%D8%B1"
+        },
+        {
+          "name": "B تخم مرغ شیرینگ 30 تایی علوی گرید",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%AA%D8%A7%DB%8C%DB%8C-%DA%AF%D8%B1%DB%8C%D8%AFb"
+        },
+        {
+          "name": "تخم مرغ 30عددی شانه ای وکیوم طلاری",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-30%D8%B9%D8%AF%D8%AF%DB%8C-%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88%DA%A9%DB%8C%D9%88%D9%85-%D8%B7%D9%84%D8%A7%D8%B1%DB%8C"
+        },
+        {
+          "name": "تخم مرغ شیرینگ 30 عددی آرنگ",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%A2%D8%B1%D9%86%DA%AF"
+        },
+        {
+          "name": "تخم مرغ سفید شانه مقوایی 30 عددی ترخون بانو",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B3%D9%81%DB%8C%D8%AF-%D8%B4%D8%A7%D9%86%D9%87-%D9%85%D9%82%D9%88%D8%A7%DB%8C%DB%8C-30-%D8%B9%D8%AF%D8%AF%DB%8C-%D8%AA%D8%B1%D8%AE%D9%88%D9%86-%D8%A8%D8%A7%D9%86%D9%88"
+        },
+        {
+          "name": "تخم مرغ شیرینگ 30 عددی کیمبال",
+          "oldPrice": 575000,
+          "newPrice": 529000,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DA%AF-30-%D8%B9%D8%AF%D8%AF%DB%8C-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
         },
         {
           "name": "برنج طارم معطر اعلاء 10 کیلوگرمی ساحل کنار",
@@ -12199,8 +12199,8 @@
       "count": 344,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-17T07:40:20.893195+00:00",
-      "startedAt": "2026-12-17T07:38:40.209837+00:00"
+      "updatedAt": "2026-12-18T07:01:45.910872+00:00",
+      "startedAt": "2026-12-18T07:00:01.894648+00:00"
     },
     "shahrvand": {
       "ok": false,
@@ -18937,7 +18937,7 @@
       "partial": false,
       "count": 344,
       "pages": 39,
-      "updatedAt": "2026-12-17T07:40:20.893195+00:00",
+      "updatedAt": "2026-12-18T07:01:45.910872+00:00",
       "error": ""
     },
     "shahrvand": {
