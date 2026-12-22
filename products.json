@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T07:49:56.273668+00:00",
+  "updatedAt": "2026-12-22T07:52:36.778306+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -1507,38 +1507,6 @@
       "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
     },
     {
-      "name": "روغن سرخ کردنی 1350 گرمی الماس بهار",
-      "oldPrice": 604516,
-      "newPrice": 574290,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%D9%85%D8%A7%D8%B3-%D8%A8%D9%87%D8%A7%D8%B1"
-    },
-    {
-      "name": "روغن جامد امگا 5 کیلوگرمی لادن",
-      "oldPrice": 2112790,
-      "newPrice": 2007150,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%A7%D9%85%DA%AF%D8%A7-%D8%A2%D8%A8%DB%8C-5000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
-    },
-    {
-      "name": "روغن سرخ کردنی کم جذب 1350 گرمی بهار",
-      "oldPrice": 546062,
-      "newPrice": 518759,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%DA%A9%D9%85-%D8%AC%D8%B0%D8%A8-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%A7%D8%B1"
-    },
-    {
-      "name": "روغن آفتابگردان آنتی اکسیدان طبیعی 810 گرمی لادن",
-      "oldPrice": 334986,
-      "newPrice": 318237,
-      "discount": 5,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
-    },
-    {
       "name": "نودل قارچ 75 گرمی الیت",
       "oldPrice": 82000,
       "newPrice": 77900,
@@ -1641,6 +1609,30 @@
       "discount": 4,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B7%D8%B9%D9%85-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
+    },
+    {
+      "name": "روغن جامد امگا 5 کیلوگرمی لادن",
+      "oldPrice": 2112790,
+      "newPrice": 2049500,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%A7%D9%85%DA%AF%D8%A7-%D8%A2%D8%A8%DB%8C-5000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+    },
+    {
+      "name": "روغن سرخ کردنی کم جذب 1350 گرمی بهار",
+      "oldPrice": 546062,
+      "newPrice": 529700,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%DA%A9%D9%85-%D8%AC%D8%B0%D8%A8-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%A7%D8%B1"
+    },
+    {
+      "name": "روغن سرخ کردنی 1350 گرمی الماس بهار",
+      "oldPrice": 604516,
+      "newPrice": 586500,
+      "discount": 3,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%D9%85%D8%A7%D8%B3-%D8%A8%D9%87%D8%A7%D8%B1"
     },
     {
       "name": "روغن سرخ‌کردنی شفاف لایت 1350 گرمی طبیعت",
@@ -1883,6 +1875,14 @@
       "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B3%DB%8C%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
     },
     {
+      "name": "روغن آفتابگردان آنتی اکسیدان طبیعی 810 گرمی لادن",
+      "oldPrice": 334986,
+      "newPrice": 318237,
+      "discount": 5,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+    },
+    {
       "name": "مایع ظرفشویی لیمویی فعال در اب سرد 3750 گرمی پریل",
       "oldPrice": 955922,
       "newPrice": 783856,
@@ -2051,28 +2051,12 @@
       "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
     },
     {
-      "name": "پودر لباسشویی ماشینی پریمیوم لاوندر 600 گرمی پرسیل",
-      "oldPrice": 244802,
-      "newPrice": 208081,
-      "discount": 15,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D9%88%D9%85-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-600-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
-    },
-    {
       "name": "دستمال کاغذی 150 برگ 2 لایه سری فرش ترکیبی سافتلن",
       "oldPrice": 191000,
       "newPrice": 162350,
       "discount": 15,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150%D8%A8%D8%B1%DA%AF-2%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D9%81%D8%B1%D8%B4-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
-    },
-    {
-      "name": "مایع ظرفشویی با رایحه لیمو سبز و سرکه 1000 گرمی تاژ",
-      "oldPrice": 220496,
-      "newPrice": 194037,
-      "discount": 12,
-      "source": "افق کوروش",
-      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%A7%DB%8C%D8%AD%D9%87-%D9%84%DB%8C%D9%85%D9%88-%D8%B3%D8%A8%D8%B2-%D9%88-%D8%B3%D8%B1%DA%A9%D9%87-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
     },
     {
       "name": "مایع لباسشویی لاوندر با پاکیزگی عمیق 2700 گرمی پرسیل",
@@ -2099,6 +2083,14 @@
       "productUrl": "https://shop.okcs.com/products/%D8%AC%D8%B1%D9%85%DA%AF%DB%8C%D8%B1-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%86"
     },
     {
+      "name": "پودر لباسشویی ماشینی پریمیوم لاوندر 600 گرمی پرسیل",
+      "oldPrice": 244802,
+      "newPrice": 220321,
+      "discount": 10,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D9%88%D9%85-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-600-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+    },
+    {
       "name": "دستمال کاغذی سافت پک گلدار 200 برگ 2 لایه 2 عددی بیتا",
       "oldPrice": 403402,
       "newPrice": 369718,
@@ -2113,6 +2105,14 @@
       "discount": 8,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF-10-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%BE%D9%86%D8%A8%D9%87-%D8%B1%DB%8C%D8%B2"
+    },
+    {
+      "name": "مایع ظرفشویی با رایحه لیمو سبز و سرکه 1000 گرمی تاژ",
+      "oldPrice": 220496,
+      "newPrice": 202856,
+      "discount": 8,
+      "source": "افق کوروش",
+      "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%A7%DB%8C%D8%AD%D9%87-%D9%84%DB%8C%D9%85%D9%88-%D8%B3%D8%A8%D8%B2-%D9%88-%D8%B3%D8%B1%DA%A9%D9%87-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
     },
     {
       "name": "سفیدکننده سطوح و البسه معمولی 1000 گرمی بوژنه",
@@ -2397,7 +2397,7 @@
     {
       "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
       "oldPrice": 620000,
-      "newPrice": 361025,
+      "newPrice": 361026,
       "discount": 42,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
@@ -10972,38 +10972,6 @@
           "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%86%DB%8C%D9%85%D9%87-%D8%AC%D8%A7%D9%85%D8%AF-5-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C-%D9%81%D8%A7%D9%85%DB%8C%D9%84%D8%A7"
         },
         {
-          "name": "روغن سرخ کردنی 1350 گرمی الماس بهار",
-          "oldPrice": 604516,
-          "newPrice": 574290,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%D9%85%D8%A7%D8%B3-%D8%A8%D9%87%D8%A7%D8%B1"
-        },
-        {
-          "name": "روغن جامد امگا 5 کیلوگرمی لادن",
-          "oldPrice": 2112790,
-          "newPrice": 2007150,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%A7%D9%85%DA%AF%D8%A7-%D8%A2%D8%A8%DB%8C-5000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
-        },
-        {
-          "name": "روغن سرخ کردنی کم جذب 1350 گرمی بهار",
-          "oldPrice": 546062,
-          "newPrice": 518759,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%DA%A9%D9%85-%D8%AC%D8%B0%D8%A8-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%A7%D8%B1"
-        },
-        {
-          "name": "روغن آفتابگردان آنتی اکسیدان طبیعی 810 گرمی لادن",
-          "oldPrice": 334986,
-          "newPrice": 318237,
-          "discount": 5,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
-        },
-        {
           "name": "نودل قارچ 75 گرمی الیت",
           "oldPrice": 82000,
           "newPrice": 77900,
@@ -11106,6 +11074,30 @@
           "discount": 4,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%AF%D9%84-%D8%B7%D8%B9%D9%85-%D9%85%D8%B1%D8%BA-75-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
+        },
+        {
+          "name": "روغن جامد امگا 5 کیلوگرمی لادن",
+          "oldPrice": 2112790,
+          "newPrice": 2049500,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%AC%D8%A7%D9%85%D8%AF-%D8%A7%D9%85%DA%AF%D8%A7-%D8%A2%D8%A8%DB%8C-5000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+        },
+        {
+          "name": "روغن سرخ کردنی کم جذب 1350 گرمی بهار",
+          "oldPrice": 546062,
+          "newPrice": 529700,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%DA%A9%D9%85-%D8%AC%D8%B0%D8%A8-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A8%D9%87%D8%A7%D8%B1"
+        },
+        {
+          "name": "روغن سرخ کردنی 1350 گرمی الماس بهار",
+          "oldPrice": 604516,
+          "newPrice": 586500,
+          "discount": 3,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D8%B3%D8%B1%D8%AE-%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-1350-%DA%AF%D8%B1%D9%85%DB%8C-%D8%A7%D9%84%D9%85%D8%A7%D8%B3-%D8%A8%D9%87%D8%A7%D8%B1"
         },
         {
           "name": "روغن سرخ‌کردنی شفاف لایت 1350 گرمی طبیعت",
@@ -11348,6 +11340,14 @@
           "productUrl": "https://shop.okcs.com/products/%D8%B4%D8%A7%D9%85%D9%BE%D9%88-%D8%B3%DB%8C%D8%B1-450-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DA%98%DA%A9"
         },
         {
+          "name": "روغن آفتابگردان آنتی اکسیدان طبیعی 810 گرمی لادن",
+          "oldPrice": 334986,
+          "newPrice": 318237,
+          "discount": 5,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D8%B1%D9%88%D8%BA%D9%86-%D9%85%D8%A7%DB%8C%D8%B9-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86810%DA%AF%D8%B1%D9%85%DB%8C-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-%D9%88-%D8%AF%DB%8C-%D9%84%D8%A7%D8%AF%D9%86"
+        },
+        {
           "name": "مایع ظرفشویی لیمویی فعال در اب سرد 3750 گرمی پریل",
           "oldPrice": 955922,
           "newPrice": 783856,
@@ -11516,28 +11516,12 @@
           "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D9%BE%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%DA%AF%D8%B1%DB%8C%D9%BE-%D9%81%D8%B1%D9%88%D8%AA-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A2%D8%A8-%D8%B3%D8%B1%D8%AF-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%DB%8C%D9%84"
         },
         {
-          "name": "پودر لباسشویی ماشینی پریمیوم لاوندر 600 گرمی پرسیل",
-          "oldPrice": 244802,
-          "newPrice": 208081,
-          "discount": 15,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D9%88%D9%85-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-600-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
-        },
-        {
           "name": "دستمال کاغذی 150 برگ 2 لایه سری فرش ترکیبی سافتلن",
           "oldPrice": 191000,
           "newPrice": 162350,
           "discount": 15,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D8%AF%D8%B3%D8%AA%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C-150%D8%A8%D8%B1%DA%AF-2%D9%84%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%DB%8C-%D9%81%D8%B1%D8%B4-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%B3%D8%A7%D9%81%D8%AA%D9%84%D9%86"
-        },
-        {
-          "name": "مایع ظرفشویی با رایحه لیمو سبز و سرکه 1000 گرمی تاژ",
-          "oldPrice": 220496,
-          "newPrice": 194037,
-          "discount": 12,
-          "source": "افق کوروش",
-          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%A7%DB%8C%D8%AD%D9%87-%D9%84%DB%8C%D9%85%D9%88-%D8%B3%D8%A8%D8%B2-%D9%88-%D8%B3%D8%B1%DA%A9%D9%87-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
         },
         {
           "name": "مایع لباسشویی لاوندر با پاکیزگی عمیق 2700 گرمی پرسیل",
@@ -11564,6 +11548,14 @@
           "productUrl": "https://shop.okcs.com/products/%D8%AC%D8%B1%D9%85%DA%AF%DB%8C%D8%B1-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D9%85%D9%86"
         },
         {
+          "name": "پودر لباسشویی ماشینی پریمیوم لاوندر 600 گرمی پرسیل",
+          "oldPrice": 244802,
+          "newPrice": 220321,
+          "discount": 10,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%88%D8%AF%D8%B1-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%85%D8%A7%D8%B4%DB%8C%D9%86%DB%8C-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D9%88%D9%85-%D9%84%D8%A7%D9%88%D9%86%D8%AF%D8%B1-600-%DA%AF%D8%B1%D9%85%DB%8C-%D9%BE%D8%B1%D8%B3%DB%8C%D9%84"
+        },
+        {
           "name": "دستمال کاغذی سافت پک گلدار 200 برگ 2 لایه 2 عددی بیتا",
           "oldPrice": 403402,
           "newPrice": 369718,
@@ -11578,6 +11570,14 @@
           "discount": 8,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF-10-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%BE%D9%86%D8%A8%D9%87-%D8%B1%DB%8C%D8%B2"
+        },
+        {
+          "name": "مایع ظرفشویی با رایحه لیمو سبز و سرکه 1000 گرمی تاژ",
+          "oldPrice": 220496,
+          "newPrice": 202856,
+          "discount": 8,
+          "source": "افق کوروش",
+          "productUrl": "https://shop.okcs.com/products/%D9%85%D8%A7%DB%8C%D8%B9-%D8%B8%D8%B1%D9%81%D8%B4%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%A7%DB%8C%D8%AD%D9%87-%D9%84%DB%8C%D9%85%D9%88-%D8%B3%D8%A8%D8%B2-%D9%88-%D8%B3%D8%B1%DA%A9%D9%87-1000-%DA%AF%D8%B1%D9%85%DB%8C-%D8%AA%D8%A7%DA%98"
         },
         {
           "name": "سفیدکننده سطوح و البسه معمولی 1000 گرمی بوژنه",
@@ -11862,7 +11862,7 @@
         {
           "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
           "oldPrice": 620000,
-          "newPrice": 361025,
+          "newPrice": 361026,
           "discount": 42,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
@@ -12127,8 +12127,8 @@
       "count": 332,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-21T07:45:08.419907+00:00",
-      "startedAt": "2026-12-21T07:42:53.281581+00:00"
+      "updatedAt": "2026-12-22T07:52:36.468849+00:00",
+      "startedAt": "2026-12-22T07:50:01.106167+00:00"
     },
     "shahrvand": {
       "ok": false,
@@ -18985,7 +18985,7 @@
       "partial": false,
       "count": 332,
       "pages": 43,
-      "updatedAt": "2026-12-21T07:45:08.419907+00:00",
+      "updatedAt": "2026-12-22T07:52:36.468849+00:00",
       "error": ""
     },
     "shahrvand": {
