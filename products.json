@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T07:57:50.840811+00:00",
+  "updatedAt": "2026-12-23T07:44:00.762684+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -2100,8 +2100,8 @@
     },
     {
       "name": "نوار بهداشتی بالدار بزرگ 10 عددی پنبه ریز",
-      "oldPrice": 129000,
-      "newPrice": 118499,
+      "oldPrice": 155000,
+      "newPrice": 142383,
       "discount": 8,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF-10-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%BE%D9%86%D8%A8%D9%87-%D8%B1%DB%8C%D8%B2"
@@ -2396,16 +2396,16 @@
     },
     {
       "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
-      "oldPrice": 620000,
-      "newPrice": 361026,
+      "oldPrice": 850000,
+      "newPrice": 494955,
       "discount": 42,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
     },
     {
       "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
-      "oldPrice": 660000,
-      "newPrice": 396000,
+      "oldPrice": 740000,
+      "newPrice": 444000,
       "discount": 40,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
@@ -2420,16 +2420,16 @@
     },
     {
       "name": "فلافل نیمه آماده 500 گرمی کیمبال",
-      "oldPrice": 320000,
-      "newPrice": 192000,
+      "oldPrice": 360000,
+      "newPrice": 216000,
       "discount": 40,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%81%D9%84%D8%A7%D9%81%D9%84-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-500-%DA%AF%D8%B1%D9%85-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
     },
     {
       "name": "ناگت مرغ 70 درصد نیمه آماده 1000 گرمی کیمبال",
-      "oldPrice": 900000,
-      "newPrice": 540000,
+      "oldPrice": 1100000,
+      "newPrice": 660000,
       "discount": 40,
       "source": "افق کوروش",
       "productUrl": "https://shop.okcs.com/products/%D9%86%D8%A7%DA%AF%D8%AA-70-%DA%AF%D9%88%D8%B4%D8%AA-%D9%85%D8%B1%D8%BA-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%D9%86%D8%AC%D9%85%D8%AF-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
@@ -11861,8 +11861,8 @@
         },
         {
           "name": "نوار بهداشتی بالدار بزرگ 10 عددی پنبه ریز",
-          "oldPrice": 129000,
-          "newPrice": 118499,
+          "oldPrice": 155000,
+          "newPrice": 142383,
           "discount": 8,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D9%88%D8%A7%D8%B1-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C-%D8%A8%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF-10-%D8%B9%D8%AF%D8%AF%DB%8C-%D9%BE%D9%86%D8%A8%D9%87-%D8%B1%DB%8C%D8%B2"
@@ -12157,16 +12157,16 @@
         },
         {
           "name": "پنیر پیتزا تاپینگ 500 گرمی نیک شف",
-          "oldPrice": 620000,
-          "newPrice": 361026,
+          "oldPrice": 850000,
+          "newPrice": 494955,
           "discount": 42,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%BE%D9%86%DB%8C%D8%B1-%D9%BE%DB%8C%D8%AA%D8%B2%D8%A7-%D8%AA%D8%A7%D9%BE%DB%8C%D9%86%DA%AF-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
         },
         {
           "name": "سوسیس کوکتل 55 درصد گوشت قرمز توری 500 گرمی نیک شف",
-          "oldPrice": 660000,
-          "newPrice": 396000,
+          "oldPrice": 740000,
+          "newPrice": 444000,
           "discount": 40,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%DA%A9%D9%88%DA%A9%D8%AA%D9%84-55-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AA%D9%88%D8%B1%DB%8C-500-%DA%AF%D8%B1%D9%85%DB%8C-%D9%86%DB%8C%DA%A9-%D8%B4%D9%81"
@@ -12181,16 +12181,16 @@
         },
         {
           "name": "فلافل نیمه آماده 500 گرمی کیمبال",
-          "oldPrice": 320000,
-          "newPrice": 192000,
+          "oldPrice": 360000,
+          "newPrice": 216000,
           "discount": 40,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%81%D9%84%D8%A7%D9%81%D9%84-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-500-%DA%AF%D8%B1%D9%85-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
         },
         {
           "name": "ناگت مرغ 70 درصد نیمه آماده 1000 گرمی کیمبال",
-          "oldPrice": 900000,
-          "newPrice": 540000,
+          "oldPrice": 1100000,
+          "newPrice": 660000,
           "discount": 40,
           "source": "افق کوروش",
           "productUrl": "https://shop.okcs.com/products/%D9%86%D8%A7%DA%AF%D8%AA-70-%DA%AF%D9%88%D8%B4%D8%AA-%D9%85%D8%B1%D8%BA-%D9%86%DB%8C%D9%85%D9%87-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%D9%86%D8%AC%D9%85%D8%AF-%DA%A9%DB%8C%D9%85%D8%A8%D8%A7%D9%84"
@@ -12423,8 +12423,8 @@
       "count": 332,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-22T07:52:36.468849+00:00",
-      "startedAt": "2026-12-22T07:50:01.106167+00:00"
+      "updatedAt": "2026-12-23T07:44:00.544412+00:00",
+      "startedAt": "2026-12-23T07:42:06.610234+00:00"
     },
     "shahrvand": {
       "ok": false,
@@ -19577,7 +19577,7 @@
       "partial": false,
       "count": 332,
       "pages": 43,
-      "updatedAt": "2026-12-22T07:52:36.468849+00:00",
+      "updatedAt": "2026-12-23T07:44:00.544412+00:00",
       "error": ""
     },
     "shahrvand": {
