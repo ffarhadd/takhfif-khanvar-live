@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T07:46:29.018464+00:00",
+  "updatedAt": "2026-12-23T07:47:03.469606+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -8187,14 +8187,6 @@
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/مخصوص-سوپ/1661-ورمیشل-فیدلی-500-گرمی-جهان.html"
     },
     {
-      "name": "پنیر کم چرب لبنه آنا 350 گرمی",
-      "oldPrice": 270000,
-      "newPrice": 189000,
-      "discount": 30,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/197621"
-    },
-    {
       "name": "پنیر گوسفندی پنج ستاره آمل کاله 200 گرمی",
       "oldPrice": 260000,
       "newPrice": 208000,
@@ -8209,6 +8201,14 @@
       "discount": 15,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/203287"
+    },
+    {
+      "name": "پنیر کم چرب لبنه آنا 350 گرمی",
+      "oldPrice": 270000,
+      "newPrice": 229500,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/197621"
     },
     {
       "name": "پنير زيره پنج ستاره آمل کاله 200 گرمی",
@@ -8251,14 +8251,6 @@
       "productUrl": "https://www.okala.com/product/13402"
     },
     {
-      "name": "پنیر یونانی آلیما 300 گرمی",
-      "oldPrice": 259000,
-      "newPrice": 233100,
-      "discount": 10,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/233704"
-    },
-    {
       "name": "پنیر پروبیوتیک کم چرب و کم نمک فتا دوشه هراز 300 گرمی",
       "oldPrice": 245000,
       "newPrice": 220500,
@@ -8289,6 +8281,14 @@
       "discount": 5,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/195882"
+    },
+    {
+      "name": "شیر قهوه موکا مزرعه ماهشام 220 میلی لیتری",
+      "oldPrice": 75700,
+      "newPrice": 71915,
+      "discount": 5,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/185255"
     },
     {
       "name": "ماست کم چرب 1.4% چربی سون 1.8 کیلوگرمی",
@@ -8331,14 +8331,6 @@
       "productUrl": "https://www.okala.com/product/19707"
     },
     {
-      "name": "بیسکویت مادر ویتانا 140 گرمی",
-      "oldPrice": 110000,
-      "newPrice": 77000,
-      "discount": 30,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/5225"
-    },
-    {
       "name": "اسنک پاف باربیکیو کینوا کینوفیت 50 گرمی",
       "oldPrice": 220000,
       "newPrice": 165000,
@@ -8371,14 +8363,6 @@
       "productUrl": "https://www.okala.com/product/722510"
     },
     {
-      "name": "بیسکویت تارت قلبی با فرآورده شکلاتی نیکا 64 گرمی",
-      "oldPrice": 60000,
-      "newPrice": 49500,
-      "discount": 17,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/16560"
-    },
-    {
       "name": "نی شیر شکلات 5 عددی پیکولا",
       "oldPrice": 148000,
       "newPrice": 124320,
@@ -8403,14 +8387,6 @@
       "productUrl": "https://www.okala.com/product/277382"
     },
     {
-      "name": "بيسكويت مادر نارگيلی ویتانا 70 گرمی",
-      "oldPrice": 60000,
-      "newPrice": 51750,
-      "discount": 13,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/9718"
-    },
-    {
       "name": "اسنک طلایی پنیری مزپف مزمز 90 گرمی",
       "oldPrice": 120000,
       "newPrice": 104400,
@@ -8425,6 +8401,14 @@
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/281854"
+    },
+    {
+      "name": "بيسكويت مادر نارگيلی ویتانا 70 گرمی",
+      "oldPrice": 60000,
+      "newPrice": 54000,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/9718"
     },
     {
       "name": "کیک کلاسیک کاکائویی مزمز 70 گرمی",
@@ -8451,12 +8435,28 @@
       "productUrl": "https://www.okala.com/product/16587"
     },
     {
+      "name": "بیسکویت مادر ویتانا 140 گرمی",
+      "oldPrice": 110000,
+      "newPrice": 99000,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/5225"
+    },
+    {
       "name": "چیپس خلالی نمکی مزمز 180 گرمی",
       "oldPrice": 275000,
       "newPrice": 247500,
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/688"
+    },
+    {
+      "name": "بیسکویت تارت قلبی با فرآورده شکلاتی نیکا 64 گرمی",
+      "oldPrice": 60000,
+      "newPrice": 54000,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/16560"
     },
     {
       "name": "پاپ کورن پنیری مزمز 60 گرمی",
@@ -8475,12 +8475,12 @@
       "productUrl": "https://www.okala.com/product/22008"
     },
     {
-      "name": "كيك براوني با مغز كرم كاكائو درنا 65 گرمی",
-      "oldPrice": 70000,
-      "newPrice": 65331,
+      "name": "کیک معینی پور 65 گرمی",
+      "oldPrice": 66000,
+      "newPrice": 61597,
       "discount": 6,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/593565"
+      "productUrl": "https://www.okala.com/product/252075"
     },
     {
       "name": "استیک ذرت و سیب زمینی پنیری چاکلز 58 گرمی",
@@ -8499,12 +8499,12 @@
       "productUrl": "https://www.okala.com/product/269408"
     },
     {
-      "name": "کیک من سن کرم کاکائو درنا",
-      "oldPrice": 100000,
-      "newPrice": 95000,
+      "name": "كيك براوني با مغز كرم كاكائو درنا 65 گرمی",
+      "oldPrice": 70000,
+      "newPrice": 66500,
       "discount": 5,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/45915"
+      "productUrl": "https://www.okala.com/product/593565"
     },
     {
       "name": "نول گوشت گاردو 75 گرمی",
@@ -8531,6 +8531,14 @@
       "productUrl": "https://www.okala.com/product/932176"
     },
     {
+      "name": "نودل گوشت الیت 75 گرمی",
+      "oldPrice": 98000,
+      "newPrice": 83300,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/12202"
+    },
+    {
       "name": "نودل مرغ گاردو 75 گرمی",
       "oldPrice": 82000,
       "newPrice": 70520,
@@ -8539,28 +8547,20 @@
       "productUrl": "https://www.okala.com/product/906551"
     },
     {
-      "name": "نودل سبزیجات شف هو 65 گرمی",
-      "oldPrice": 155000,
-      "newPrice": 134850,
-      "discount": 13,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/280224"
-    },
-    {
-      "name": "نودل گوشت الیت 75 گرمی",
-      "oldPrice": 98000,
-      "newPrice": 84525,
-      "discount": 13,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/12202"
-    },
-    {
       "name": "روغن سرخ کردنی حاوی روغن ذرت توسکا لایت 1.35 کیلوگرمی",
       "oldPrice": 1725000,
       "newPrice": 1552500,
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/906253"
+    },
+    {
+      "name": "نودل سبزیجات شف هو 65 گرمی",
+      "oldPrice": 155000,
+      "newPrice": 139500,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/280224"
     },
     {
       "name": "نودل مرغ اليت 75 گرمی",
@@ -8579,22 +8579,6 @@
       "productUrl": "https://www.okala.com/product/268907"
     },
     {
-      "name": "نودل گوشت شف هو 65 گرمی",
-      "oldPrice": 155000,
-      "newPrice": 147033,
-      "discount": 5,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/279523"
-    },
-    {
-      "name": "نودل مرغ شف هو 65 گرمی",
-      "oldPrice": 155000,
-      "newPrice": 146475,
-      "discount": 5,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/279522"
-    },
-    {
       "name": "نودل قارچ و پنیر شف هو 65 گرمی",
       "oldPrice": 155000,
       "newPrice": 150350,
@@ -8603,12 +8587,36 @@
       "productUrl": "https://www.okala.com/product/304037"
     },
     {
-      "name": "دوغ گازدار آبعلی 250 میلی لیتری",
-      "oldPrice": 85000,
-      "newPrice": 59500,
+      "name": "نودل گوشت شف هو 65 گرمی",
+      "oldPrice": 155000,
+      "newPrice": 150350,
+      "discount": 3,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/279523"
+    },
+    {
+      "name": "نودل مرغ شف هو 65 گرمی",
+      "oldPrice": 155000,
+      "newPrice": 150350,
+      "discount": 3,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/279522"
+    },
+    {
+      "name": "پک شیر موز کاله 200 میلی لیتری بسته 3 عددی",
+      "oldPrice": 198000,
+      "newPrice": 138600,
       "discount": 30,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/190946"
+      "productUrl": "https://www.okala.com/product/1033154"
+    },
+    {
+      "name": "دوغ 250 میلی لیتری خوشگوار",
+      "oldPrice": 59900,
+      "newPrice": 44925,
+      "discount": 25,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/198955"
     },
     {
       "name": "پنیر کبابی هالومی کاله 200 گرمی",
@@ -8620,11 +8628,19 @@
     },
     {
       "name": "پنیر پروسس اسکوییز هالوپینو کاله 250 گرمی",
-      "oldPrice": 293000,
-      "newPrice": 234400,
+      "oldPrice": 327000,
+      "newPrice": 261600,
       "discount": 20,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/658664"
+    },
+    {
+      "name": "پنير آلفردو اسکوییز کاله 250 گرمی",
+      "oldPrice": 327000,
+      "newPrice": 261600,
+      "discount": 20,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/656474"
     },
     {
       "name": "پودر پنير پارمسان کاله 100 گرمی",
@@ -8635,12 +8651,12 @@
       "productUrl": "https://www.okala.com/product/621118"
     },
     {
-      "name": "پنیر پارمسان پودر شده کاله 80 گرمی",
-      "oldPrice": 330000,
-      "newPrice": 264000,
+      "name": "دوغ گازدار آبعلی 250 میلی لیتری",
+      "oldPrice": 85000,
+      "newPrice": 68000,
       "discount": 20,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/606214"
+      "productUrl": "https://www.okala.com/product/190946"
     },
     {
       "name": "دوغ گازدار نعنایی آبعلی 1 لیتری",
@@ -8659,20 +8675,20 @@
       "productUrl": "https://www.okala.com/product/273632"
     },
     {
-      "name": "دوغ 250 میلی لیتری خوشگوار",
-      "oldPrice": 59900,
-      "newPrice": 50118,
-      "discount": 16,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/198955"
-    },
-    {
       "name": "دوغ گازدار شمرون 280 میلی لیتری",
       "oldPrice": 85000,
-      "newPrice": 71825,
-      "discount": 15,
+      "newPrice": 71119,
+      "discount": 16,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/967682"
+    },
+    {
+      "name": "پک بستنی یخی بلوبری جیتو 64 گرمی بسته 3 عددی",
+      "oldPrice": 120000,
+      "newPrice": 102000,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/984441"
     },
     {
       "name": "کشک مایع اسکوییز کاله 250 گرمی",
@@ -8683,14 +8699,6 @@
       "productUrl": "https://www.okala.com/product/1010622"
     },
     {
-      "name": "دوغ گرماديده بدون گاز نعنایی خوشگوار 1.5 لیتری",
-      "oldPrice": 159000,
-      "newPrice": 135150,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/11249"
-    },
-    {
       "name": "پنير پيتزا رنده شده موزارلا کاله 500 گرمی",
       "oldPrice": 899000,
       "newPrice": 764150,
@@ -8699,12 +8707,12 @@
       "productUrl": "https://www.okala.com/product/283724"
     },
     {
-      "name": "دوغ بدون گاز نعنا و پونه کاله 1.5 لیتری",
-      "oldPrice": 210000,
-      "newPrice": 185493,
-      "discount": 11,
+      "name": "دوغ گرماديده بدون گاز نعنایی خوشگوار 1.5 لیتری",
+      "oldPrice": 159000,
+      "newPrice": 138330,
+      "discount": 13,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/560"
+      "productUrl": "https://www.okala.com/product/11249"
     },
     {
       "name": "پنیر خامه ای با پروتئین افزوده ویلی کاله 350 گرمی",
@@ -8713,6 +8721,14 @@
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/1010242"
+    },
+    {
+      "name": "دوغ بدون گاز نعنا و پونه کاله 1.5 لیتری",
+      "oldPrice": 210000,
+      "newPrice": 189000,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/560"
     },
     {
       "name": "كشك خشك قره قروت سمیه 25 گرمی",
@@ -8733,8 +8749,8 @@
     {
       "name": "دوغ گازدار تخمیری کاله 1.5 لیتری",
       "oldPrice": 210000,
-      "newPrice": 196497,
-      "discount": 6,
+      "newPrice": 195300,
+      "discount": 7,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/556"
     },
@@ -8747,28 +8763,12 @@
       "productUrl": "https://www.okala.com/product/6934"
     },
     {
-      "name": "پک بستنی یخی بلوبری جیتو 64 گرمی بسته 3 عددی",
-      "oldPrice": 120000,
-      "newPrice": 114000,
-      "discount": 5,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/984441"
-    },
-    {
       "name": "پنیر پیتزا پروسس رنده شده مطهر 180 گرمی",
       "oldPrice": 325000,
       "newPrice": 308750,
       "discount": 5,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/188518"
-    },
-    {
-      "name": "پک شیر موز کاله 200 میلی لیتری بسته 3 عددی",
-      "oldPrice": 198000,
-      "newPrice": 188100,
-      "discount": 5,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/1033154"
     },
     {
       "name": "شیر موز کاله 200 میلی لیتری",
@@ -8803,28 +8803,20 @@
       "productUrl": "https://www.okala.com/product/194079"
     },
     {
-      "name": "آبمیوه هلو پالپ دار رانی 240 میلی لیتری",
-      "oldPrice": 150000,
-      "newPrice": 102000,
-      "discount": 32,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/185536"
-    },
-    {
-      "name": "نوشیدنی ليموناد زمزم 1 لیتری",
-      "oldPrice": 125000,
-      "newPrice": 87500,
+      "name": "آبمیوه آلوئه ورا سن ایچ 1 لیتری",
+      "oldPrice": 300000,
+      "newPrice": 210000,
       "discount": 30,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/190828"
+      "productUrl": "https://www.okala.com/product/146775"
     },
     {
-      "name": "ليموناد زمزم 280 میلی لیتری",
-      "oldPrice": 84700,
-      "newPrice": 61407,
-      "discount": 27,
+      "name": "نوشیدنی انرژی زا هپی لایف 250 میلی لیتری",
+      "oldPrice": 160000,
+      "newPrice": 112000,
+      "discount": 30,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/190865"
+      "productUrl": "https://www.okala.com/product/605568"
     },
     {
       "name": "ماءالشعیر کلاسیک هي دي 320 میلی لیتری",
@@ -8843,33 +8835,9 @@
       "productUrl": "https://www.okala.com/product/466662"
     },
     {
-      "name": "نوشابه پرتقالی زيرو زمزم 1.5 لیتری",
-      "oldPrice": 140400,
-      "newPrice": 110916,
-      "discount": 21,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/611771"
-    },
-    {
-      "name": "نوشابه كولا زیرو زمزم 1.5 لیتری",
-      "oldPrice": 140400,
-      "newPrice": 109975,
-      "discount": 21,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/610602"
-    },
-    {
-      "name": "نوشابه کولا زمزم 1.5 لیتری",
-      "oldPrice": 140400,
-      "newPrice": 110565,
-      "discount": 21,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/2615"
-    },
-    {
       "name": "نوشابه پرتقالی زمزم 250 میلی لیتری",
       "oldPrice": 85000,
-      "newPrice": 67294,
+      "newPrice": 68000,
       "discount": 20,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/205994"
@@ -8891,12 +8859,60 @@
       "productUrl": "https://www.okala.com/product/194089"
     },
     {
+      "name": "نوشابه پرتقالی زيرو زمزم 1.5 لیتری",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/611771"
+    },
+    {
+      "name": "نوشابه كولا زیرو زمزم 1.5 لیتری",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/610602"
+    },
+    {
+      "name": "ليموناد زمزم 280 میلی لیتری",
+      "oldPrice": 84700,
+      "newPrice": 67760,
+      "discount": 20,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/190865"
+    },
+    {
+      "name": "نوشابه کولا زمزم 1.5 لیتری",
+      "oldPrice": 140400,
+      "newPrice": 112320,
+      "discount": 20,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/2615"
+    },
+    {
+      "name": "نوشیدنی ليموناد زمزم 1 لیتری",
+      "oldPrice": 125000,
+      "newPrice": 100000,
+      "discount": 20,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/190828"
+    },
+    {
       "name": "آبمیوه پرتقال پالپ دار رانی 240 میلی لیتری",
       "oldPrice": 120000,
       "newPrice": 99600,
       "discount": 17,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/185535"
+    },
+    {
+      "name": "آبمیوه هلو پالپ دار رانی 240 میلی لیتری",
+      "oldPrice": 150000,
+      "newPrice": 124500,
+      "discount": 17,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/185536"
     },
     {
       "name": "نوشابه موهیتو فرشی دی 1 لیتری",
@@ -8963,14 +8979,6 @@
       "productUrl": "https://www.okala.com/product/263780"
     },
     {
-      "name": "آبمیوه آلوئه ورا سن ایچ 1 لیتری",
-      "oldPrice": 300000,
-      "newPrice": 261000,
-      "discount": 13,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/146775"
-    },
-    {
       "name": "ماءالشعیر کلاسیک باربیکن 330 میلی لیتری",
       "oldPrice": 100000,
       "newPrice": 88330,
@@ -8985,6 +8993,14 @@
       "discount": 11,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/199876"
+    },
+    {
+      "name": "لیموناد خوشگوار 1 لیتری",
+      "oldPrice": 105000,
+      "newPrice": 92746,
+      "discount": 11,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/249608"
     },
     {
       "name": "نکتار پرتقال پالپ دارکامبی بلاک 1 لیتری سن ایچ",
@@ -9019,14 +9035,6 @@
       "productUrl": "https://www.okala.com/product/204239"
     },
     {
-      "name": "لیموناد خوشگوار 1 لیتری",
-      "oldPrice": 105000,
-      "newPrice": 93912,
-      "discount": 10,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/249608"
-    },
-    {
       "name": "نوشیدنی انرژي زا وان دی 250 میلی لیتری",
       "oldPrice": 135000,
       "newPrice": 121500,
@@ -9037,42 +9045,42 @@
     {
       "name": "نوشیدنی انرژی زا بدون شکر هپی لایف 250 گرمی",
       "oldPrice": 160000,
-      "newPrice": 143008,
+      "newPrice": 144000,
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/601900"
     },
     {
-      "name": "نوشیدنی انرژی زا هپی لایف 250 میلی لیتری",
-      "oldPrice": 160000,
-      "newPrice": 142864,
-      "discount": 10,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/605568"
-    },
-    {
       "name": "نوشیدنی طالبی و تخم شربت کیوب لند- 300 میلی لیتر",
       "oldPrice": 110000,
-      "newPrice": 102146,
-      "discount": 7,
+      "newPrice": 101200,
+      "discount": 8,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/293918"
     },
     {
       "name": "آبمیوه انگور سفید 200 سی سی سن ایچ",
       "oldPrice": 65000,
-      "newPrice": 60664,
-      "discount": 6,
+      "newPrice": 60359,
+      "discount": 7,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/23730"
     },
     {
       "name": "نوشیدنی نوشیدنی تخم شربتی انبه کیوب لند 300 میلی لیتری",
       "oldPrice": 110000,
-      "newPrice": 102432,
-      "discount": 6,
+      "newPrice": 101750,
+      "discount": 7,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/288116"
+    },
+    {
+      "name": "پک نوشیدنی ليموناد زمزم 280 میلی لیتری بسته 2 عددی",
+      "oldPrice": 169400,
+      "newPrice": 156695,
+      "discount": 7,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/913850"
     },
     {
       "name": "ماءالشعیر لیمویی باربیکن 330 میلی لیتری",
@@ -9081,6 +9089,14 @@
       "discount": 6,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/185533"
+    },
+    {
+      "name": "پک نوشیدنی گازدار ليموناد زمزم 280 میلی لیتری بسته 3 عددی",
+      "oldPrice": 254100,
+      "newPrice": 238854,
+      "discount": 6,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/629611"
     },
     {
       "name": "ماءالشعیر زیرو توبورگ 500 میلی لیتری",
@@ -9107,22 +9123,6 @@
       "productUrl": "https://www.okala.com/product/182711"
     },
     {
-      "name": "پک نوشیدنی گازدار ليموناد زمزم 280 میلی لیتری بسته 3 عددی",
-      "oldPrice": 254100,
-      "newPrice": 240251,
-      "discount": 5,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/629611"
-    },
-    {
-      "name": "پک نوشیدنی ليموناد زمزم 280 میلی لیتری بسته 2 عددی",
-      "oldPrice": 169400,
-      "newPrice": 160083,
-      "discount": 5,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/913850"
-    },
-    {
       "name": "آب معدنی طبیعی زمزم 1.5 لیتری",
       "oldPrice": 45000,
       "newPrice": 42750,
@@ -9133,7 +9133,7 @@
     {
       "name": "نوشیدنی گازدار انرژی زا بلک برن 500 میلی لیتری",
       "oldPrice": 250000,
-      "newPrice": 236600,
+      "newPrice": 236250,
       "discount": 5,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/198750"
@@ -9141,7 +9141,7 @@
     {
       "name": "نوشیدنی انرژی زا لیمویی بدون شکر هپی لایف 250 گرمی",
       "oldPrice": 160000,
-      "newPrice": 151392,
+      "newPrice": 151104,
       "discount": 5,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/657900"
@@ -9149,7 +9149,7 @@
     {
       "name": "نوشیدنی انرژی زا بلوبری بدون شکر هپی لایف 250 میلی لیتری",
       "oldPrice": 160000,
-      "newPrice": 151328,
+      "newPrice": 150992,
       "discount": 5,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/662686"
@@ -9163,20 +9163,20 @@
       "productUrl": "https://www.okala.com/product/426437"
     },
     {
-      "name": "کرم کنجد بدون شکر زومر 250 گرمی",
-      "oldPrice": 395000,
-      "newPrice": 296250,
-      "discount": 25,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/715780"
-    },
-    {
       "name": "کرم کنجد بیسکویتی زومر 250 گرمی",
       "oldPrice": 356000,
       "newPrice": 267000,
       "discount": 25,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/715774"
+    },
+    {
+      "name": "کرم کنجد بدون شکر زومر 250 گرمی",
+      "oldPrice": 395000,
+      "newPrice": 296250,
+      "discount": 25,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/715780"
     },
     {
       "name": "کرم کنجد قهوه زومر 250 گرمی",
@@ -9187,20 +9187,20 @@
       "productUrl": "https://www.okala.com/product/715778"
     },
     {
-      "name": "سس پستو ریحان رشد 220 گرمی",
-      "oldPrice": 450000,
-      "newPrice": 382500,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/267940"
-    },
-    {
       "name": "سس پستو چیلی رشد 220 گرمی",
       "oldPrice": 275000,
       "newPrice": 233750,
       "discount": 15,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/267941"
+    },
+    {
+      "name": "سس پستو ریحان رشد 220 گرمی",
+      "oldPrice": 450000,
+      "newPrice": 382500,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/267940"
     },
     {
       "name": "پودر کیک آناناس رشد 500 گرمی",
@@ -9277,18 +9277,10 @@
     {
       "name": "پودر ماشین لباسشویی پرسیل مدل Premium وزن 600 گرمی",
       "oldPrice": 244800,
-      "newPrice": 146880,
-      "discount": 40,
+      "newPrice": 171360,
+      "discount": 30,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/196678"
-    },
-    {
-      "name": "مایع ظرفشویی پریل مدل Aloe Vera حجم 1 لیتر",
-      "oldPrice": 328000,
-      "newPrice": 213200,
-      "discount": 35,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/965674"
     },
     {
       "name": "مایع لباسشویی تاژ مدل مشکین شوی 1 کیلوگرمی",
@@ -9297,6 +9289,14 @@
       "discount": 30,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/194911"
+    },
+    {
+      "name": "مایع ظرفشویی پریل مدل Aloe Vera حجم 1 لیتر",
+      "oldPrice": 328000,
+      "newPrice": 246000,
+      "discount": 25,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/965674"
     },
     {
       "name": "مایع لباسشویی پرسیل مدل Lavender حجم 1.1 لیتر",
@@ -9379,30 +9379,6 @@
       "productUrl": "https://www.okala.com/product/197201"
     },
     {
-      "name": "مایع سفید کننده دامستوس سفید بدون رایحه 750 میلی لیتری",
-      "oldPrice": 246000,
-      "newPrice": 216480,
-      "discount": 12,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/13632"
-    },
-    {
-      "name": "مایع جرمگیر صاف 680 میلی لیتری",
-      "oldPrice": 121300,
-      "newPrice": 107435,
-      "discount": 11,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/196327"
-    },
-    {
-      "name": "سفیدکننده سطوح دامستوس آبی با رایحه اکالیپتوس 750 میلی لیتری",
-      "oldPrice": 200000,
-      "newPrice": 176660,
-      "discount": 11,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/150221"
-    },
-    {
       "name": "مایع ظرفشویی پریل مدل Ultra با رایحه لاوندر 1 لیتری",
       "oldPrice": 280200,
       "newPrice": 252180,
@@ -9411,12 +9387,36 @@
       "productUrl": "https://www.okala.com/product/196674"
     },
     {
+      "name": "مایع جرمگیر صاف 680 میلی لیتری",
+      "oldPrice": 121300,
+      "newPrice": 109170,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/196327"
+    },
+    {
+      "name": "سفیدکننده سطوح دامستوس آبی با رایحه اکالیپتوس 750 میلی لیتری",
+      "oldPrice": 200000,
+      "newPrice": 180000,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/150221"
+    },
+    {
       "name": "سفید کننده سطوح دامستوس زرد با رایحه لیمو 750 میلی لیتری",
       "oldPrice": 200000,
       "newPrice": 180000,
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/150222"
+    },
+    {
+      "name": "مایع سفید کننده دامستوس سفید بدون رایحه 750 میلی لیتری",
+      "oldPrice": 246000,
+      "newPrice": 221400,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/13632"
     },
     {
       "name": "مایع سفید کننده دامستوس سبز با رایحه کاج 750 میلی لیتری",
@@ -9477,16 +9477,16 @@
     {
       "name": "تن ماهی در روغن گیاهی بدر 180 گرمی",
       "oldPrice": 290000,
-      "newPrice": 275500,
-      "discount": 5,
+      "newPrice": 232000,
+      "discount": 20,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/645593"
     },
     {
       "name": "کنسرو مایه املت سان گل 380 گرمی",
       "oldPrice": 195000,
-      "newPrice": 185250,
-      "discount": 5,
+      "newPrice": 165750,
+      "discount": 15,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/288259"
     },
@@ -9537,14 +9537,6 @@
       "discount": 20,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/185288"
-    },
-    {
-      "name": "نوار بهداشتی مای لیدی مدل Sensitive پنبه ای ضخیم سایز بزرگ بنفش بسته 10 عددی",
-      "oldPrice": 155000,
-      "newPrice": 124000,
-      "discount": 20,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/752410"
     },
     {
       "name": "شامپو موهای چرب و نازک 400 گرمی اکتیو",
@@ -9611,6 +9603,14 @@
       "productUrl": "https://www.okala.com/product/21952"
     },
     {
+      "name": "نوار بهداشتی مای لیدی مدل Sensitive پنبه ای ضخیم سایز بزرگ بنفش بسته 10 عددی",
+      "oldPrice": 155000,
+      "newPrice": 139500,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/752410"
+    },
+    {
       "name": "نوار بهداشتی شب مای لیدی مدل Ultra پنبه ای نازک سایز خیلی بزرگ بسته 7 عددی",
       "oldPrice": 154500,
       "newPrice": 143685,
@@ -9643,28 +9643,12 @@
       "productUrl": "https://www.okala.com/product/715782"
     },
     {
-      "name": "حلوا ارده شکری حلوای عقاب 100 گرمی",
-      "oldPrice": 157000,
-      "newPrice": 125600,
-      "discount": 20,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/1017"
-    },
-    {
       "name": "ارده حلوای عقاب 600 گرمی",
       "oldPrice": 952000,
       "newPrice": 856800,
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/53278"
-    },
-    {
-      "name": "ارده کنجد عقاب 300 گرمی",
-      "oldPrice": 501000,
-      "newPrice": 450900,
-      "discount": 10,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/270977"
     },
     {
       "name": "شیره خرما عقاب- 450 گرم",
@@ -9675,12 +9659,28 @@
       "productUrl": "https://www.okala.com/product/263482"
     },
     {
+      "name": "ارده کنجد عقاب 300 گرمی",
+      "oldPrice": 501000,
+      "newPrice": 450900,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/270977"
+    },
+    {
       "name": "حلوا ارده ساده حلوای عقاب 400 گرمی",
       "oldPrice": 579000,
       "newPrice": 521100,
       "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/74"
+    },
+    {
+      "name": "حلوا ارده شکری حلوای عقاب 100 گرمی",
+      "oldPrice": 157000,
+      "newPrice": 141300,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/1017"
     },
     {
       "name": "زغال کبابی خودسوز مازی 900 گرمی",
@@ -17981,14 +17981,6 @@
       "pages": 16,
       "products": [
         {
-          "name": "پنیر کم چرب لبنه آنا 350 گرمی",
-          "oldPrice": 270000,
-          "newPrice": 189000,
-          "discount": 30,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/197621"
-        },
-        {
           "name": "پنیر گوسفندی پنج ستاره آمل کاله 200 گرمی",
           "oldPrice": 260000,
           "newPrice": 208000,
@@ -18003,6 +17995,14 @@
           "discount": 15,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/203287"
+        },
+        {
+          "name": "پنیر کم چرب لبنه آنا 350 گرمی",
+          "oldPrice": 270000,
+          "newPrice": 229500,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/197621"
         },
         {
           "name": "پنير زيره پنج ستاره آمل کاله 200 گرمی",
@@ -18045,14 +18045,6 @@
           "productUrl": "https://www.okala.com/product/13402"
         },
         {
-          "name": "پنیر یونانی آلیما 300 گرمی",
-          "oldPrice": 259000,
-          "newPrice": 233100,
-          "discount": 10,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/233704"
-        },
-        {
           "name": "پنیر پروبیوتیک کم چرب و کم نمک فتا دوشه هراز 300 گرمی",
           "oldPrice": 245000,
           "newPrice": 220500,
@@ -18083,6 +18075,14 @@
           "discount": 5,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/195882"
+        },
+        {
+          "name": "شیر قهوه موکا مزرعه ماهشام 220 میلی لیتری",
+          "oldPrice": 75700,
+          "newPrice": 71915,
+          "discount": 5,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/185255"
         },
         {
           "name": "ماست کم چرب 1.4% چربی سون 1.8 کیلوگرمی",
@@ -18125,14 +18125,6 @@
           "productUrl": "https://www.okala.com/product/19707"
         },
         {
-          "name": "بیسکویت مادر ویتانا 140 گرمی",
-          "oldPrice": 110000,
-          "newPrice": 77000,
-          "discount": 30,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/5225"
-        },
-        {
           "name": "اسنک پاف باربیکیو کینوا کینوفیت 50 گرمی",
           "oldPrice": 220000,
           "newPrice": 165000,
@@ -18165,14 +18157,6 @@
           "productUrl": "https://www.okala.com/product/722510"
         },
         {
-          "name": "بیسکویت تارت قلبی با فرآورده شکلاتی نیکا 64 گرمی",
-          "oldPrice": 60000,
-          "newPrice": 49500,
-          "discount": 17,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/16560"
-        },
-        {
           "name": "نی شیر شکلات 5 عددی پیکولا",
           "oldPrice": 148000,
           "newPrice": 124320,
@@ -18197,14 +18181,6 @@
           "productUrl": "https://www.okala.com/product/277382"
         },
         {
-          "name": "بيسكويت مادر نارگيلی ویتانا 70 گرمی",
-          "oldPrice": 60000,
-          "newPrice": 51750,
-          "discount": 13,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/9718"
-        },
-        {
           "name": "اسنک طلایی پنیری مزپف مزمز 90 گرمی",
           "oldPrice": 120000,
           "newPrice": 104400,
@@ -18219,6 +18195,14 @@
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/281854"
+        },
+        {
+          "name": "بيسكويت مادر نارگيلی ویتانا 70 گرمی",
+          "oldPrice": 60000,
+          "newPrice": 54000,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/9718"
         },
         {
           "name": "کیک کلاسیک کاکائویی مزمز 70 گرمی",
@@ -18245,12 +18229,28 @@
           "productUrl": "https://www.okala.com/product/16587"
         },
         {
+          "name": "بیسکویت مادر ویتانا 140 گرمی",
+          "oldPrice": 110000,
+          "newPrice": 99000,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/5225"
+        },
+        {
           "name": "چیپس خلالی نمکی مزمز 180 گرمی",
           "oldPrice": 275000,
           "newPrice": 247500,
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/688"
+        },
+        {
+          "name": "بیسکویت تارت قلبی با فرآورده شکلاتی نیکا 64 گرمی",
+          "oldPrice": 60000,
+          "newPrice": 54000,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/16560"
         },
         {
           "name": "پاپ کورن پنیری مزمز 60 گرمی",
@@ -18269,12 +18269,12 @@
           "productUrl": "https://www.okala.com/product/22008"
         },
         {
-          "name": "كيك براوني با مغز كرم كاكائو درنا 65 گرمی",
-          "oldPrice": 70000,
-          "newPrice": 65331,
+          "name": "کیک معینی پور 65 گرمی",
+          "oldPrice": 66000,
+          "newPrice": 61597,
           "discount": 6,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/593565"
+          "productUrl": "https://www.okala.com/product/252075"
         },
         {
           "name": "استیک ذرت و سیب زمینی پنیری چاکلز 58 گرمی",
@@ -18293,12 +18293,12 @@
           "productUrl": "https://www.okala.com/product/269408"
         },
         {
-          "name": "کیک من سن کرم کاکائو درنا",
-          "oldPrice": 100000,
-          "newPrice": 95000,
+          "name": "كيك براوني با مغز كرم كاكائو درنا 65 گرمی",
+          "oldPrice": 70000,
+          "newPrice": 66500,
           "discount": 5,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/45915"
+          "productUrl": "https://www.okala.com/product/593565"
         },
         {
           "name": "نول گوشت گاردو 75 گرمی",
@@ -18325,6 +18325,14 @@
           "productUrl": "https://www.okala.com/product/932176"
         },
         {
+          "name": "نودل گوشت الیت 75 گرمی",
+          "oldPrice": 98000,
+          "newPrice": 83300,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/12202"
+        },
+        {
           "name": "نودل مرغ گاردو 75 گرمی",
           "oldPrice": 82000,
           "newPrice": 70520,
@@ -18333,28 +18341,20 @@
           "productUrl": "https://www.okala.com/product/906551"
         },
         {
-          "name": "نودل سبزیجات شف هو 65 گرمی",
-          "oldPrice": 155000,
-          "newPrice": 134850,
-          "discount": 13,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/280224"
-        },
-        {
-          "name": "نودل گوشت الیت 75 گرمی",
-          "oldPrice": 98000,
-          "newPrice": 84525,
-          "discount": 13,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/12202"
-        },
-        {
           "name": "روغن سرخ کردنی حاوی روغن ذرت توسکا لایت 1.35 کیلوگرمی",
           "oldPrice": 1725000,
           "newPrice": 1552500,
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/906253"
+        },
+        {
+          "name": "نودل سبزیجات شف هو 65 گرمی",
+          "oldPrice": 155000,
+          "newPrice": 139500,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/280224"
         },
         {
           "name": "نودل مرغ اليت 75 گرمی",
@@ -18373,22 +18373,6 @@
           "productUrl": "https://www.okala.com/product/268907"
         },
         {
-          "name": "نودل گوشت شف هو 65 گرمی",
-          "oldPrice": 155000,
-          "newPrice": 147033,
-          "discount": 5,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/279523"
-        },
-        {
-          "name": "نودل مرغ شف هو 65 گرمی",
-          "oldPrice": 155000,
-          "newPrice": 146475,
-          "discount": 5,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/279522"
-        },
-        {
           "name": "نودل قارچ و پنیر شف هو 65 گرمی",
           "oldPrice": 155000,
           "newPrice": 150350,
@@ -18397,12 +18381,36 @@
           "productUrl": "https://www.okala.com/product/304037"
         },
         {
-          "name": "دوغ گازدار آبعلی 250 میلی لیتری",
-          "oldPrice": 85000,
-          "newPrice": 59500,
+          "name": "نودل گوشت شف هو 65 گرمی",
+          "oldPrice": 155000,
+          "newPrice": 150350,
+          "discount": 3,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/279523"
+        },
+        {
+          "name": "نودل مرغ شف هو 65 گرمی",
+          "oldPrice": 155000,
+          "newPrice": 150350,
+          "discount": 3,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/279522"
+        },
+        {
+          "name": "پک شیر موز کاله 200 میلی لیتری بسته 3 عددی",
+          "oldPrice": 198000,
+          "newPrice": 138600,
           "discount": 30,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/190946"
+          "productUrl": "https://www.okala.com/product/1033154"
+        },
+        {
+          "name": "دوغ 250 میلی لیتری خوشگوار",
+          "oldPrice": 59900,
+          "newPrice": 44925,
+          "discount": 25,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/198955"
         },
         {
           "name": "پنیر کبابی هالومی کاله 200 گرمی",
@@ -18414,11 +18422,19 @@
         },
         {
           "name": "پنیر پروسس اسکوییز هالوپینو کاله 250 گرمی",
-          "oldPrice": 293000,
-          "newPrice": 234400,
+          "oldPrice": 327000,
+          "newPrice": 261600,
           "discount": 20,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/658664"
+        },
+        {
+          "name": "پنير آلفردو اسکوییز کاله 250 گرمی",
+          "oldPrice": 327000,
+          "newPrice": 261600,
+          "discount": 20,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/656474"
         },
         {
           "name": "پودر پنير پارمسان کاله 100 گرمی",
@@ -18429,12 +18445,12 @@
           "productUrl": "https://www.okala.com/product/621118"
         },
         {
-          "name": "پنیر پارمسان پودر شده کاله 80 گرمی",
-          "oldPrice": 330000,
-          "newPrice": 264000,
+          "name": "دوغ گازدار آبعلی 250 میلی لیتری",
+          "oldPrice": 85000,
+          "newPrice": 68000,
           "discount": 20,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/606214"
+          "productUrl": "https://www.okala.com/product/190946"
         },
         {
           "name": "دوغ گازدار نعنایی آبعلی 1 لیتری",
@@ -18453,20 +18469,20 @@
           "productUrl": "https://www.okala.com/product/273632"
         },
         {
-          "name": "دوغ 250 میلی لیتری خوشگوار",
-          "oldPrice": 59900,
-          "newPrice": 50118,
-          "discount": 16,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/198955"
-        },
-        {
           "name": "دوغ گازدار شمرون 280 میلی لیتری",
           "oldPrice": 85000,
-          "newPrice": 71825,
-          "discount": 15,
+          "newPrice": 71119,
+          "discount": 16,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/967682"
+        },
+        {
+          "name": "پک بستنی یخی بلوبری جیتو 64 گرمی بسته 3 عددی",
+          "oldPrice": 120000,
+          "newPrice": 102000,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/984441"
         },
         {
           "name": "کشک مایع اسکوییز کاله 250 گرمی",
@@ -18477,14 +18493,6 @@
           "productUrl": "https://www.okala.com/product/1010622"
         },
         {
-          "name": "دوغ گرماديده بدون گاز نعنایی خوشگوار 1.5 لیتری",
-          "oldPrice": 159000,
-          "newPrice": 135150,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/11249"
-        },
-        {
           "name": "پنير پيتزا رنده شده موزارلا کاله 500 گرمی",
           "oldPrice": 899000,
           "newPrice": 764150,
@@ -18493,12 +18501,12 @@
           "productUrl": "https://www.okala.com/product/283724"
         },
         {
-          "name": "دوغ بدون گاز نعنا و پونه کاله 1.5 لیتری",
-          "oldPrice": 210000,
-          "newPrice": 185493,
-          "discount": 11,
+          "name": "دوغ گرماديده بدون گاز نعنایی خوشگوار 1.5 لیتری",
+          "oldPrice": 159000,
+          "newPrice": 138330,
+          "discount": 13,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/560"
+          "productUrl": "https://www.okala.com/product/11249"
         },
         {
           "name": "پنیر خامه ای با پروتئین افزوده ویلی کاله 350 گرمی",
@@ -18507,6 +18515,14 @@
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/1010242"
+        },
+        {
+          "name": "دوغ بدون گاز نعنا و پونه کاله 1.5 لیتری",
+          "oldPrice": 210000,
+          "newPrice": 189000,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/560"
         },
         {
           "name": "كشك خشك قره قروت سمیه 25 گرمی",
@@ -18527,8 +18543,8 @@
         {
           "name": "دوغ گازدار تخمیری کاله 1.5 لیتری",
           "oldPrice": 210000,
-          "newPrice": 196497,
-          "discount": 6,
+          "newPrice": 195300,
+          "discount": 7,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/556"
         },
@@ -18541,28 +18557,12 @@
           "productUrl": "https://www.okala.com/product/6934"
         },
         {
-          "name": "پک بستنی یخی بلوبری جیتو 64 گرمی بسته 3 عددی",
-          "oldPrice": 120000,
-          "newPrice": 114000,
-          "discount": 5,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/984441"
-        },
-        {
           "name": "پنیر پیتزا پروسس رنده شده مطهر 180 گرمی",
           "oldPrice": 325000,
           "newPrice": 308750,
           "discount": 5,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/188518"
-        },
-        {
-          "name": "پک شیر موز کاله 200 میلی لیتری بسته 3 عددی",
-          "oldPrice": 198000,
-          "newPrice": 188100,
-          "discount": 5,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/1033154"
         },
         {
           "name": "شیر موز کاله 200 میلی لیتری",
@@ -18597,28 +18597,20 @@
           "productUrl": "https://www.okala.com/product/194079"
         },
         {
-          "name": "آبمیوه هلو پالپ دار رانی 240 میلی لیتری",
-          "oldPrice": 150000,
-          "newPrice": 102000,
-          "discount": 32,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/185536"
-        },
-        {
-          "name": "نوشیدنی ليموناد زمزم 1 لیتری",
-          "oldPrice": 125000,
-          "newPrice": 87500,
+          "name": "آبمیوه آلوئه ورا سن ایچ 1 لیتری",
+          "oldPrice": 300000,
+          "newPrice": 210000,
           "discount": 30,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/190828"
+          "productUrl": "https://www.okala.com/product/146775"
         },
         {
-          "name": "ليموناد زمزم 280 میلی لیتری",
-          "oldPrice": 84700,
-          "newPrice": 61407,
-          "discount": 27,
+          "name": "نوشیدنی انرژی زا هپی لایف 250 میلی لیتری",
+          "oldPrice": 160000,
+          "newPrice": 112000,
+          "discount": 30,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/190865"
+          "productUrl": "https://www.okala.com/product/605568"
         },
         {
           "name": "ماءالشعیر کلاسیک هي دي 320 میلی لیتری",
@@ -18637,33 +18629,9 @@
           "productUrl": "https://www.okala.com/product/466662"
         },
         {
-          "name": "نوشابه پرتقالی زيرو زمزم 1.5 لیتری",
-          "oldPrice": 140400,
-          "newPrice": 110916,
-          "discount": 21,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/611771"
-        },
-        {
-          "name": "نوشابه كولا زیرو زمزم 1.5 لیتری",
-          "oldPrice": 140400,
-          "newPrice": 109975,
-          "discount": 21,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/610602"
-        },
-        {
-          "name": "نوشابه کولا زمزم 1.5 لیتری",
-          "oldPrice": 140400,
-          "newPrice": 110565,
-          "discount": 21,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/2615"
-        },
-        {
           "name": "نوشابه پرتقالی زمزم 250 میلی لیتری",
           "oldPrice": 85000,
-          "newPrice": 67294,
+          "newPrice": 68000,
           "discount": 20,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/205994"
@@ -18685,12 +18653,60 @@
           "productUrl": "https://www.okala.com/product/194089"
         },
         {
+          "name": "نوشابه پرتقالی زيرو زمزم 1.5 لیتری",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/611771"
+        },
+        {
+          "name": "نوشابه كولا زیرو زمزم 1.5 لیتری",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/610602"
+        },
+        {
+          "name": "ليموناد زمزم 280 میلی لیتری",
+          "oldPrice": 84700,
+          "newPrice": 67760,
+          "discount": 20,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/190865"
+        },
+        {
+          "name": "نوشابه کولا زمزم 1.5 لیتری",
+          "oldPrice": 140400,
+          "newPrice": 112320,
+          "discount": 20,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/2615"
+        },
+        {
+          "name": "نوشیدنی ليموناد زمزم 1 لیتری",
+          "oldPrice": 125000,
+          "newPrice": 100000,
+          "discount": 20,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/190828"
+        },
+        {
           "name": "آبمیوه پرتقال پالپ دار رانی 240 میلی لیتری",
           "oldPrice": 120000,
           "newPrice": 99600,
           "discount": 17,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/185535"
+        },
+        {
+          "name": "آبمیوه هلو پالپ دار رانی 240 میلی لیتری",
+          "oldPrice": 150000,
+          "newPrice": 124500,
+          "discount": 17,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/185536"
         },
         {
           "name": "نوشابه موهیتو فرشی دی 1 لیتری",
@@ -18757,14 +18773,6 @@
           "productUrl": "https://www.okala.com/product/263780"
         },
         {
-          "name": "آبمیوه آلوئه ورا سن ایچ 1 لیتری",
-          "oldPrice": 300000,
-          "newPrice": 261000,
-          "discount": 13,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/146775"
-        },
-        {
           "name": "ماءالشعیر کلاسیک باربیکن 330 میلی لیتری",
           "oldPrice": 100000,
           "newPrice": 88330,
@@ -18779,6 +18787,14 @@
           "discount": 11,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/199876"
+        },
+        {
+          "name": "لیموناد خوشگوار 1 لیتری",
+          "oldPrice": 105000,
+          "newPrice": 92746,
+          "discount": 11,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/249608"
         },
         {
           "name": "نکتار پرتقال پالپ دارکامبی بلاک 1 لیتری سن ایچ",
@@ -18813,14 +18829,6 @@
           "productUrl": "https://www.okala.com/product/204239"
         },
         {
-          "name": "لیموناد خوشگوار 1 لیتری",
-          "oldPrice": 105000,
-          "newPrice": 93912,
-          "discount": 10,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/249608"
-        },
-        {
           "name": "نوشیدنی انرژي زا وان دی 250 میلی لیتری",
           "oldPrice": 135000,
           "newPrice": 121500,
@@ -18831,42 +18839,42 @@
         {
           "name": "نوشیدنی انرژی زا بدون شکر هپی لایف 250 گرمی",
           "oldPrice": 160000,
-          "newPrice": 143008,
+          "newPrice": 144000,
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/601900"
         },
         {
-          "name": "نوشیدنی انرژی زا هپی لایف 250 میلی لیتری",
-          "oldPrice": 160000,
-          "newPrice": 142864,
-          "discount": 10,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/605568"
-        },
-        {
           "name": "نوشیدنی طالبی و تخم شربت کیوب لند- 300 میلی لیتر",
           "oldPrice": 110000,
-          "newPrice": 102146,
-          "discount": 7,
+          "newPrice": 101200,
+          "discount": 8,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/293918"
         },
         {
           "name": "آبمیوه انگور سفید 200 سی سی سن ایچ",
           "oldPrice": 65000,
-          "newPrice": 60664,
-          "discount": 6,
+          "newPrice": 60359,
+          "discount": 7,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/23730"
         },
         {
           "name": "نوشیدنی نوشیدنی تخم شربتی انبه کیوب لند 300 میلی لیتری",
           "oldPrice": 110000,
-          "newPrice": 102432,
-          "discount": 6,
+          "newPrice": 101750,
+          "discount": 7,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/288116"
+        },
+        {
+          "name": "پک نوشیدنی ليموناد زمزم 280 میلی لیتری بسته 2 عددی",
+          "oldPrice": 169400,
+          "newPrice": 156695,
+          "discount": 7,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/913850"
         },
         {
           "name": "ماءالشعیر لیمویی باربیکن 330 میلی لیتری",
@@ -18875,6 +18883,14 @@
           "discount": 6,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/185533"
+        },
+        {
+          "name": "پک نوشیدنی گازدار ليموناد زمزم 280 میلی لیتری بسته 3 عددی",
+          "oldPrice": 254100,
+          "newPrice": 238854,
+          "discount": 6,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/629611"
         },
         {
           "name": "ماءالشعیر زیرو توبورگ 500 میلی لیتری",
@@ -18901,22 +18917,6 @@
           "productUrl": "https://www.okala.com/product/182711"
         },
         {
-          "name": "پک نوشیدنی گازدار ليموناد زمزم 280 میلی لیتری بسته 3 عددی",
-          "oldPrice": 254100,
-          "newPrice": 240251,
-          "discount": 5,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/629611"
-        },
-        {
-          "name": "پک نوشیدنی ليموناد زمزم 280 میلی لیتری بسته 2 عددی",
-          "oldPrice": 169400,
-          "newPrice": 160083,
-          "discount": 5,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/913850"
-        },
-        {
           "name": "آب معدنی طبیعی زمزم 1.5 لیتری",
           "oldPrice": 45000,
           "newPrice": 42750,
@@ -18927,7 +18927,7 @@
         {
           "name": "نوشیدنی گازدار انرژی زا بلک برن 500 میلی لیتری",
           "oldPrice": 250000,
-          "newPrice": 236600,
+          "newPrice": 236250,
           "discount": 5,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/198750"
@@ -18935,7 +18935,7 @@
         {
           "name": "نوشیدنی انرژی زا لیمویی بدون شکر هپی لایف 250 گرمی",
           "oldPrice": 160000,
-          "newPrice": 151392,
+          "newPrice": 151104,
           "discount": 5,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/657900"
@@ -18943,7 +18943,7 @@
         {
           "name": "نوشیدنی انرژی زا بلوبری بدون شکر هپی لایف 250 میلی لیتری",
           "oldPrice": 160000,
-          "newPrice": 151328,
+          "newPrice": 150992,
           "discount": 5,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/662686"
@@ -18957,20 +18957,20 @@
           "productUrl": "https://www.okala.com/product/426437"
         },
         {
-          "name": "کرم کنجد بدون شکر زومر 250 گرمی",
-          "oldPrice": 395000,
-          "newPrice": 296250,
-          "discount": 25,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/715780"
-        },
-        {
           "name": "کرم کنجد بیسکویتی زومر 250 گرمی",
           "oldPrice": 356000,
           "newPrice": 267000,
           "discount": 25,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/715774"
+        },
+        {
+          "name": "کرم کنجد بدون شکر زومر 250 گرمی",
+          "oldPrice": 395000,
+          "newPrice": 296250,
+          "discount": 25,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/715780"
         },
         {
           "name": "کرم کنجد قهوه زومر 250 گرمی",
@@ -18981,20 +18981,20 @@
           "productUrl": "https://www.okala.com/product/715778"
         },
         {
-          "name": "سس پستو ریحان رشد 220 گرمی",
-          "oldPrice": 450000,
-          "newPrice": 382500,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/267940"
-        },
-        {
           "name": "سس پستو چیلی رشد 220 گرمی",
           "oldPrice": 275000,
           "newPrice": 233750,
           "discount": 15,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/267941"
+        },
+        {
+          "name": "سس پستو ریحان رشد 220 گرمی",
+          "oldPrice": 450000,
+          "newPrice": 382500,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/267940"
         },
         {
           "name": "پودر کیک آناناس رشد 500 گرمی",
@@ -19071,18 +19071,10 @@
         {
           "name": "پودر ماشین لباسشویی پرسیل مدل Premium وزن 600 گرمی",
           "oldPrice": 244800,
-          "newPrice": 146880,
-          "discount": 40,
+          "newPrice": 171360,
+          "discount": 30,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/196678"
-        },
-        {
-          "name": "مایع ظرفشویی پریل مدل Aloe Vera حجم 1 لیتر",
-          "oldPrice": 328000,
-          "newPrice": 213200,
-          "discount": 35,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/965674"
         },
         {
           "name": "مایع لباسشویی تاژ مدل مشکین شوی 1 کیلوگرمی",
@@ -19091,6 +19083,14 @@
           "discount": 30,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/194911"
+        },
+        {
+          "name": "مایع ظرفشویی پریل مدل Aloe Vera حجم 1 لیتر",
+          "oldPrice": 328000,
+          "newPrice": 246000,
+          "discount": 25,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/965674"
         },
         {
           "name": "مایع لباسشویی پرسیل مدل Lavender حجم 1.1 لیتر",
@@ -19173,30 +19173,6 @@
           "productUrl": "https://www.okala.com/product/197201"
         },
         {
-          "name": "مایع سفید کننده دامستوس سفید بدون رایحه 750 میلی لیتری",
-          "oldPrice": 246000,
-          "newPrice": 216480,
-          "discount": 12,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/13632"
-        },
-        {
-          "name": "مایع جرمگیر صاف 680 میلی لیتری",
-          "oldPrice": 121300,
-          "newPrice": 107435,
-          "discount": 11,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/196327"
-        },
-        {
-          "name": "سفیدکننده سطوح دامستوس آبی با رایحه اکالیپتوس 750 میلی لیتری",
-          "oldPrice": 200000,
-          "newPrice": 176660,
-          "discount": 11,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/150221"
-        },
-        {
           "name": "مایع ظرفشویی پریل مدل Ultra با رایحه لاوندر 1 لیتری",
           "oldPrice": 280200,
           "newPrice": 252180,
@@ -19205,12 +19181,36 @@
           "productUrl": "https://www.okala.com/product/196674"
         },
         {
+          "name": "مایع جرمگیر صاف 680 میلی لیتری",
+          "oldPrice": 121300,
+          "newPrice": 109170,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/196327"
+        },
+        {
+          "name": "سفیدکننده سطوح دامستوس آبی با رایحه اکالیپتوس 750 میلی لیتری",
+          "oldPrice": 200000,
+          "newPrice": 180000,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/150221"
+        },
+        {
           "name": "سفید کننده سطوح دامستوس زرد با رایحه لیمو 750 میلی لیتری",
           "oldPrice": 200000,
           "newPrice": 180000,
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/150222"
+        },
+        {
+          "name": "مایع سفید کننده دامستوس سفید بدون رایحه 750 میلی لیتری",
+          "oldPrice": 246000,
+          "newPrice": 221400,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/13632"
         },
         {
           "name": "مایع سفید کننده دامستوس سبز با رایحه کاج 750 میلی لیتری",
@@ -19271,16 +19271,16 @@
         {
           "name": "تن ماهی در روغن گیاهی بدر 180 گرمی",
           "oldPrice": 290000,
-          "newPrice": 275500,
-          "discount": 5,
+          "newPrice": 232000,
+          "discount": 20,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/645593"
         },
         {
           "name": "کنسرو مایه املت سان گل 380 گرمی",
           "oldPrice": 195000,
-          "newPrice": 185250,
-          "discount": 5,
+          "newPrice": 165750,
+          "discount": 15,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/288259"
         },
@@ -19331,14 +19331,6 @@
           "discount": 20,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/185288"
-        },
-        {
-          "name": "نوار بهداشتی مای لیدی مدل Sensitive پنبه ای ضخیم سایز بزرگ بنفش بسته 10 عددی",
-          "oldPrice": 155000,
-          "newPrice": 124000,
-          "discount": 20,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/752410"
         },
         {
           "name": "شامپو موهای چرب و نازک 400 گرمی اکتیو",
@@ -19405,6 +19397,14 @@
           "productUrl": "https://www.okala.com/product/21952"
         },
         {
+          "name": "نوار بهداشتی مای لیدی مدل Sensitive پنبه ای ضخیم سایز بزرگ بنفش بسته 10 عددی",
+          "oldPrice": 155000,
+          "newPrice": 139500,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/752410"
+        },
+        {
           "name": "نوار بهداشتی شب مای لیدی مدل Ultra پنبه ای نازک سایز خیلی بزرگ بسته 7 عددی",
           "oldPrice": 154500,
           "newPrice": 143685,
@@ -19437,28 +19437,12 @@
           "productUrl": "https://www.okala.com/product/715782"
         },
         {
-          "name": "حلوا ارده شکری حلوای عقاب 100 گرمی",
-          "oldPrice": 157000,
-          "newPrice": 125600,
-          "discount": 20,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/1017"
-        },
-        {
           "name": "ارده حلوای عقاب 600 گرمی",
           "oldPrice": 952000,
           "newPrice": 856800,
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/53278"
-        },
-        {
-          "name": "ارده کنجد عقاب 300 گرمی",
-          "oldPrice": 501000,
-          "newPrice": 450900,
-          "discount": 10,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/270977"
         },
         {
           "name": "شیره خرما عقاب- 450 گرم",
@@ -19469,12 +19453,28 @@
           "productUrl": "https://www.okala.com/product/263482"
         },
         {
+          "name": "ارده کنجد عقاب 300 گرمی",
+          "oldPrice": 501000,
+          "newPrice": 450900,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/270977"
+        },
+        {
           "name": "حلوا ارده ساده حلوای عقاب 400 گرمی",
           "oldPrice": 579000,
           "newPrice": 521100,
           "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/74"
+        },
+        {
+          "name": "حلوا ارده شکری حلوای عقاب 100 گرمی",
+          "oldPrice": 157000,
+          "newPrice": 141300,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/1017"
         },
         {
           "name": "زغال کبابی خودسوز مازی 900 گرمی",
@@ -19552,8 +19552,8 @@
       "count": 196,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-22T07:57:14.655918+00:00",
-      "startedAt": "2026-12-22T07:56:49.240029+00:00"
+      "updatedAt": "2026-12-23T07:47:03.270403+00:00",
+      "startedAt": "2026-12-23T07:46:38.103506+00:00"
     },
     "etka": {
       "ok": false,
@@ -19593,7 +19593,7 @@
       "partial": false,
       "count": 196,
       "pages": 16,
-      "updatedAt": "2026-12-22T07:57:14.655918+00:00",
+      "updatedAt": "2026-12-23T07:47:03.270403+00:00",
       "error": ""
     },
     "etka": {
