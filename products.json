@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T07:43:24.493826+00:00",
+  "updatedAt": "2026-12-26T07:44:12.993753+00:00",
   "products": [
     {
       "name": "کافی میکس 3*1 کلاسیک 32 عددی نسکافه",
@@ -19329,7 +19329,9 @@
       "errors": [],
       "error": "",
       "updatedAt": "2026-12-25T08:03:13.601783+00:00",
-      "startedAt": "2026-12-25T08:02:44.131772+00:00"
+      "startedAt": "2026-12-25T08:02:44.131772+00:00",
+      "lastAttemptAt": "2026-12-26T07:44:12.727556+00:00",
+      "lastAttemptError": "HTTPSConnectionPool(host='apigateway.okala.com', port=443): Max retries exceeded with url: /api/opex/v4/stores/nearby?latitude=35.726158&longitude=51.418792 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apigateway.okala.com', port=443) at 0x7f9ca3ef53a0>, 'Connection to apigateway.okala.com timed out. (connect timeout=25)'))"
     },
     "etka": {
       "ok": false,
