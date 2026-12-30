@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T08:26:24.682766+00:00",
+  "updatedAt": "2026-12-30T08:26:55.167325+00:00",
   "products": [
     {
       "name": "نوشابه 1.5 لیتری کوکاکولا",
@@ -7893,8 +7893,8 @@
     {
       "name": "نارنگی برگی",
       "oldPrice": 180000,
-      "newPrice": 109800,
-      "discount": 39,
+      "newPrice": 117000,
+      "discount": 35,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/638710"
     },
@@ -7905,14 +7905,6 @@
       "discount": 15,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/902016"
-    },
-    {
-      "name": "انار درجه 2",
-      "oldPrice": 180000,
-      "newPrice": 153000,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/902030"
     },
     {
       "name": "انگور شاهرودی",
@@ -7939,6 +7931,14 @@
       "productUrl": "https://www.okala.com/product/285794"
     },
     {
+      "name": "سیب زرد",
+      "oldPrice": 380000,
+      "newPrice": 323000,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/265044"
+    },
+    {
       "name": "لیمو شیرین",
       "oldPrice": 360000,
       "newPrice": 306000,
@@ -7955,6 +7955,14 @@
       "productUrl": "https://www.okala.com/product/265086"
     },
     {
+      "name": "نارنگی شمال",
+      "oldPrice": 240000,
+      "newPrice": 204000,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/265096"
+    },
+    {
       "name": "پرتقال شمال",
       "oldPrice": 190000,
       "newPrice": 161500,
@@ -7964,11 +7972,11 @@
     },
     {
       "name": "کلم بنفش",
-      "oldPrice": 160000,
-      "newPrice": 136000,
+      "oldPrice": 95000,
+      "newPrice": 80750,
       "discount": 15,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/288285"
+      "productUrl": "https://www.okala.com/product/288284"
     },
     {
       "name": "گوجه فرنگی بوته ای ریز",
@@ -7987,20 +7995,20 @@
       "productUrl": "https://www.okala.com/product/563787"
     },
     {
+      "name": "لیمو ترش سنگی",
+      "oldPrice": 420000,
+      "newPrice": 357000,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/285781"
+    },
+    {
       "name": "بادمجان لامپی",
       "oldPrice": 250000,
       "newPrice": 212500,
       "discount": 15,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/661288"
-    },
-    {
-      "name": "گوجه‌ فرنگی رسمی",
-      "oldPrice": 430000,
-      "newPrice": 365500,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/265180"
     },
     {
       "name": "کلم سفید",
@@ -15959,8 +15967,8 @@
         {
           "name": "نارنگی برگی",
           "oldPrice": 180000,
-          "newPrice": 109800,
-          "discount": 39,
+          "newPrice": 117000,
+          "discount": 35,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/638710"
         },
@@ -15971,14 +15979,6 @@
           "discount": 15,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/902016"
-        },
-        {
-          "name": "انار درجه 2",
-          "oldPrice": 180000,
-          "newPrice": 153000,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/902030"
         },
         {
           "name": "انگور شاهرودی",
@@ -16005,6 +16005,14 @@
           "productUrl": "https://www.okala.com/product/285794"
         },
         {
+          "name": "سیب زرد",
+          "oldPrice": 380000,
+          "newPrice": 323000,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/265044"
+        },
+        {
           "name": "لیمو شیرین",
           "oldPrice": 360000,
           "newPrice": 306000,
@@ -16021,6 +16029,14 @@
           "productUrl": "https://www.okala.com/product/265086"
         },
         {
+          "name": "نارنگی شمال",
+          "oldPrice": 240000,
+          "newPrice": 204000,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/265096"
+        },
+        {
           "name": "پرتقال شمال",
           "oldPrice": 190000,
           "newPrice": 161500,
@@ -16030,11 +16046,11 @@
         },
         {
           "name": "کلم بنفش",
-          "oldPrice": 160000,
-          "newPrice": 136000,
+          "oldPrice": 95000,
+          "newPrice": 80750,
           "discount": 15,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/288285"
+          "productUrl": "https://www.okala.com/product/288284"
         },
         {
           "name": "گوجه فرنگی بوته ای ریز",
@@ -16053,20 +16069,20 @@
           "productUrl": "https://www.okala.com/product/563787"
         },
         {
+          "name": "لیمو ترش سنگی",
+          "oldPrice": 420000,
+          "newPrice": 357000,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/285781"
+        },
+        {
           "name": "بادمجان لامپی",
           "oldPrice": 250000,
           "newPrice": 212500,
           "discount": 15,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/661288"
-        },
-        {
-          "name": "گوجه‌ فرنگی رسمی",
-          "oldPrice": 430000,
-          "newPrice": 365500,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/265180"
         },
         {
           "name": "کلم سفید",
@@ -16093,11 +16109,11 @@
           "productUrl": "https://www.okala.com/product/264768"
         }
       ],
-      "count": 17,
+      "count": 18,
       "errors": [],
       "error": "",
-      "updatedAt": "2026-12-29T08:48:21.782161+00:00",
-      "startedAt": "2026-12-29T08:47:57.391170+00:00"
+      "updatedAt": "2026-12-30T08:26:54.983026+00:00",
+      "startedAt": "2026-12-30T08:26:33.562191+00:00"
     },
     "etka": {
       "ok": false,
@@ -16135,9 +16151,9 @@
     "okala": {
       "ok": true,
       "partial": false,
-      "count": 17,
+      "count": 18,
       "pages": 18,
-      "updatedAt": "2026-12-29T08:48:21.782161+00:00",
+      "updatedAt": "2026-12-30T08:26:54.983026+00:00",
       "error": ""
     },
     "etka": {
