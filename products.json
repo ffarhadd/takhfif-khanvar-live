@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T08:26:14.670039+00:00",
+  "updatedAt": "2027-01-02T08:26:47.870060+00:00",
   "products": [
     {
       "name": "نوشابه 1.5 لیتری کوکاکولا",
@@ -7891,46 +7891,6 @@
       "productUrl": "https://www.shahrvand.ir/fa/product/مواد-غذایی/خواروبار/پاستا/مخصوص-سوپ/1661-ورمیشل-فیدلی-500-گرمی-جهان.html"
     },
     {
-      "name": "نارنگی برگی",
-      "oldPrice": 230000,
-      "newPrice": 149500,
-      "discount": 35,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/638710"
-    },
-    {
-      "name": "انگور شاهرودی درجه 2",
-      "oldPrice": 250000,
-      "newPrice": 212500,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/901998"
-    },
-    {
-      "name": "نارنگی برگی درجه 2",
-      "oldPrice": 80000,
-      "newPrice": 68000,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/902016"
-    },
-    {
-      "name": "نارنگی درجه 2",
-      "oldPrice": 100000,
-      "newPrice": 85000,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/902018"
-    },
-    {
-      "name": "پرتقال آبگیری",
-      "oldPrice": 100000,
-      "newPrice": 85000,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/285794"
-    },
-    {
       "name": "سیب زرد",
       "oldPrice": 360000,
       "newPrice": 306000,
@@ -7939,44 +7899,36 @@
       "productUrl": "https://www.okala.com/product/265044"
     },
     {
+      "name": "پرتقال شمال",
+      "oldPrice": 190000,
+      "newPrice": 161500,
+      "discount": 15,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/563789"
+    },
+    {
+      "name": "نارنگی برگی",
+      "oldPrice": 230000,
+      "newPrice": 207000,
+      "discount": 10,
+      "source": "اکالا",
+      "productUrl": "https://www.okala.com/product/638710"
+    },
+    {
       "name": "خیار سالادی",
       "oldPrice": 150000,
-      "newPrice": 127500,
-      "discount": 15,
+      "newPrice": 135000,
+      "discount": 10,
       "source": "اکالا",
       "productUrl": "https://www.okala.com/product/264708"
     },
     {
-      "name": "کلم بنفش",
-      "oldPrice": 95000,
-      "newPrice": 80750,
-      "discount": 15,
+      "name": "هویج",
+      "oldPrice": 170000,
+      "newPrice": 153000,
+      "discount": 10,
       "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/288284"
-    },
-    {
-      "name": "بادمجان لامپی",
-      "oldPrice": 220000,
-      "newPrice": 187000,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/661288"
-    },
-    {
-      "name": "کلم سفید",
-      "oldPrice": 130000,
-      "newPrice": 110500,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/264755"
-    },
-    {
-      "name": "سیب زمینی درشت",
-      "oldPrice": 100000,
-      "newPrice": 85000,
-      "discount": 15,
-      "source": "اکالا",
-      "productUrl": "https://www.okala.com/product/682099"
+      "productUrl": "https://www.okala.com/product/264768"
     }
   ],
   "stores": {
@@ -15911,46 +15863,6 @@
       "pages": 18,
       "products": [
         {
-          "name": "نارنگی برگی",
-          "oldPrice": 230000,
-          "newPrice": 149500,
-          "discount": 35,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/638710"
-        },
-        {
-          "name": "انگور شاهرودی درجه 2",
-          "oldPrice": 250000,
-          "newPrice": 212500,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/901998"
-        },
-        {
-          "name": "نارنگی برگی درجه 2",
-          "oldPrice": 80000,
-          "newPrice": 68000,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/902016"
-        },
-        {
-          "name": "نارنگی درجه 2",
-          "oldPrice": 100000,
-          "newPrice": 85000,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/902018"
-        },
-        {
-          "name": "پرتقال آبگیری",
-          "oldPrice": 100000,
-          "newPrice": 85000,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/285794"
-        },
-        {
           "name": "سیب زرد",
           "oldPrice": 360000,
           "newPrice": 306000,
@@ -15959,51 +15871,43 @@
           "productUrl": "https://www.okala.com/product/265044"
         },
         {
+          "name": "پرتقال شمال",
+          "oldPrice": 190000,
+          "newPrice": 161500,
+          "discount": 15,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/563789"
+        },
+        {
+          "name": "نارنگی برگی",
+          "oldPrice": 230000,
+          "newPrice": 207000,
+          "discount": 10,
+          "source": "اکالا",
+          "productUrl": "https://www.okala.com/product/638710"
+        },
+        {
           "name": "خیار سالادی",
           "oldPrice": 150000,
-          "newPrice": 127500,
-          "discount": 15,
+          "newPrice": 135000,
+          "discount": 10,
           "source": "اکالا",
           "productUrl": "https://www.okala.com/product/264708"
         },
         {
-          "name": "کلم بنفش",
-          "oldPrice": 95000,
-          "newPrice": 80750,
-          "discount": 15,
+          "name": "هویج",
+          "oldPrice": 170000,
+          "newPrice": 153000,
+          "discount": 10,
           "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/288284"
-        },
-        {
-          "name": "بادمجان لامپی",
-          "oldPrice": 220000,
-          "newPrice": 187000,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/661288"
-        },
-        {
-          "name": "کلم سفید",
-          "oldPrice": 130000,
-          "newPrice": 110500,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/264755"
-        },
-        {
-          "name": "سیب زمینی درشت",
-          "oldPrice": 100000,
-          "newPrice": 85000,
-          "discount": 15,
-          "source": "اکالا",
-          "productUrl": "https://www.okala.com/product/682099"
+          "productUrl": "https://www.okala.com/product/264768"
         }
       ],
-      "count": 11,
+      "count": 5,
       "errors": [],
       "error": "",
-      "updatedAt": "2027-01-01T08:54:31.868906+00:00",
-      "startedAt": "2027-01-01T08:54:00.164772+00:00"
+      "updatedAt": "2027-01-02T08:26:47.547162+00:00",
+      "startedAt": "2027-01-02T08:26:23.508781+00:00"
     },
     "etka": {
       "ok": false,
@@ -16041,9 +15945,9 @@
     "okala": {
       "ok": true,
       "partial": false,
-      "count": 11,
+      "count": 5,
       "pages": 18,
-      "updatedAt": "2027-01-01T08:54:31.868906+00:00",
+      "updatedAt": "2027-01-02T08:26:47.547162+00:00",
       "error": ""
     },
     "etka": {
