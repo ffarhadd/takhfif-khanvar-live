@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:55:07.679390+00:00",
+  "updatedAt": "2027-01-02T08:14:20.031922+00:00",
   "products": [
     {
       "name": "نوشابه 1.5 لیتری کوکاکولا",
@@ -10352,7 +10352,9 @@
       "errors": [],
       "error": "",
       "updatedAt": "2027-01-01T08:50:15.145533+00:00",
-      "startedAt": "2027-01-01T08:48:26.222814+00:00"
+      "startedAt": "2027-01-01T08:48:26.222814+00:00",
+      "lastAttemptAt": "2027-01-02T08:14:19.828537+00:00",
+      "lastAttemptError": "https://shop.okcs.com/special-discounts صفحه 1: HTTPSConnectionPool(host='shop.okcs.com', port=443): Max retries exceeded with url: /special-discounts?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='shop.okcs.com', port=443) at 0x7f03b24db8c0>, 'Connection to shop.okcs.com timed out. (connect timeout=12)'))؛ https://shop.okcs.com/group/beverage-offer صفحه 1: HTTPSConnectionPool(host='shop.okcs.com', port=443): Max retries exceeded with url: /group/beverage-offer?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='shop.okcs.com', port=443) at 0x7f03b0e7e690>, 'Connection to shop.okcs.com timed out. (connect timeout=12)'))"
     },
     "shahrvand": {
       "ok": false,
